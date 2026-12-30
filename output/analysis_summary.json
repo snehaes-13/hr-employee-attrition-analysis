@@ -1,0 +1,390 @@
+{
+  "total_employees": 1500,
+  "leavers": 273,
+  "stayers": 1227,
+  "attrition_rate_pct": 18.2,
+  "breakdowns": {
+    "department": [
+      {
+        "department": "Marketing",
+        "employees": "180",
+        "leavers": "39",
+        "attrition_rate_pct": 21.7
+      },
+      {
+        "department": "Sales",
+        "employees": "373",
+        "leavers": "78",
+        "attrition_rate_pct": 20.9
+      },
+      {
+        "department": "Operations",
+        "employees": "287",
+        "leavers": "59",
+        "attrition_rate_pct": 20.6
+      },
+      {
+        "department": "Human Resources",
+        "employees": "110",
+        "leavers": "18",
+        "attrition_rate_pct": 16.4
+      },
+      {
+        "department": "Finance",
+        "employees": "138",
+        "leavers": "21",
+        "attrition_rate_pct": 15.2
+      },
+      {
+        "department": "Engineering",
+        "employees": "412",
+        "leavers": "58",
+        "attrition_rate_pct": 14.1
+      }
+    ],
+    "job_role": [
+      {
+        "job_role": "Marketing Executive",
+        "employees": "104",
+        "leavers": "26",
+        "attrition_rate_pct": 25.0
+      },
+      {
+        "job_role": "Accountant",
+        "employees": "16",
+        "leavers": "4",
+        "attrition_rate_pct": 25.0
+      },
+      {
+        "job_role": "Sales Executive",
+        "employees": "211",
+        "leavers": "52",
+        "attrition_rate_pct": 24.6
+      },
+      {
+        "job_role": "Account Manager",
+        "employees": "59",
+        "leavers": "13",
+        "attrition_rate_pct": 22.0
+      },
+      {
+        "job_role": "Operations Analyst",
+        "employees": "167",
+        "leavers": "36",
+        "attrition_rate_pct": 21.6
+      },
+      {
+        "job_role": "Operations Manager",
+        "employees": "82",
+        "leavers": "16",
+        "attrition_rate_pct": 19.5
+      },
+      {
+        "job_role": "Marketing Manager",
+        "employees": "47",
+        "leavers": "9",
+        "attrition_rate_pct": 19.1
+      },
+      {
+        "job_role": "Support Specialist",
+        "employees": "38",
+        "leavers": "7",
+        "attrition_rate_pct": 18.4
+      },
+      {
+        "job_role": "HR Executive",
+        "employees": "61",
+        "leavers": "11",
+        "attrition_rate_pct": 18.0
+      },
+      {
+        "job_role": "Senior Engineer",
+        "employees": "95",
+        "leavers": "17",
+        "attrition_rate_pct": 17.9
+      },
+      {
+        "job_role": "HR Manager",
+        "employees": "30",
+        "leavers": "5",
+        "attrition_rate_pct": 16.7
+      },
+      {
+        "job_role": "Finance Analyst",
+        "employees": "83",
+        "leavers": "13",
+        "attrition_rate_pct": 15.7
+      },
+      {
+        "job_role": "Software Engineer",
+        "employees": "253",
+        "leavers": "36",
+        "attrition_rate_pct": 14.2
+      },
+      {
+        "job_role": "Content Specialist",
+        "employees": "29",
+        "leavers": "4",
+        "attrition_rate_pct": 13.8
+      },
+      {
+        "job_role": "Sales Manager",
+        "employees": "103",
+        "leavers": "13",
+        "attrition_rate_pct": 12.6
+      },
+      {
+        "job_role": "Recruiter",
+        "employees": "19",
+        "leavers": "2",
+        "attrition_rate_pct": 10.5
+      },
+      {
+        "job_role": "Finance Manager",
+        "employees": "39",
+        "leavers": "4",
+        "attrition_rate_pct": 10.3
+      },
+      {
+        "job_role": "Engineering Manager",
+        "employees": "64",
+        "leavers": "5",
+        "attrition_rate_pct": 7.8
+      }
+    ],
+    "tenure_band": [
+      {
+        "tenure_band": "0-1 yrs",
+        "employees": "211",
+        "leavers": "53",
+        "attrition_rate_pct": 25.1
+      },
+      {
+        "tenure_band": "1-2 yrs",
+        "employees": "228",
+        "leavers": "44",
+        "attrition_rate_pct": 19.3
+      },
+      {
+        "tenure_band": "2-4 yrs",
+        "employees": "464",
+        "leavers": "88",
+        "attrition_rate_pct": 19.0
+      },
+      {
+        "tenure_band": "4-7 yrs",
+        "employees": "382",
+        "leavers": "59",
+        "attrition_rate_pct": 15.4
+      },
+      {
+        "tenure_band": "7+ yrs",
+        "employees": "215",
+        "leavers": "29",
+        "attrition_rate_pct": 13.5
+      }
+    ],
+    "overtime": [
+      {
+        "overtime": "No",
+        "employees": "1064",
+        "leavers": "163",
+        "attrition_rate_pct": 15.3
+      },
+      {
+        "overtime": "Yes",
+        "employees": "436",
+        "leavers": "110",
+        "attrition_rate_pct": 25.2
+      }
+    ],
+    "job_satisfaction": [
+      {
+        "job_satisfaction": "1",
+        "employees": "202",
+        "leavers": "66",
+        "attrition_rate_pct": 32.7
+      },
+      {
+        "job_satisfaction": "2",
+        "employees": "428",
+        "leavers": "98",
+        "attrition_rate_pct": 22.9
+      },
+      {
+        "job_satisfaction": "3",
+        "employees": "535",
+        "leavers": "85",
+        "attrition_rate_pct": 15.9
+      },
+      {
+        "job_satisfaction": "4",
+        "employees": "335",
+        "leavers": "24",
+        "attrition_rate_pct": 7.2
+      }
+    ],
+    "work_life_balance": [
+      {
+        "work_life_balance": "1",
+        "employees": "166",
+        "leavers": "43",
+        "attrition_rate_pct": 25.9
+      },
+      {
+        "work_life_balance": "2",
+        "employees": "386",
+        "leavers": "87",
+        "attrition_rate_pct": 22.5
+      },
+      {
+        "work_life_balance": "3",
+        "employees": "595",
+        "leavers": "104",
+        "attrition_rate_pct": 17.5
+      },
+      {
+        "work_life_balance": "4",
+        "employees": "353",
+        "leavers": "39",
+        "attrition_rate_pct": 11.0
+      }
+    ],
+    "salary_band": [
+      {
+        "salary_band": "<40k",
+        "employees": "306",
+        "leavers": "82",
+        "attrition_rate_pct": 26.8
+      },
+      {
+        "salary_band": "40-60k",
+        "employees": "650",
+        "leavers": "124",
+        "attrition_rate_pct": 19.1
+      },
+      {
+        "salary_band": "60-80k",
+        "employees": "393",
+        "leavers": "54",
+        "attrition_rate_pct": 13.7
+      },
+      {
+        "salary_band": "80-110k",
+        "employees": "133",
+        "leavers": "12",
+        "attrition_rate_pct": 9.0
+      },
+      {
+        "salary_band": "110k+",
+        "employees": "18",
+        "leavers": "1",
+        "attrition_rate_pct": 5.6
+      }
+    ],
+    "gender": [
+      {
+        "gender": "Female",
+        "employees": "753",
+        "leavers": "144",
+        "attrition_rate_pct": 19.1
+      },
+      {
+        "gender": "Male",
+        "employees": "747",
+        "leavers": "129",
+        "attrition_rate_pct": 17.3
+      }
+    ],
+    "education": [
+      {
+        "education": "Bachelor's",
+        "employees": "795",
+        "leavers": "154",
+        "attrition_rate_pct": 19.4
+      },
+      {
+        "education": "High School",
+        "employees": "270",
+        "leavers": "51",
+        "attrition_rate_pct": 18.9
+      },
+      {
+        "education": "Master's",
+        "employees": "375",
+        "leavers": "59",
+        "attrition_rate_pct": 15.7
+      },
+      {
+        "education": "PhD",
+        "employees": "60",
+        "leavers": "9",
+        "attrition_rate_pct": 15.0
+      }
+    ],
+    "distance_band": [
+      {
+        "distance_band": "0-5 km",
+        "employees": "238",
+        "leavers": "35",
+        "attrition_rate_pct": 14.7
+      },
+      {
+        "distance_band": "5-15 km",
+        "employees": "679",
+        "leavers": "108",
+        "attrition_rate_pct": 15.9
+      },
+      {
+        "distance_band": "15-25 km",
+        "employees": "368",
+        "leavers": "76",
+        "attrition_rate_pct": 20.7
+      },
+      {
+        "distance_band": "25+ km",
+        "employees": "215",
+        "leavers": "54",
+        "attrition_rate_pct": 25.1
+      }
+    ]
+  },
+  "leavers_vs_stayers_means": {
+    "age": {
+      "stayed": 36.32,
+      "left": 35.4
+    },
+    "tenure_years": {
+      "stayed": 4.09,
+      "left": 3.62
+    },
+    "monthly_salary": {
+      "stayed": 57139.36,
+      "left": 50802.93
+    },
+    "job_satisfaction": {
+      "stayed": 2.76,
+      "left": 2.25
+    },
+    "work_life_balance": {
+      "stayed": 2.81,
+      "left": 2.51
+    },
+    "distance_from_home_km": {
+      "stayed": 13.9,
+      "left": 16.38
+    },
+    "years_since_promotion": {
+      "stayed": 2.09,
+      "left": 1.99
+    },
+    "training_hours": {
+      "stayed": 24.82,
+      "left": 24.29
+    }
+  },
+  "median_salary_stayed": 53900.0,
+  "median_salary_left": 48100.0,
+  "avg_tenure_years": 4.0,
+  "avg_monthly_salary": 55986.0
+}

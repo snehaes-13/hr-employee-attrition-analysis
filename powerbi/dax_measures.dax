@@ -1,0 +1,144 @@
+// ============================================================
+// HR Employee Attrition Analysis — Power BI DAX measures
+// Table name assumed: hr_employee_data
+// (import data/hr_employee_data.csv into Power BI Desktop first)
+// Note: this project ships DAX + a dashboard spec, not a .pbix file.
+// ============================================================
+
+// ---------- Core headcount measures ----------
+
+Total Employees =
+COUNTROWS ( hr_employee_data )
+
+Leavers =
+CALCULATE (
+    [Total Employees],
+    hr_employee_data[attrition] = "Yes"
+)
+
+Stayers =
+CALCULATE (
+    [Total Employees],
+    hr_employee_data[attrition] = "No"
+)
+
+Attrition Rate % =
+DIVIDE ( [Leavers], [Total Employees], 0 )
+// Format as Percentage with 1 decimal place in Power BI.
+
+// ---------- Averages ----------
+
+Avg Tenure (Years) =
+AVERAGE ( hr_employee_data[tenure_years] )
+
+Avg Monthly Salary =
+AVERAGE ( hr_employee_data[monthly_salary] )
+
+Median Monthly Salary =
+MEDIAN ( hr_employee_data[monthly_salary] )
+
+Avg Job Satisfaction =
+AVERAGE ( hr_employee_data[job_satisfaction] )
+
+Avg Work-Life Balance =
+AVERAGE ( hr_employee_data[work_life_balance] )
+
+Avg Distance From Home (km) =
+AVERAGE ( hr_employee_data[distance_from_home_km] )
+
+// ---------- Leavers vs stayers helpers ----------
+
+Avg Salary — Leavers =
+CALCULATE (
+    AVERAGE ( hr_employee_data[monthly_salary] ),
+    hr_employee_data[attrition] = "Yes"
+)
+
+Avg Salary — Stayers =
+CALCULATE (
+    AVERAGE ( hr_employee_data[monthly_salary] ),
+    hr_employee_data[attrition] = "No"
+)
+
+Avg Tenure — Leavers =
+CALCULATE (
+    AVERAGE ( hr_employee_data[tenure_years] ),
+    hr_employee_data[attrition] = "Yes"
+)
+
+Avg Tenure — Stayers =
+CALCULATE (
+    AVERAGE ( hr_employee_data[tenure_years] ),
+    hr_employee_data[attrition] = "No"
+)
+
+// ---------- Segment helpers ----------
+// These respond to slicers / visual context, so [Attrition Rate %]
+// already gives the rate per department, role, tenure band, etc.
+// The measures below pin a segment explicitly for KPI cards and
+// department comparison visuals.
+
+Overtime Employees =
+CALCULATE (
+    [Total Employees],
+    hr_employee_data[overtime] = "Yes"
+)
+
+Attrition Rate — Overtime % =
+DIVIDE (
+    CALCULATE ( [Leavers], hr_employee_data[overtime] = "Yes" ),
+    [Overtime Employees],
+    0
+)
+
+Attrition Rate — No Overtime % =
+DIVIDE (
+    CALCULATE ( [Leavers], hr_employee_data[overtime] = "No" ),
+    CALCULATE ( [Total Employees], hr_employee_data[overtime] = "No" ),
+    0
+)
+
+Attrition Rate — Sales % =
+DIVIDE (
+    CALCULATE ( [Leavers], hr_employee_data[department] = "Sales" ),
+    CALCULATE ( [Total Employees], hr_employee_data[department] = "Sales" ),
+    0
+)
+
+Attrition Rate — Engineering % =
+DIVIDE (
+    CALCULATE ( [Leavers], hr_employee_data[department] = "Engineering" ),
+    CALCULATE ( [Total Employees], hr_employee_data[department] = "Engineering" ),
+    0
+)
+
+Attrition Rate — Marketing % =
+DIVIDE (
+    CALCULATE ( [Leavers], hr_employee_data[department] = "Marketing" ),
+    CALCULATE ( [Total Employees], hr_employee_data[department] = "Marketing" ),
+    0
+)
+
+Attrition Rate — Operations % =
+DIVIDE (
+    CALCULATE ( [Leavers], hr_employee_data[department] = "Operations" ),
+    CALCULATE ( [Total Employees], hr_employee_data[department] = "Operations" ),
+    0
+)
+
+High-Risk Employees =
+// Low satisfaction (1-2) AND working overtime — a simple watch-list count.
+CALCULATE (
+    [Total Employees],
+    hr_employee_data[job_satisfaction] <= 2,
+    hr_employee_data[overtime] = "Yes"
+)
+
+Share of Leavers % =
+// Share of all leavers contributed by the segment in context
+// (e.g. one department's share of total leavers).
+DIVIDE (
+    [Leavers],
+    CALCULATE ( [Leavers], ALL ( hr_employee_data ) ),
+    0
+)

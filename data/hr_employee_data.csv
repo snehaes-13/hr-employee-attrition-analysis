@@ -1,0 +1,1501 @@
+employee_id,department,job_role,age,gender,education,tenure_years,monthly_salary,job_satisfaction,work_life_balance,overtime,distance_from_home_km,years_since_promotion,training_hours,attrition
+EMP1001,Marketing,Marketing Manager,45,Male,Bachelor's,0.3,73800,2,2,No,23.5,0.3,27,Yes
+EMP1002,Engineering,Engineering Manager,30,Female,Bachelor's,4.3,91500,3,2,No,13.3,4.3,15,No
+EMP1003,Finance,Finance Manager,21,Female,Bachelor's,1.0,81900,4,3,Yes,2.2,1.0,15,No
+EMP1004,Operations,Operations Analyst,21,Female,Bachelor's,1.0,31500,2,4,No,10.5,0.0,46,Yes
+EMP1005,Sales,Sales Manager,48,Female,High School,2.3,63200,3,3,Yes,8.8,2.3,25,No
+EMP1006,Human Resources,HR Executive,33,Male,Master's,2.5,43200,4,2,Yes,2.8,2.5,21,No
+EMP1007,Marketing,Marketing Manager,30,Male,PhD,3.6,91300,2,3,No,16.0,3.6,25,No
+EMP1008,Marketing,Marketing Executive,50,Female,Bachelor's,2.6,44200,2,1,Yes,21.3,2.6,34,Yes
+EMP1009,Sales,Account Manager,47,Female,Bachelor's,9.0,73600,2,2,No,11.1,0.1,16,Yes
+EMP1010,Engineering,Engineering Manager,36,Male,Bachelor's,6.0,110200,4,2,No,8.6,3.5,18,No
+EMP1011,Engineering,Senior Engineer,34,Female,High School,1.0,33800,4,1,No,16.8,1.0,32,No
+EMP1012,Finance,Finance Analyst,35,Male,Bachelor's,3.1,40400,3,3,No,1.0,1.8,6,No
+EMP1013,Operations,Support Specialist,38,Female,Bachelor's,1.4,34400,3,2,No,7.8,1.4,36,Yes
+EMP1014,Marketing,Marketing Manager,50,Female,Bachelor's,1.0,50300,2,2,No,8.3,0.7,5,Yes
+EMP1015,Engineering,Software Engineer,40,Male,Bachelor's,3.5,54100,1,3,Yes,11.3,1.1,21,No
+EMP1016,Sales,Sales Executive,42,Female,Master's,3.9,46000,2,2,No,2.7,3.9,5,No
+EMP1017,Operations,Operations Manager,46,Male,Bachelor's,7.7,81400,2,2,Yes,1.5,4.6,11,Yes
+EMP1018,Sales,Sales Executive,26,Female,High School,6.0,39300,1,2,Yes,4.5,0.3,40,Yes
+EMP1019,Marketing,Marketing Manager,42,Male,High School,1.0,69200,3,1,Yes,15.8,1.0,37,Yes
+EMP1020,Operations,Operations Analyst,33,Male,High School,1.2,31800,1,3,No,8.2,1.2,38,No
+EMP1021,Marketing,Content Specialist,21,Male,Bachelor's,1.0,36000,1,1,No,4.5,1.0,7,No
+EMP1022,Engineering,Software Engineer,21,Female,Master's,1.0,65400,2,2,No,36.9,1.0,11,No
+EMP1023,Human Resources,Recruiter,27,Male,Master's,0.2,49100,2,2,No,8.6,0.2,28,No
+EMP1024,Finance,Accountant,41,Male,Bachelor's,6.9,65300,2,2,No,11.4,6.4,33,No
+EMP1025,Marketing,Marketing Executive,37,Female,Bachelor's,3.7,42300,2,2,No,26.7,0.7,14,No
+EMP1026,Sales,Sales Manager,38,Female,High School,10.0,50400,2,2,Yes,12.7,1.7,17,No
+EMP1027,Engineering,Software Engineer,53,Male,Bachelor's,1.6,39400,3,2,Yes,16.7,1.6,10,No
+EMP1028,Sales,Sales Executive,25,Female,Bachelor's,2.9,37900,3,1,No,5.6,2.9,44,No
+EMP1029,Sales,Sales Manager,36,Male,Master's,2.2,44600,4,4,Yes,11.9,1.8,18,No
+EMP1030,Operations,Operations Analyst,39,Male,Bachelor's,4.4,51200,3,2,No,33.8,4.4,24,No
+EMP1031,Marketing,Content Specialist,30,Female,Bachelor's,1.6,44100,3,1,No,15.2,1.6,25,No
+EMP1032,Human Resources,HR Manager,36,Male,Bachelor's,1.0,55800,4,3,No,13.6,1.0,37,No
+EMP1033,Engineering,Software Engineer,22,Male,High School,1.9,38500,3,2,Yes,9.3,0.9,13,No
+EMP1034,Engineering,Software Engineer,48,Female,Master's,1.1,74700,3,3,No,3.4,1.1,38,No
+EMP1035,Engineering,Senior Engineer,30,Male,High School,3.3,40600,3,1,No,24.8,3.0,9,No
+EMP1036,Sales,Sales Executive,53,Female,High School,4.3,30200,2,3,No,10.7,3.9,38,No
+EMP1037,Sales,Sales Executive,36,Female,Bachelor's,0.9,32700,2,4,No,6.3,0.9,3,No
+EMP1038,Engineering,Software Engineer,45,Male,Master's,2.8,68600,2,2,No,3.1,1.6,23,No
+EMP1039,Sales,Sales Manager,36,Female,Bachelor's,7.5,77800,4,2,No,14.2,7.1,44,No
+EMP1040,Operations,Support Specialist,36,Male,Bachelor's,9.0,54200,1,3,Yes,4.0,2.6,32,No
+EMP1041,Engineering,Senior Engineer,31,Female,Bachelor's,6.2,73600,3,4,No,24.9,2.5,29,No
+EMP1042,Marketing,Marketing Executive,37,Male,High School,0.3,32400,4,2,No,6.6,0.3,11,No
+EMP1043,Operations,Operations Manager,39,Female,Master's,4.0,81200,3,3,Yes,12.1,4.0,15,Yes
+EMP1044,Engineering,Software Engineer,29,Male,Bachelor's,8.1,59500,1,2,No,15.0,2.3,40,No
+EMP1045,Marketing,Marketing Manager,35,Male,High School,2.6,43700,3,3,No,13.7,1.9,30,No
+EMP1046,Marketing,Marketing Executive,31,Male,Bachelor's,1.3,35500,2,2,No,21.3,0.5,35,Yes
+EMP1047,Engineering,Software Engineer,56,Male,High School,7.7,50300,4,3,Yes,7.2,0.6,25,No
+EMP1048,Engineering,Software Engineer,35,Male,High School,8.5,53300,3,1,No,11.4,3.3,21,No
+EMP1049,Operations,Operations Manager,49,Male,Master's,3.7,58800,3,3,Yes,17.4,3.7,33,Yes
+EMP1050,Sales,Sales Executive,34,Male,Bachelor's,1.3,35000,3,2,No,31.6,1.3,27,No
+EMP1051,Sales,Sales Executive,38,Male,Bachelor's,0.8,40900,3,3,No,20.3,0.8,22,Yes
+EMP1052,Sales,Sales Manager,25,Male,Bachelor's,4.7,85500,3,3,No,23.0,4.3,7,No
+EMP1053,Marketing,Marketing Executive,32,Male,Master's,2.3,35600,1,4,No,8.8,2.3,35,No
+EMP1054,Operations,Operations Analyst,38,Female,High School,3.5,26400,2,4,No,15.2,1.4,29,No
+EMP1055,Operations,Operations Analyst,49,Male,High School,3.2,28700,1,3,No,28.5,0.8,17,No
+EMP1056,Marketing,Marketing Executive,38,Male,Bachelor's,1.8,45500,3,3,No,11.0,1.8,38,No
+EMP1057,Engineering,Software Engineer,48,Female,Bachelor's,0.7,50900,4,1,Yes,15.3,0.7,27,No
+EMP1058,Operations,Operations Analyst,41,Female,PhD,2.6,45900,3,4,No,2.4,0.1,27,No
+EMP1059,Sales,Sales Manager,50,Male,Bachelor's,4.1,73900,3,3,No,18.6,1.6,35,No
+EMP1060,Sales,Account Manager,35,Female,High School,4.2,70000,4,3,No,13.5,2.1,32,No
+EMP1061,Operations,Operations Manager,56,Female,Bachelor's,2.1,60100,2,3,Yes,17.7,1.8,28,No
+EMP1062,Engineering,Engineering Manager,32,Female,Bachelor's,8.4,88900,1,3,No,8.9,0.5,22,No
+EMP1063,Operations,Operations Analyst,29,Female,High School,1.5,32000,4,4,Yes,1.8,1.5,48,No
+EMP1064,Marketing,Marketing Executive,26,Male,Bachelor's,6.0,44700,4,4,No,19.2,2.1,15,No
+EMP1065,Operations,Operations Analyst,56,Male,Bachelor's,4.0,37700,3,3,No,6.3,1.0,33,No
+EMP1066,Operations,Operations Manager,43,Male,Master's,2.7,62600,2,2,No,2.7,2.7,23,No
+EMP1067,Operations,Support Specialist,33,Male,Master's,5.2,55000,4,4,No,12.8,4.8,29,No
+EMP1068,Engineering,Software Engineer,47,Male,Bachelor's,3.1,59400,4,3,No,34.4,3.1,39,No
+EMP1069,Sales,Sales Executive,42,Female,PhD,1.0,61400,3,3,No,5.5,1.0,20,No
+EMP1070,Engineering,Software Engineer,53,Male,PhD,1.4,91700,2,3,No,6.5,1.4,31,No
+EMP1071,Sales,Sales Executive,23,Female,High School,3.0,36900,3,3,Yes,19.9,3.0,27,No
+EMP1072,Engineering,Senior Engineer,34,Female,Bachelor's,2.4,51300,4,3,No,9.6,2.4,16,No
+EMP1073,Finance,Finance Manager,32,Male,Bachelor's,7.0,99000,4,3,No,19.2,3.7,39,No
+EMP1074,Sales,Account Manager,21,Male,High School,1.0,60600,3,4,No,9.2,1.0,33,No
+EMP1075,Sales,Sales Executive,45,Female,Bachelor's,2.2,55300,3,4,No,8.1,2.2,19,Yes
+EMP1076,Engineering,Software Engineer,34,Male,Bachelor's,2.0,57800,3,3,No,5.7,0.6,37,No
+EMP1077,Engineering,Software Engineer,42,Female,Master's,1.8,72800,3,2,No,14.4,1.8,14,No
+EMP1078,Operations,Operations Manager,56,Female,Bachelor's,1.9,62800,3,3,Yes,5.7,1.9,24,Yes
+EMP1079,Operations,Operations Analyst,33,Female,Master's,1.2,42200,1,3,No,7.7,1.2,19,No
+EMP1080,Marketing,Marketing Executive,32,Female,Bachelor's,4.1,41900,1,3,Yes,24.7,1.6,33,Yes
+EMP1081,Operations,Operations Analyst,37,Male,High School,3.3,34500,4,4,No,44.4,3.3,18,No
+EMP1082,Engineering,Software Engineer,44,Female,Master's,3.2,73800,1,1,Yes,15.8,1.9,33,Yes
+EMP1083,Marketing,Marketing Executive,31,Male,High School,0.8,39200,1,2,Yes,25.3,0.8,31,No
+EMP1084,Sales,Sales Executive,31,Female,High School,4.8,38600,4,4,Yes,8.5,0.4,19,No
+EMP1085,Sales,Sales Executive,45,Male,Bachelor's,5.2,39800,3,4,No,9.4,5.2,46,No
+EMP1086,Sales,Sales Executive,39,Male,Bachelor's,9.7,46400,1,3,Yes,13.3,1.8,15,No
+EMP1087,Marketing,Marketing Executive,21,Male,Bachelor's,1.0,31100,2,2,Yes,6.3,0.5,7,Yes
+EMP1088,Engineering,Software Engineer,26,Female,High School,6.0,69000,4,3,Yes,8.0,2.1,34,No
+EMP1089,Sales,Account Manager,49,Male,Bachelor's,2.1,58100,3,3,No,18.7,0.1,0,No
+EMP1090,Engineering,Senior Engineer,39,Male,Bachelor's,10.1,81300,3,3,No,11.7,4.1,42,No
+EMP1091,Sales,Sales Manager,30,Female,High School,5.1,64600,3,2,No,10.2,5.1,25,No
+EMP1092,Operations,Operations Analyst,35,Female,Bachelor's,4.7,42100,2,2,Yes,9.8,0.8,7,No
+EMP1093,Engineering,Software Engineer,36,Female,High School,3.1,48100,3,3,Yes,4.6,0.8,13,No
+EMP1094,Engineering,Software Engineer,42,Female,Bachelor's,2.7,49300,1,3,Yes,12.9,2.7,4,Yes
+EMP1095,Engineering,Software Engineer,24,Female,Bachelor's,2.2,46900,3,3,No,6.4,2.2,29,No
+EMP1096,Operations,Operations Analyst,29,Female,Master's,9.0,67300,2,2,Yes,2.3,1.3,8,No
+EMP1097,Engineering,Senior Engineer,38,Female,Bachelor's,3.1,58200,1,2,Yes,4.0,1.0,30,Yes
+EMP1098,Sales,Sales Manager,35,Male,Bachelor's,5.2,79900,2,2,Yes,10.0,5.1,20,No
+EMP1099,Sales,Sales Executive,41,Female,Bachelor's,6.0,53800,4,4,No,17.7,0.4,18,No
+EMP1100,Human Resources,HR Manager,26,Female,Master's,5.9,71200,2,2,No,21.0,1.6,30,No
+EMP1101,Finance,Accountant,39,Male,Bachelor's,4.1,53700,2,3,Yes,3.1,0.9,31,Yes
+EMP1102,Operations,Operations Analyst,45,Female,Bachelor's,10.0,47100,1,3,No,16.4,3.8,38,No
+EMP1103,Engineering,Software Engineer,40,Female,Bachelor's,4.9,49300,3,4,No,35.8,1.0,16,No
+EMP1104,Human Resources,Recruiter,37,Female,Bachelor's,2.2,37900,3,2,No,21.8,2.2,24,No
+EMP1105,Marketing,Marketing Executive,35,Female,High School,2.8,39300,4,3,Yes,12.6,1.5,16,No
+EMP1106,Operations,Operations Analyst,29,Female,High School,0.9,27500,3,4,No,13.3,0.9,26,No
+EMP1107,Engineering,Senior Engineer,35,Female,Bachelor's,4.5,56700,3,2,No,12.3,1.0,15,No
+EMP1108,Engineering,Software Engineer,47,Female,Bachelor's,5.5,60000,3,3,No,7.5,2.8,19,No
+EMP1109,Sales,Sales Executive,35,Male,Bachelor's,5.8,58600,1,2,No,22.5,1.2,19,Yes
+EMP1110,Finance,Finance Manager,28,Male,Master's,5.1,64300,4,4,Yes,4.9,0.8,28,No
+EMP1111,Engineering,Senior Engineer,32,Female,Bachelor's,3.1,61700,4,3,No,13.1,3.1,24,No
+EMP1112,Sales,Sales Executive,38,Female,Master's,3.6,46500,2,1,No,2.3,1.0,30,No
+EMP1113,Engineering,Software Engineer,33,Female,Master's,3.6,61800,3,4,Yes,24.0,1.0,23,No
+EMP1114,Operations,Operations Manager,40,Male,Master's,7.0,70300,2,3,Yes,12.7,2.6,17,No
+EMP1115,Sales,Sales Executive,40,Male,Master's,0.6,49200,3,3,No,2.9,0.6,26,No
+EMP1116,Finance,Finance Manager,44,Female,Bachelor's,2.5,86600,4,2,Yes,29.6,0.7,13,No
+EMP1117,Marketing,Marketing Manager,48,Female,Bachelor's,1.5,68100,4,2,No,10.6,1.5,31,No
+EMP1118,Operations,Support Specialist,44,Female,Bachelor's,12.6,58800,2,3,No,3.6,1.1,21,No
+EMP1119,Engineering,Software Engineer,28,Male,High School,8.0,70200,3,3,No,37.9,0.5,26,No
+EMP1120,Operations,Support Specialist,28,Male,Bachelor's,2.6,42400,3,4,Yes,9.2,1.8,27,No
+EMP1121,Operations,Operations Analyst,35,Female,High School,1.1,27500,2,2,No,5.8,1.1,43,No
+EMP1122,Operations,Operations Analyst,32,Male,High School,1.4,33000,3,3,No,13.5,1.4,29,No
+EMP1123,Sales,Sales Executive,26,Female,Master's,6.0,55800,3,2,No,4.0,6.0,25,No
+EMP1124,Engineering,Software Engineer,32,Male,Bachelor's,0.9,46100,4,3,Yes,7.5,0.9,16,No
+EMP1125,Sales,Sales Executive,32,Male,Bachelor's,3.6,30600,4,1,Yes,27.3,3.6,34,No
+EMP1126,Engineering,Senior Engineer,30,Female,Bachelor's,6.2,42600,1,2,Yes,9.4,0.4,21,No
+EMP1127,Engineering,Engineering Manager,33,Female,Bachelor's,1.3,89900,2,2,Yes,15.7,1.3,6,No
+EMP1128,Sales,Sales Executive,46,Male,Master's,3.6,50800,2,3,No,28.1,2.0,22,No
+EMP1129,Sales,Sales Executive,38,Female,Bachelor's,2.6,32100,2,2,Yes,9.2,0.6,26,No
+EMP1130,Operations,Operations Analyst,57,Male,Bachelor's,2.4,43500,3,3,Yes,5.6,2.4,14,No
+EMP1131,Sales,Sales Manager,37,Female,Bachelor's,2.1,65100,4,1,No,17.9,2.1,23,No
+EMP1132,Finance,Finance Analyst,34,Male,Bachelor's,6.6,66100,3,3,Yes,3.4,5.0,23,Yes
+EMP1133,Operations,Operations Analyst,36,Female,Bachelor's,9.1,48400,3,3,Yes,5.0,9.1,23,No
+EMP1134,Engineering,Software Engineer,38,Female,PhD,3.0,65200,2,1,No,2.8,0.4,39,No
+EMP1135,Operations,Operations Analyst,40,Female,Bachelor's,4.7,43100,2,1,No,26.7,1.1,8,No
+EMP1136,Sales,Sales Executive,54,Female,Bachelor's,3.7,45400,4,2,No,12.0,3.7,48,No
+EMP1137,Human Resources,HR Executive,29,Female,Bachelor's,0.7,33800,3,3,No,18.4,0.7,24,No
+EMP1138,Engineering,Software Engineer,43,Male,Bachelor's,2.9,43700,2,4,No,5.3,0.1,31,No
+EMP1139,Marketing,Content Specialist,38,Female,PhD,0.5,55600,4,1,No,15.3,0.5,26,No
+EMP1140,Sales,Sales Executive,23,Female,Master's,2.5,39500,3,3,No,15.7,1.8,3,No
+EMP1141,Engineering,Engineering Manager,43,Female,Bachelor's,3.5,109700,2,3,No,37.8,2.1,11,No
+EMP1142,Engineering,Software Engineer,47,Female,Bachelor's,5.9,58400,3,3,No,17.3,1.0,18,No
+EMP1143,Human Resources,Recruiter,29,Male,Bachelor's,4.4,53500,3,3,No,21.0,4.4,36,No
+EMP1144,Operations,Operations Analyst,36,Male,High School,6.7,24600,2,4,No,12.7,0.4,7,No
+EMP1145,Engineering,Software Engineer,21,Female,Bachelor's,1.0,54300,4,3,No,1.0,1.0,14,No
+EMP1146,Engineering,Software Engineer,25,Male,Master's,5.0,87900,3,4,Yes,14.3,1.3,26,No
+EMP1147,Engineering,Senior Engineer,45,Male,Bachelor's,9.1,58700,3,2,No,9.9,1.2,30,No
+EMP1148,Operations,Operations Manager,32,Male,Bachelor's,0.5,56700,4,4,Yes,9.5,0.5,29,No
+EMP1149,Engineering,Senior Engineer,27,Female,Master's,0.8,59500,3,4,No,7.8,0.8,12,No
+EMP1150,Sales,Sales Manager,38,Female,Master's,3.5,65100,3,4,No,9.5,3.2,5,No
+EMP1151,Marketing,Marketing Manager,32,Female,Bachelor's,2.3,69900,1,2,No,6.6,2.3,30,No
+EMP1152,Finance,Finance Manager,32,Male,Bachelor's,2.6,61700,2,4,Yes,19.6,2.4,41,No
+EMP1153,Sales,Sales Manager,42,Male,Bachelor's,4.4,65500,2,1,No,4.6,4.4,20,No
+EMP1154,Operations,Operations Analyst,26,Female,Master's,6.0,53000,2,3,No,34.5,0.5,10,No
+EMP1155,Sales,Sales Manager,28,Female,High School,1.7,55400,3,2,Yes,18.5,1.7,19,No
+EMP1156,Operations,Support Specialist,37,Male,Bachelor's,7.6,36800,2,3,Yes,23.4,7.6,29,No
+EMP1157,Engineering,Senior Engineer,44,Male,Bachelor's,2.0,64200,2,3,No,4.9,2.0,21,No
+EMP1158,Operations,Operations Analyst,47,Female,High School,13.7,51400,3,1,Yes,7.3,0.2,41,Yes
+EMP1159,Marketing,Marketing Executive,30,Male,Bachelor's,8.4,41500,2,2,No,12.3,3.4,35,No
+EMP1160,Marketing,Marketing Executive,44,Female,Master's,2.2,38900,3,1,No,11.4,2.2,26,No
+EMP1161,Sales,Sales Executive,29,Female,High School,1.1,27000,3,3,Yes,18.5,1.1,1,No
+EMP1162,Finance,Accountant,52,Male,Bachelor's,2.2,51400,2,4,No,11.5,1.6,16,Yes
+EMP1163,Sales,Sales Manager,26,Male,PhD,1.9,82000,1,3,Yes,35.7,1.9,17,Yes
+EMP1164,Sales,Sales Executive,47,Male,Bachelor's,5.4,48800,3,4,Yes,5.0,3.6,15,No
+EMP1165,Operations,Operations Analyst,30,Female,Bachelor's,0.5,33000,1,4,No,4.1,0.5,26,Yes
+EMP1166,Engineering,Engineering Manager,53,Female,Bachelor's,0.8,74900,3,2,Yes,7.0,0.8,27,No
+EMP1167,Marketing,Content Specialist,41,Female,Bachelor's,5.3,52100,3,3,No,9.5,1.4,4,No
+EMP1168,Marketing,Marketing Executive,27,Female,High School,1.9,31600,3,3,No,24.8,0.8,34,Yes
+EMP1169,Engineering,Software Engineer,32,Female,Bachelor's,2.5,57700,3,1,Yes,15.0,0.2,24,Yes
+EMP1170,Human Resources,HR Executive,43,Female,Bachelor's,6.2,33300,4,3,No,1.0,5.9,28,No
+EMP1171,Engineering,Software Engineer,45,Female,Bachelor's,7.1,58800,1,3,No,1.0,4.4,33,No
+EMP1172,Engineering,Software Engineer,35,Female,High School,8.1,68000,4,3,Yes,10.3,4.0,15,No
+EMP1173,Engineering,Software Engineer,36,Female,Master's,5.9,64900,4,3,No,8.0,4.0,39,No
+EMP1174,Human Resources,HR Manager,42,Male,High School,3.1,66900,3,1,No,10.5,1.9,22,No
+EMP1175,Sales,Sales Executive,37,Female,Master's,2.9,29800,2,3,No,9.6,1.7,42,No
+EMP1176,Sales,Sales Executive,25,Male,Bachelor's,2.6,36000,2,2,No,32.3,0.6,13,No
+EMP1177,Engineering,Software Engineer,29,Male,Bachelor's,1.3,52300,4,4,No,22.3,1.3,41,No
+EMP1178,Human Resources,HR Executive,38,Male,Bachelor's,1.7,49100,2,2,No,7.4,1.7,13,No
+EMP1179,Finance,Finance Analyst,46,Female,High School,7.4,39600,4,3,Yes,11.3,3.3,55,No
+EMP1180,Marketing,Marketing Executive,50,Female,Bachelor's,2.0,45200,3,3,No,8.9,2.0,13,No
+EMP1181,Finance,Finance Analyst,43,Male,Bachelor's,1.3,53500,3,2,No,1.4,1.3,37,No
+EMP1182,Finance,Finance Analyst,38,Male,Bachelor's,7.9,49900,3,2,No,7.7,7.6,20,No
+EMP1183,Engineering,Software Engineer,42,Female,Bachelor's,4.2,55700,2,2,Yes,7.7,1.0,33,Yes
+EMP1184,Engineering,Software Engineer,30,Female,Bachelor's,10.0,71800,3,3,No,6.4,0.4,24,No
+EMP1185,Marketing,Content Specialist,35,Male,Bachelor's,9.7,39400,4,4,Yes,7.5,2.8,11,No
+EMP1186,Operations,Operations Analyst,29,Female,Bachelor's,1.4,33300,2,2,No,9.1,1.4,0,Yes
+EMP1187,Engineering,Senior Engineer,25,Male,High School,3.3,59500,4,3,No,15.9,3.3,54,No
+EMP1188,Sales,Sales Executive,39,Female,Bachelor's,1.5,41300,4,4,No,6.8,0.8,25,No
+EMP1189,Marketing,Content Specialist,38,Female,High School,1.5,33200,1,3,No,27.3,1.5,0,Yes
+EMP1190,Engineering,Software Engineer,42,Male,Bachelor's,2.6,57200,3,4,No,5.0,2.1,28,No
+EMP1191,Human Resources,HR Executive,41,Female,Bachelor's,5.5,47500,2,3,No,24.2,0.7,32,No
+EMP1192,Engineering,Software Engineer,38,Male,Bachelor's,5.5,69300,3,3,No,14.1,5.5,15,No
+EMP1193,Sales,Sales Executive,41,Female,Bachelor's,5.1,39100,4,2,No,3.8,1.0,15,No
+EMP1194,Marketing,Marketing Executive,36,Female,Master's,3.1,62700,4,2,No,8.9,3.1,24,No
+EMP1195,Sales,Sales Executive,40,Male,Bachelor's,5.7,52900,4,3,No,33.1,2.8,38,No
+EMP1196,Sales,Sales Manager,30,Female,Master's,1.2,77600,2,4,No,5.1,1.2,25,No
+EMP1197,Operations,Operations Analyst,39,Female,Bachelor's,4.2,34200,3,2,No,33.8,4.2,42,No
+EMP1198,Finance,Accountant,42,Male,Bachelor's,3.6,41400,2,4,No,16.2,2.0,38,No
+EMP1199,Sales,Sales Executive,30,Male,High School,2.9,32500,4,2,No,14.3,2.9,21,Yes
+EMP1200,Engineering,Senior Engineer,36,Male,Bachelor's,4.3,60000,2,3,Yes,15.5,3.7,5,Yes
+EMP1201,Marketing,Marketing Manager,31,Female,Bachelor's,1.6,47500,2,4,No,8.7,1.6,21,No
+EMP1202,Human Resources,Recruiter,32,Female,Master's,5.2,54600,1,4,No,5.3,2.8,30,No
+EMP1203,Engineering,Senior Engineer,26,Male,Bachelor's,3.6,70100,2,3,No,11.7,3.6,25,Yes
+EMP1204,Sales,Sales Executive,47,Female,Bachelor's,0.9,40700,2,2,No,14.6,0.9,32,No
+EMP1205,Sales,Sales Executive,45,Female,High School,3.5,31300,1,2,No,16.7,1.5,34,No
+EMP1206,Sales,Sales Executive,41,Male,High School,2.3,29200,4,2,Yes,16.3,1.1,30,No
+EMP1207,Sales,Sales Executive,53,Female,Master's,7.6,56400,4,4,No,19.3,3.3,21,No
+EMP1208,Operations,Operations Analyst,34,Female,High School,1.3,29700,2,2,No,42.6,1.2,30,No
+EMP1209,Sales,Sales Executive,62,Female,High School,1.4,34500,4,3,Yes,13.7,1.4,51,No
+EMP1210,Engineering,Senior Engineer,34,Female,Master's,4.7,77800,3,2,Yes,26.4,1.9,6,No
+EMP1211,Operations,Support Specialist,38,Male,PhD,3.2,61800,4,3,No,17.2,3.2,30,No
+EMP1212,Operations,Operations Analyst,33,Male,Bachelor's,3.0,31100,2,2,No,45.6,3.0,46,Yes
+EMP1213,Sales,Sales Executive,39,Female,Bachelor's,13.8,56400,3,3,Yes,12.3,7.7,10,Yes
+EMP1214,Marketing,Marketing Executive,43,Female,Master's,5.6,50700,2,3,No,11.3,3.0,36,No
+EMP1215,Operations,Operations Analyst,35,Male,Bachelor's,2.7,37000,2,4,Yes,25.3,0.2,38,No
+EMP1216,Marketing,Marketing Manager,51,Female,Bachelor's,0.8,74100,3,4,Yes,25.3,0.2,6,Yes
+EMP1217,Sales,Sales Manager,38,Male,Bachelor's,2.6,74300,3,3,No,9.3,2.6,33,No
+EMP1218,Sales,Account Manager,38,Male,Master's,1.2,85700,3,2,Yes,16.7,0.9,21,No
+EMP1219,Finance,Finance Analyst,28,Male,Master's,1.7,59400,2,4,No,19.5,1.7,23,No
+EMP1220,Engineering,Senior Engineer,40,Female,Bachelor's,1.7,53600,3,4,Yes,18.7,1.7,20,No
+EMP1221,Engineering,Senior Engineer,35,Male,High School,7.2,54500,4,4,No,15.5,1.5,40,No
+EMP1222,Engineering,Software Engineer,31,Female,Bachelor's,1.0,38400,1,3,No,2.1,0.6,23,Yes
+EMP1223,Operations,Operations Analyst,29,Male,Bachelor's,6.7,51800,1,2,Yes,18.9,1.9,18,No
+EMP1224,Human Resources,HR Executive,59,Male,Master's,4.9,47600,2,3,No,19.5,4.5,19,Yes
+EMP1225,Engineering,Software Engineer,34,Male,High School,4.8,56500,2,2,No,16.0,1.4,20,No
+EMP1226,Finance,Finance Manager,24,Male,High School,1.6,76800,2,2,Yes,8.5,1.6,11,No
+EMP1227,Sales,Sales Executive,30,Male,Master's,6.1,41500,1,2,No,30.9,0.6,18,No
+EMP1228,Operations,Operations Analyst,36,Female,Bachelor's,1.4,30700,3,3,Yes,5.2,1.1,25,No
+EMP1229,Operations,Operations Manager,41,Female,Master's,9.2,95300,3,2,No,25.6,1.9,29,No
+EMP1230,Sales,Sales Manager,41,Male,High School,7.3,67800,4,3,No,5.1,6.6,38,No
+EMP1231,Sales,Account Manager,42,Male,Master's,10.3,74500,3,3,Yes,23.5,1.6,27,No
+EMP1232,Engineering,Senior Engineer,31,Female,High School,3.6,49000,2,3,No,5.3,1.4,18,No
+EMP1233,Human Resources,Recruiter,39,Male,High School,3.2,40700,4,1,No,22.5,1.4,12,No
+EMP1234,Operations,Operations Analyst,29,Male,Bachelor's,2.6,43100,3,4,No,35.6,2.6,28,No
+EMP1235,Human Resources,HR Executive,31,Female,Bachelor's,11.0,38800,3,3,Yes,35.7,4.9,23,No
+EMP1236,Marketing,Marketing Executive,28,Female,Bachelor's,5.5,57600,2,3,Yes,30.6,5.5,23,Yes
+EMP1237,Engineering,Software Engineer,26,Female,High School,1.2,52500,3,3,No,12.2,1.2,27,No
+EMP1238,Marketing,Marketing Executive,45,Female,High School,8.5,42800,3,2,Yes,7.4,3.3,30,No
+EMP1239,Sales,Account Manager,42,Female,Master's,3.1,58700,3,3,No,10.8,1.2,27,No
+EMP1240,Sales,Sales Manager,44,Female,Bachelor's,0.2,71400,4,1,No,24.3,0.2,22,No
+EMP1241,Marketing,Marketing Manager,36,Female,Bachelor's,1.9,71700,4,4,No,18.7,0.9,14,Yes
+EMP1242,Marketing,Marketing Executive,43,Female,Master's,7.3,43100,4,1,No,48.3,2.8,17,No
+EMP1243,Sales,Account Manager,21,Male,High School,1.0,54300,3,4,Yes,8.0,1.0,34,No
+EMP1244,Operations,Operations Manager,43,Female,Master's,5.6,107800,4,3,Yes,37.2,5.6,19,No
+EMP1245,Operations,Operations Analyst,38,Male,Bachelor's,8.5,45000,4,1,No,11.5,3.1,8,No
+EMP1246,Finance,Finance Manager,41,Male,Bachelor's,0.7,65900,1,3,No,5.1,0.7,38,No
+EMP1247,Operations,Operations Analyst,39,Male,High School,1.9,26200,3,2,No,15.2,1.9,13,Yes
+EMP1248,Engineering,Software Engineer,28,Male,Master's,3.7,88700,2,4,Yes,18.4,3.7,24,No
+EMP1249,Engineering,Software Engineer,23,Male,Bachelor's,3.0,64700,2,3,No,28.7,0.6,30,No
+EMP1250,Engineering,Software Engineer,30,Female,Bachelor's,1.4,66100,2,3,Yes,8.0,1.4,24,No
+EMP1251,Operations,Operations Manager,41,Male,PhD,2.7,78400,3,3,No,15.2,2.7,0,No
+EMP1252,Finance,Accountant,42,Female,Bachelor's,3.5,59200,1,4,Yes,12.4,1.7,29,No
+EMP1253,Engineering,Software Engineer,24,Male,Master's,1.9,56800,2,3,No,9.3,1.9,40,No
+EMP1254,Engineering,Software Engineer,28,Male,Master's,3.5,70500,1,3,No,34.7,0.4,33,No
+EMP1255,Sales,Account Manager,30,Female,Master's,3.1,75900,3,2,No,18.6,0.8,0,No
+EMP1256,Marketing,Marketing Manager,33,Female,Master's,2.3,91900,4,2,No,1.2,2.3,50,No
+EMP1257,Marketing,Marketing Executive,24,Male,PhD,4.0,62600,4,3,Yes,15.3,1.4,8,No
+EMP1258,Sales,Sales Manager,24,Female,High School,4.0,54400,3,3,No,2.7,1.1,11,No
+EMP1259,Sales,Sales Executive,29,Female,Master's,6.3,52600,2,4,No,14.2,1.4,33,No
+EMP1260,Operations,Support Specialist,37,Female,Master's,6.7,36500,4,3,No,3.2,3.7,29,No
+EMP1261,Sales,Sales Executive,26,Female,Bachelor's,0.9,23400,1,3,No,18.6,0.9,25,No
+EMP1262,Marketing,Content Specialist,35,Male,Bachelor's,1.0,44600,4,3,No,2.7,1.0,17,No
+EMP1263,Engineering,Senior Engineer,45,Male,PhD,5.7,78700,3,3,Yes,5.4,4.1,40,No
+EMP1264,Sales,Sales Executive,25,Female,Bachelor's,2.5,37800,3,3,No,21.7,2.4,24,Yes
+EMP1265,Finance,Finance Analyst,34,Female,Bachelor's,2.2,53500,1,4,No,12.2,0.8,5,No
+EMP1266,Sales,Sales Executive,45,Female,Bachelor's,1.9,47300,1,2,No,3.5,1.9,39,No
+EMP1267,Engineering,Engineering Manager,32,Female,High School,6.4,98100,3,3,No,33.3,2.9,27,No
+EMP1268,Sales,Sales Executive,31,Male,Master's,11.0,76300,3,4,No,8.8,5.9,37,No
+EMP1269,Sales,Sales Executive,46,Male,High School,6.6,42300,4,3,No,10.1,6.6,31,No
+EMP1270,Sales,Sales Executive,33,Female,Bachelor's,2.4,41200,3,2,No,10.8,2.4,53,No
+EMP1271,Sales,Sales Executive,45,Male,Master's,6.2,53900,3,3,No,19.7,5.4,20,No
+EMP1272,Sales,Sales Manager,40,Female,Bachelor's,0.9,49200,2,2,Yes,9.4,0.1,24,Yes
+EMP1273,Sales,Sales Executive,33,Male,Master's,3.0,55000,3,1,No,11.1,1.9,33,No
+EMP1274,Operations,Operations Analyst,40,Male,High School,0.7,18100,2,4,No,26.8,0.7,20,No
+EMP1275,Operations,Operations Analyst,39,Male,Master's,2.5,40400,3,4,No,24.6,2.5,34,Yes
+EMP1276,Engineering,Software Engineer,45,Male,Master's,4.0,69900,3,1,No,10.6,4.0,0,No
+EMP1277,Engineering,Engineering Manager,31,Male,High School,11.0,86600,4,4,No,10.9,3.3,23,No
+EMP1278,Engineering,Software Engineer,36,Female,Bachelor's,7.8,61300,3,3,Yes,1.0,0.3,23,No
+EMP1279,Finance,Finance Manager,35,Female,Bachelor's,0.7,96700,2,4,No,14.1,0.7,22,No
+EMP1280,Finance,Accountant,42,Female,Bachelor's,0.7,52700,4,4,No,22.2,0.7,13,No
+EMP1281,Sales,Sales Executive,27,Male,Master's,1.9,41200,3,4,No,9.0,1.9,35,No
+EMP1282,Sales,Sales Manager,45,Male,Bachelor's,11.1,69900,3,4,Yes,30.0,4.5,18,No
+EMP1283,Sales,Sales Manager,40,Male,Bachelor's,0.7,49100,3,4,Yes,2.3,0.3,26,No
+EMP1284,Engineering,Engineering Manager,25,Male,Bachelor's,2.0,100400,4,3,No,5.7,2.0,24,No
+EMP1285,Operations,Operations Analyst,46,Female,Bachelor's,2.0,35300,2,2,No,28.4,2.0,30,No
+EMP1286,Engineering,Engineering Manager,55,Male,Master's,4.7,72700,3,2,No,21.6,3.2,41,No
+EMP1287,Sales,Account Manager,45,Male,High School,6.3,64500,4,3,No,2.2,1.2,26,No
+EMP1288,Engineering,Software Engineer,48,Female,Bachelor's,5.4,65800,1,2,No,2.7,0.9,34,Yes
+EMP1289,Operations,Operations Analyst,37,Female,Bachelor's,4.3,45700,4,4,No,18.8,4.3,26,No
+EMP1290,Sales,Account Manager,22,Female,Master's,0.9,68800,2,2,No,16.1,0.9,18,Yes
+EMP1291,Marketing,Marketing Manager,21,Female,Bachelor's,1.0,61500,1,4,No,9.9,1.0,22,No
+EMP1292,Sales,Account Manager,38,Male,Bachelor's,8.6,95200,1,3,Yes,29.3,1.5,21,No
+EMP1293,Finance,Finance Analyst,31,Male,Bachelor's,10.6,60800,4,4,No,7.0,9.2,31,No
+EMP1294,Sales,Sales Executive,28,Male,Bachelor's,4.6,47100,4,4,Yes,1.3,4.6,25,No
+EMP1295,Finance,Finance Manager,35,Female,Master's,0.7,76700,2,3,No,19.7,0.7,14,No
+EMP1296,Finance,Finance Analyst,41,Male,Bachelor's,4.7,56900,1,3,Yes,22.9,0.8,21,No
+EMP1297,Human Resources,HR Manager,24,Male,Bachelor's,3.1,49800,2,2,Yes,7.4,0.9,6,No
+EMP1298,Marketing,Marketing Executive,32,Female,Master's,0.8,43600,2,4,Yes,4.3,0.8,22,No
+EMP1299,Marketing,Marketing Manager,49,Male,Bachelor's,1.4,53200,3,4,Yes,1.4,1.4,24,No
+EMP1300,Operations,Operations Analyst,27,Female,Bachelor's,1.6,32700,2,2,No,12.1,0.5,46,No
+EMP1301,Marketing,Marketing Executive,43,Female,Bachelor's,5.7,55200,2,1,No,15.6,1.5,40,No
+EMP1302,Sales,Sales Executive,32,Female,High School,10.3,39800,1,3,No,24.0,3.2,12,No
+EMP1303,Operations,Operations Manager,41,Female,Master's,5.1,79400,3,2,No,16.3,2.2,26,No
+EMP1304,Engineering,Senior Engineer,45,Male,Master's,5.9,91000,3,4,No,7.9,5.9,27,No
+EMP1305,Finance,Finance Manager,42,Female,Master's,3.3,87700,3,2,No,14.1,3.2,21,No
+EMP1306,Engineering,Engineering Manager,44,Female,Master's,2.2,117500,3,4,No,24.9,2.2,22,No
+EMP1307,Engineering,Engineering Manager,26,Female,Bachelor's,5.2,104400,4,4,Yes,15.4,5.1,20,No
+EMP1308,Operations,Operations Analyst,45,Female,Bachelor's,4.3,40400,3,4,No,22.4,4.3,46,No
+EMP1309,Engineering,Engineering Manager,29,Female,Bachelor's,1.7,100400,4,3,Yes,4.6,1.5,19,No
+EMP1310,Sales,Sales Executive,38,Female,Master's,4.1,63600,3,2,Yes,19.2,0.8,28,Yes
+EMP1311,Engineering,Software Engineer,38,Male,Master's,3.5,61700,1,4,No,16.3,3.0,0,No
+EMP1312,Engineering,Software Engineer,40,Female,Bachelor's,2.7,47700,4,3,Yes,9.3,2.7,34,No
+EMP1313,Sales,Sales Manager,39,Male,Bachelor's,2.1,53200,3,4,Yes,25.2,2.1,38,No
+EMP1314,Engineering,Senior Engineer,29,Female,Master's,4.6,82100,3,2,No,42.2,3.5,11,No
+EMP1315,Engineering,Senior Engineer,25,Male,Master's,2.2,78200,2,1,Yes,2.1,2.2,18,No
+EMP1316,Engineering,Senior Engineer,43,Male,Master's,13.1,79400,3,4,No,9.7,1.9,29,No
+EMP1317,Engineering,Software Engineer,38,Female,Bachelor's,5.0,40000,4,4,No,11.4,3.6,24,Yes
+EMP1318,Operations,Operations Manager,46,Female,Bachelor's,4.7,56700,2,2,No,12.1,0.8,30,No
+EMP1319,Engineering,Software Engineer,36,Male,Bachelor's,3.0,62000,1,3,No,7.2,1.1,21,No
+EMP1320,Human Resources,Recruiter,24,Female,Bachelor's,2.5,39000,2,1,Yes,2.6,2.5,46,No
+EMP1321,Finance,Finance Analyst,44,Male,Master's,0.5,55300,3,3,No,10.1,0.5,16,Yes
+EMP1322,Engineering,Software Engineer,33,Female,Bachelor's,1.8,50100,4,2,No,11.5,1.8,56,No
+EMP1323,Engineering,Senior Engineer,39,Female,Bachelor's,0.7,61200,3,2,No,9.4,0.7,39,No
+EMP1324,Operations,Operations Analyst,30,Male,Bachelor's,0.7,37000,4,2,No,11.7,0.7,34,No
+EMP1325,Finance,Finance Analyst,50,Male,Bachelor's,1.2,49900,3,2,No,14.3,1.2,12,No
+EMP1326,Operations,Support Specialist,29,Female,Bachelor's,8.0,45400,2,3,No,10.4,6.2,35,No
+EMP1327,Marketing,Marketing Executive,33,Male,High School,8.0,46800,2,2,No,7.1,3.0,31,No
+EMP1328,Operations,Operations Manager,37,Male,Master's,1.9,72100,2,3,Yes,11.7,1.9,0,No
+EMP1329,Operations,Operations Analyst,27,Female,Bachelor's,0.9,30100,3,3,No,15.1,0.9,7,No
+EMP1330,Engineering,Software Engineer,39,Female,Bachelor's,2.4,59200,1,3,No,12.5,2.3,28,No
+EMP1331,Marketing,Marketing Executive,50,Female,Bachelor's,5.7,51800,2,3,No,44.1,2.5,22,No
+EMP1332,Sales,Account Manager,32,Female,Bachelor's,6.9,82900,4,2,No,15.9,0.4,18,No
+EMP1333,Operations,Operations Analyst,39,Male,Master's,4.1,49700,3,1,Yes,12.1,2.2,37,Yes
+EMP1334,Finance,Finance Analyst,21,Female,Master's,1.0,46100,1,4,No,6.3,1.0,13,No
+EMP1335,Sales,Sales Executive,36,Female,High School,4.3,31400,3,4,No,6.4,4.3,19,No
+EMP1336,Operations,Operations Analyst,33,Male,PhD,0.7,46000,3,4,No,9.4,0.7,16,No
+EMP1337,Sales,Sales Executive,29,Male,Master's,1.0,46400,4,4,Yes,9.7,1.0,30,No
+EMP1338,Marketing,Content Specialist,45,Male,Bachelor's,10.6,51800,3,3,No,9.4,0.2,3,No
+EMP1339,Sales,Sales Executive,33,Male,Bachelor's,4.0,34000,1,4,Yes,16.4,2.9,18,No
+EMP1340,Human Resources,HR Executive,34,Female,Bachelor's,0.4,30000,2,3,No,24.6,0.4,3,No
+EMP1341,Sales,Sales Executive,33,Male,Master's,4.8,33300,2,4,No,19.8,3.1,20,No
+EMP1342,Human Resources,Recruiter,21,Female,Bachelor's,1.0,18700,3,4,No,18.2,1.0,33,No
+EMP1343,Marketing,Marketing Manager,26,Female,Bachelor's,6.0,70900,3,4,Yes,5.7,1.2,33,No
+EMP1344,Operations,Support Specialist,44,Female,Master's,6.8,68500,3,3,Yes,27.2,2.9,15,Yes
+EMP1345,Marketing,Content Specialist,21,Male,Master's,1.0,61000,3,2,No,6.1,0.5,30,No
+EMP1346,Marketing,Content Specialist,29,Male,Bachelor's,4.0,36800,2,2,No,14.9,3.3,22,No
+EMP1347,Human Resources,HR Executive,33,Female,Master's,8.6,56500,1,2,Yes,17.4,4.9,40,Yes
+EMP1348,Engineering,Senior Engineer,51,Male,High School,9.1,46200,2,4,No,27.7,3.9,22,No
+EMP1349,Operations,Operations Analyst,43,Male,Master's,1.6,34300,3,3,Yes,38.9,1.5,0,Yes
+EMP1350,Sales,Sales Executive,31,Female,Bachelor's,5.4,35000,3,2,No,9.1,4.6,35,No
+EMP1351,Operations,Operations Analyst,47,Male,High School,2.1,30300,4,3,No,14.0,2.1,18,No
+EMP1352,Sales,Sales Executive,30,Female,PhD,1.4,51600,2,2,Yes,26.0,1.4,21,No
+EMP1353,Operations,Operations Analyst,45,Male,Bachelor's,9.1,47500,3,3,No,41.1,7.0,28,Yes
+EMP1354,Operations,Operations Manager,24,Female,High School,4.0,63300,2,2,No,9.9,3.5,7,No
+EMP1355,Engineering,Senior Engineer,45,Female,Bachelor's,4.3,56200,3,3,No,5.9,0.8,25,No
+EMP1356,Operations,Operations Analyst,33,Female,Bachelor's,1.7,36600,1,3,No,3.5,1.0,30,Yes
+EMP1357,Marketing,Content Specialist,27,Female,High School,7.0,34500,3,3,No,2.2,3.5,28,No
+EMP1358,Marketing,Marketing Executive,34,Male,Bachelor's,1.5,31500,2,3,No,6.8,1.5,17,Yes
+EMP1359,Engineering,Software Engineer,38,Male,Master's,1.2,48900,2,2,No,22.6,1.2,36,No
+EMP1360,Operations,Operations Analyst,32,Female,Master's,3.5,50600,3,3,No,23.5,3.5,12,No
+EMP1361,Human Resources,HR Manager,41,Male,High School,5.7,59300,2,2,Yes,15.9,0.7,16,Yes
+EMP1362,Sales,Account Manager,31,Male,Bachelor's,2.6,45000,3,3,No,9.6,2.6,22,No
+EMP1363,Sales,Sales Executive,41,Male,Master's,4.0,48500,2,3,No,16.5,2.0,28,Yes
+EMP1364,Sales,Sales Manager,40,Male,High School,2.1,46300,4,3,Yes,12.7,2.1,20,No
+EMP1365,Operations,Support Specialist,35,Female,Bachelor's,2.3,47000,2,4,No,9.9,0.7,39,No
+EMP1366,Engineering,Software Engineer,32,Female,High School,11.4,58700,3,2,Yes,15.4,4.3,28,Yes
+EMP1367,Marketing,Content Specialist,37,Male,Bachelor's,3.2,47100,4,4,No,9.2,3.2,25,No
+EMP1368,Operations,Operations Analyst,41,Male,Bachelor's,8.9,53300,3,2,No,15.3,8.9,27,No
+EMP1369,Engineering,Software Engineer,54,Male,Master's,0.6,53600,2,3,No,17.1,0.6,33,No
+EMP1370,Finance,Finance Analyst,44,Male,PhD,7.4,74900,3,4,No,20.2,5.4,27,No
+EMP1371,Marketing,Marketing Executive,44,Female,Bachelor's,1.8,44100,1,3,Yes,2.7,0.9,2,No
+EMP1372,Engineering,Engineering Manager,62,Male,Bachelor's,6.2,99900,3,4,No,27.4,6.2,37,No
+EMP1373,Engineering,Senior Engineer,40,Female,Bachelor's,1.8,57900,3,4,No,11.5,0.5,25,No
+EMP1374,Engineering,Software Engineer,40,Female,High School,2.5,37700,3,2,Yes,39.2,2.5,32,Yes
+EMP1375,Sales,Sales Manager,42,Female,Master's,1.3,76300,4,4,No,22.7,1.3,19,No
+EMP1376,Sales,Sales Executive,27,Female,Bachelor's,6.3,41000,2,4,No,6.1,0.6,2,No
+EMP1377,Human Resources,HR Executive,32,Male,Master's,7.0,56000,1,3,No,18.4,1.9,0,Yes
+EMP1378,Engineering,Software Engineer,32,Female,Bachelor's,1.8,62800,2,1,No,26.1,1.8,13,No
+EMP1379,Engineering,Software Engineer,42,Male,High School,0.8,49500,3,2,No,10.3,0.8,30,No
+EMP1380,Marketing,Marketing Executive,35,Male,Bachelor's,8.8,53100,2,4,No,5.7,2.2,40,No
+EMP1381,Operations,Operations Manager,37,Male,Bachelor's,2.0,66300,3,4,No,4.9,2.0,28,No
+EMP1382,Human Resources,HR Executive,45,Male,Master's,3.1,53100,3,4,No,3.4,2.4,11,No
+EMP1383,Marketing,Marketing Executive,43,Female,Bachelor's,1.6,49900,4,2,No,1.5,1.6,15,No
+EMP1384,Engineering,Software Engineer,35,Female,Bachelor's,5.8,61900,3,1,No,11.6,1.5,40,Yes
+EMP1385,Engineering,Engineering Manager,30,Female,Bachelor's,5.9,100100,1,3,No,5.1,0.3,8,Yes
+EMP1386,Human Resources,HR Manager,46,Female,Bachelor's,9.8,84800,2,2,Yes,7.4,2.5,49,No
+EMP1387,Operations,Operations Analyst,43,Male,Master's,7.6,47000,3,2,Yes,39.8,2.8,47,Yes
+EMP1388,Human Resources,HR Executive,22,Female,High School,2.0,26000,2,1,No,17.2,1.4,50,Yes
+EMP1389,Sales,Sales Executive,33,Female,High School,3.3,37500,2,2,Yes,5.9,3.3,29,No
+EMP1390,Finance,Finance Analyst,37,Female,High School,3.0,40300,2,2,No,52.1,0.4,20,No
+EMP1391,Operations,Operations Analyst,43,Male,Bachelor's,5.8,33500,3,3,No,15.2,3.3,28,No
+EMP1392,Sales,Sales Manager,44,Male,Bachelor's,3.2,70300,4,2,No,49.1,0.8,35,No
+EMP1393,Operations,Support Specialist,38,Female,High School,7.7,47300,2,3,No,33.7,0.6,16,No
+EMP1394,Operations,Operations Manager,41,Male,Bachelor's,1.5,44000,2,3,No,15.6,1.5,11,No
+EMP1395,Sales,Sales Executive,37,Male,Bachelor's,0.6,42900,3,4,No,11.6,0.5,21,No
+EMP1396,Engineering,Senior Engineer,30,Male,High School,5.3,31600,2,3,No,22.4,0.2,15,No
+EMP1397,Marketing,Marketing Executive,34,Female,Master's,2.3,46100,4,3,No,14.7,2.3,39,No
+EMP1398,Engineering,Software Engineer,36,Male,Bachelor's,1.3,69600,3,3,Yes,8.6,0.9,17,No
+EMP1399,Engineering,Engineering Manager,36,Female,Bachelor's,14.0,106900,3,3,Yes,8.2,4.0,25,No
+EMP1400,Engineering,Software Engineer,21,Female,Bachelor's,1.0,54000,4,3,No,24.9,1.0,36,No
+EMP1401,Engineering,Engineering Manager,33,Male,Bachelor's,1.0,99100,3,3,Yes,5.9,1.0,39,No
+EMP1402,Finance,Finance Manager,36,Male,Master's,2.0,62400,2,3,No,24.6,2.0,27,No
+EMP1403,Marketing,Marketing Executive,34,Female,Bachelor's,2.8,42400,3,3,No,13.0,2.8,29,No
+EMP1404,Sales,Account Manager,34,Male,Bachelor's,5.2,68400,3,2,No,2.8,4.1,12,No
+EMP1405,Human Resources,HR Executive,40,Female,Master's,2.1,60300,3,2,No,26.0,2.1,36,No
+EMP1406,Finance,Finance Analyst,27,Male,Master's,3.1,46400,4,2,Yes,6.0,1.3,39,No
+EMP1407,Engineering,Software Engineer,22,Male,Master's,2.0,61900,2,3,No,6.8,2.0,2,No
+EMP1408,Marketing,Marketing Executive,33,Male,Bachelor's,5.0,38300,3,3,No,10.7,1.0,45,No
+EMP1409,Sales,Sales Executive,42,Male,High School,3.3,29000,2,3,Yes,12.1,3.3,16,No
+EMP1410,Human Resources,HR Executive,50,Male,Bachelor's,11.3,60400,2,1,Yes,15.7,1.9,31,Yes
+EMP1411,Operations,Operations Manager,43,Male,Bachelor's,5.9,65300,3,2,No,25.1,2.3,25,Yes
+EMP1412,Operations,Operations Analyst,24,Male,Bachelor's,4.0,35800,3,2,Yes,24.5,4.0,23,Yes
+EMP1413,Sales,Sales Manager,34,Male,Master's,5.5,69400,3,3,No,8.0,3.9,22,No
+EMP1414,Finance,Finance Analyst,38,Female,Bachelor's,7.8,51200,2,2,No,8.2,1.4,12,No
+EMP1415,Sales,Sales Manager,38,Male,Bachelor's,4.2,61400,1,1,Yes,23.3,0.4,30,Yes
+EMP1416,Engineering,Senior Engineer,41,Female,Bachelor's,1.4,43000,3,1,No,5.1,1.4,21,Yes
+EMP1417,Sales,Sales Executive,28,Male,Bachelor's,4.8,40700,3,3,Yes,12.9,0.5,8,No
+EMP1418,Marketing,Marketing Executive,37,Female,Bachelor's,5.3,42800,4,2,No,32.0,2.3,12,No
+EMP1419,Sales,Sales Executive,40,Female,Master's,8.6,48500,3,3,No,9.0,5.0,8,No
+EMP1420,Finance,Finance Manager,43,Male,Bachelor's,1.3,77600,4,3,Yes,3.4,0.6,18,No
+EMP1421,Operations,Operations Analyst,29,Female,Master's,1.6,45100,4,4,No,6.0,1.6,30,No
+EMP1422,Sales,Account Manager,33,Female,Bachelor's,3.7,59900,2,3,No,6.4,3.7,15,No
+EMP1423,Sales,Sales Executive,21,Male,Master's,1.0,44000,3,1,No,5.6,1.0,36,No
+EMP1424,Sales,Sales Executive,31,Female,Bachelor's,1.1,50500,3,2,Yes,10.3,1.1,23,No
+EMP1425,Operations,Operations Analyst,32,Female,Master's,1.3,57600,4,4,Yes,48.5,1.3,21,No
+EMP1426,Marketing,Marketing Executive,27,Male,Master's,6.6,45900,3,2,No,18.0,1.7,24,No
+EMP1427,Sales,Sales Executive,37,Female,Bachelor's,1.1,32100,3,4,No,11.1,1.1,41,Yes
+EMP1428,Finance,Finance Manager,36,Female,Bachelor's,1.7,63400,2,3,No,11.9,1.2,8,No
+EMP1429,Sales,Sales Executive,21,Female,Master's,1.0,52600,3,1,Yes,7.1,1.0,44,No
+EMP1430,Marketing,Content Specialist,38,Female,Bachelor's,5.6,42900,4,2,Yes,11.8,3.0,36,No
+EMP1431,Finance,Finance Analyst,28,Female,Master's,2.1,58400,4,4,No,31.1,2.1,24,No
+EMP1432,Marketing,Marketing Manager,40,Female,Master's,5.1,104400,2,4,Yes,13.3,1.5,38,No
+EMP1433,Operations,Operations Analyst,25,Male,Master's,4.4,46900,2,4,No,24.4,4.4,20,No
+EMP1434,Marketing,Marketing Executive,36,Male,Bachelor's,3.2,47300,3,2,No,22.2,1.0,27,No
+EMP1435,Sales,Sales Manager,34,Female,Bachelor's,2.6,69600,3,3,Yes,47.0,2.0,18,Yes
+EMP1436,Sales,Sales Manager,39,Female,PhD,5.0,74900,4,2,No,21.9,1.7,36,No
+EMP1437,Sales,Sales Executive,37,Male,Bachelor's,1.2,44100,2,2,Yes,44.9,1.2,16,Yes
+EMP1438,Engineering,Engineering Manager,34,Male,High School,4.9,75700,4,3,No,25.7,1.2,23,No
+EMP1439,Marketing,Marketing Executive,23,Female,High School,3.0,44000,3,4,Yes,15.7,3.0,32,No
+EMP1440,Operations,Operations Analyst,23,Female,Master's,3.0,40900,2,3,No,6.6,3.0,37,Yes
+EMP1441,Finance,Accountant,31,Female,Bachelor's,1.6,42700,1,3,No,24.3,0.7,14,No
+EMP1442,Sales,Sales Manager,36,Male,Bachelor's,8.8,59900,3,2,Yes,25.7,6.3,33,Yes
+EMP1443,Marketing,Marketing Executive,31,Male,Bachelor's,2.1,34900,2,3,No,26.2,2.1,12,Yes
+EMP1444,Sales,Sales Executive,41,Male,Master's,2.4,43700,4,1,No,1.0,2.4,0,No
+EMP1445,Engineering,Software Engineer,34,Female,Bachelor's,3.1,34900,3,4,No,8.8,2.6,15,No
+EMP1446,Operations,Operations Analyst,28,Female,Master's,5.5,46500,3,1,Yes,17.9,0.3,34,Yes
+EMP1447,Human Resources,Recruiter,34,Female,Master's,4.2,45300,2,3,Yes,9.4,0.6,24,No
+EMP1448,Operations,Operations Analyst,38,Female,PhD,0.8,55900,4,2,No,8.2,0.8,18,Yes
+EMP1449,Sales,Sales Executive,39,Female,Master's,3.5,51600,3,3,No,7.1,1.0,25,No
+EMP1450,Operations,Operations Analyst,52,Male,Bachelor's,3.8,34600,4,2,No,2.9,3.8,24,No
+EMP1451,Sales,Sales Executive,30,Female,Bachelor's,8.9,44400,4,3,No,17.2,0.6,31,No
+EMP1452,Finance,Finance Analyst,35,Male,High School,2.8,39800,3,3,No,7.7,0.5,5,No
+EMP1453,Operations,Operations Analyst,40,Female,PhD,5.2,68300,4,3,Yes,9.0,3.9,23,No
+EMP1454,Sales,Account Manager,36,Female,Bachelor's,16.0,71300,3,4,No,11.1,3.4,25,No
+EMP1455,Sales,Sales Executive,32,Male,Bachelor's,7.9,41200,3,2,No,19.2,2.8,8,No
+EMP1456,Sales,Sales Executive,23,Male,Master's,1.5,37400,2,3,No,15.4,1.5,7,No
+EMP1457,Human Resources,HR Executive,32,Female,High School,6.1,29400,2,4,No,14.9,1.4,20,No
+EMP1458,Engineering,Senior Engineer,27,Male,Master's,4.9,74900,3,2,No,1.2,1.7,24,No
+EMP1459,Marketing,Marketing Executive,21,Female,High School,1.0,34500,2,4,No,24.7,1.0,24,Yes
+EMP1460,Operations,Operations Analyst,29,Female,Bachelor's,6.1,50500,3,4,No,37.6,3.0,17,No
+EMP1461,Operations,Support Specialist,27,Female,Bachelor's,1.5,42100,4,4,Yes,14.6,1.1,17,No
+EMP1462,Sales,Sales Executive,41,Female,Bachelor's,2.1,53800,3,3,No,5.0,2.1,19,No
+EMP1463,Human Resources,HR Manager,41,Male,Bachelor's,3.1,64200,1,3,No,8.4,0.7,28,No
+EMP1464,Engineering,Engineering Manager,28,Female,Master's,2.6,97900,3,3,No,5.2,1.9,39,No
+EMP1465,Operations,Operations Manager,34,Male,Bachelor's,5.7,51300,1,3,No,34.7,0.8,0,No
+EMP1466,Operations,Operations Analyst,21,Male,Bachelor's,1.0,39400,4,4,Yes,9.0,1.0,31,No
+EMP1467,Operations,Operations Manager,32,Female,Master's,2.4,69100,3,2,No,15.1,2.4,23,No
+EMP1468,Human Resources,Recruiter,39,Female,Master's,7.8,59700,3,4,No,10.8,1.0,30,No
+EMP1469,Sales,Sales Manager,43,Female,High School,5.5,51000,3,3,Yes,18.6,1.7,38,No
+EMP1470,Engineering,Software Engineer,30,Male,Master's,1.0,67600,3,2,No,6.2,1.0,15,No
+EMP1471,Engineering,Software Engineer,45,Male,High School,0.9,46400,2,3,No,14.7,0.9,35,No
+EMP1472,Engineering,Senior Engineer,23,Male,Bachelor's,2.4,57100,2,4,Yes,9.1,1.1,9,No
+EMP1473,Sales,Sales Executive,25,Female,Bachelor's,1.1,33500,3,3,No,27.0,1.1,26,No
+EMP1474,Sales,Sales Executive,42,Female,Master's,7.0,63100,4,4,Yes,1.3,2.6,21,No
+EMP1475,Engineering,Software Engineer,50,Male,High School,2.2,62900,1,2,No,9.9,2.2,25,No
+EMP1476,Engineering,Software Engineer,40,Female,High School,5.2,43600,2,4,No,25.3,1.6,12,No
+EMP1477,Engineering,Software Engineer,36,Male,Master's,6.0,81900,2,3,No,23.3,3.5,29,No
+EMP1478,Operations,Operations Manager,21,Female,High School,0.5,28500,3,4,Yes,3.1,0.5,43,No
+EMP1479,Operations,Operations Analyst,21,Female,Bachelor's,1.0,39300,1,2,No,21.5,1.0,12,Yes
+EMP1480,Engineering,Senior Engineer,37,Male,Master's,3.0,47500,4,3,No,5.7,3.0,26,No
+EMP1481,Engineering,Software Engineer,33,Male,Bachelor's,4.4,54600,1,4,No,7.3,3.7,34,No
+EMP1482,Sales,Sales Manager,27,Male,Bachelor's,6.7,55100,3,1,No,24.3,1.9,20,No
+EMP1483,Operations,Operations Analyst,37,Female,Bachelor's,14.5,50700,2,3,Yes,9.7,5.0,40,No
+EMP1484,Engineering,Software Engineer,37,Male,PhD,10.5,105200,3,4,No,2.9,3.2,19,No
+EMP1485,Sales,Sales Executive,44,Male,Bachelor's,3.4,28600,2,3,Yes,4.5,0.3,23,No
+EMP1486,Engineering,Senior Engineer,37,Male,High School,3.4,46800,3,4,No,13.1,2.3,12,No
+EMP1487,Engineering,Software Engineer,46,Male,Bachelor's,9.8,64100,4,3,No,9.5,5.1,26,No
+EMP1488,Sales,Sales Executive,36,Male,Bachelor's,3.6,51200,2,4,No,9.3,3.6,24,Yes
+EMP1489,Operations,Operations Analyst,35,Male,PhD,2.2,54900,4,3,No,18.4,0.9,32,No
+EMP1490,Operations,Operations Analyst,45,Female,Bachelor's,7.1,35000,2,3,No,16.1,4.8,16,No
+EMP1491,Operations,Operations Manager,28,Female,High School,4.5,53500,3,4,No,10.0,2.6,16,No
+EMP1492,Operations,Support Specialist,60,Male,Bachelor's,0.9,44100,3,3,No,23.6,0.7,30,No
+EMP1493,Operations,Operations Analyst,39,Female,High School,2.8,36000,2,1,Yes,18.5,0.8,41,No
+EMP1494,Engineering,Senior Engineer,39,Female,Bachelor's,1.1,45500,3,2,No,15.4,0.9,32,No
+EMP1495,Marketing,Marketing Manager,40,Male,PhD,0.2,76800,1,3,No,8.3,0.2,46,No
+EMP1496,Operations,Operations Manager,52,Female,Master's,11.5,76300,3,3,No,26.1,0.6,31,No
+EMP1497,Engineering,Software Engineer,43,Male,High School,3.9,46200,3,3,Yes,9.2,2.7,30,Yes
+EMP1498,Operations,Operations Analyst,22,Male,Bachelor's,2.0,26700,4,3,No,9.9,0.2,32,No
+EMP1499,Engineering,Engineering Manager,48,Female,High School,2.4,73900,2,4,No,35.2,1.1,42,No
+EMP1500,Engineering,Senior Engineer,33,Male,High School,3.6,61100,4,2,Yes,6.0,1.8,39,No
+EMP1501,Marketing,Marketing Executive,37,Female,Bachelor's,2.4,38800,2,3,No,6.0,1.1,11,Yes
+EMP1502,Finance,Finance Manager,25,Male,Bachelor's,1.5,74800,3,3,No,10.2,0.5,34,No
+EMP1503,Finance,Finance Analyst,40,Male,Master's,2.5,58200,2,2,Yes,4.9,2.5,27,No
+EMP1504,Engineering,Software Engineer,30,Female,Master's,9.2,107700,2,3,Yes,5.0,1.1,22,No
+EMP1505,Operations,Operations Manager,37,Female,Bachelor's,6.9,66400,1,3,No,34.5,2.2,3,No
+EMP1506,Marketing,Marketing Manager,34,Female,Master's,2.5,88700,3,4,Yes,10.1,2.5,6,No
+EMP1507,Engineering,Engineering Manager,52,Female,Bachelor's,12.3,99200,2,3,No,15.7,1.3,20,No
+EMP1508,Marketing,Marketing Manager,53,Female,Bachelor's,3.4,65900,3,1,No,3.4,1.4,6,Yes
+EMP1509,Engineering,Software Engineer,36,Male,Master's,1.9,65800,4,3,No,5.6,0.7,20,No
+EMP1510,Sales,Sales Executive,37,Female,High School,4.7,32100,2,4,No,37.7,4.7,33,No
+EMP1511,Sales,Sales Executive,33,Male,Bachelor's,10.2,48000,1,3,Yes,5.0,2.5,17,No
+EMP1512,Finance,Finance Manager,45,Female,Master's,8.9,110900,2,2,No,16.1,4.8,25,No
+EMP1513,Sales,Sales Executive,33,Male,Bachelor's,1.9,33700,1,4,Yes,1.0,1.9,11,Yes
+EMP1514,Engineering,Software Engineer,32,Female,Master's,1.3,64600,3,2,No,3.2,1.3,28,Yes
+EMP1515,Engineering,Software Engineer,44,Female,Bachelor's,2.7,62800,3,2,No,10.0,2.7,30,No
+EMP1516,Sales,Account Manager,31,Male,Master's,5.3,65500,2,3,No,23.1,2.8,7,Yes
+EMP1517,Engineering,Senior Engineer,36,Female,High School,6.3,64800,2,3,Yes,12.5,1.4,15,No
+EMP1518,Marketing,Marketing Executive,23,Male,High School,3.0,36600,3,4,No,10.7,1.2,9,No
+EMP1519,Sales,Sales Manager,42,Female,Bachelor's,4.1,64500,2,1,Yes,19.5,2.5,30,No
+EMP1520,Marketing,Content Specialist,52,Male,Master's,4.2,35200,3,4,Yes,14.5,3.0,26,No
+EMP1521,Finance,Accountant,42,Male,High School,4.0,40700,4,3,No,2.4,0.2,23,No
+EMP1522,Engineering,Software Engineer,48,Male,Master's,7.3,80400,2,4,No,11.9,1.6,22,No
+EMP1523,Sales,Sales Manager,29,Female,Bachelor's,6.4,88700,3,4,No,8.4,2.9,28,No
+EMP1524,Operations,Operations Manager,38,Female,Bachelor's,1.9,65400,4,3,No,10.4,1.9,28,No
+EMP1525,Sales,Account Manager,28,Female,Bachelor's,5.9,81000,3,2,No,8.2,2.2,18,No
+EMP1526,Engineering,Software Engineer,34,Female,High School,7.0,45500,3,2,Yes,12.0,3.4,16,Yes
+EMP1527,Human Resources,HR Executive,43,Female,Master's,7.4,52500,4,4,No,16.5,1.2,23,No
+EMP1528,Human Resources,HR Executive,37,Male,Bachelor's,4.5,50300,3,3,Yes,3.9,3.3,22,No
+EMP1529,Marketing,Marketing Executive,24,Male,Bachelor's,4.0,37400,3,3,No,6.9,3.0,49,Yes
+EMP1530,Engineering,Software Engineer,25,Male,Bachelor's,3.5,66900,3,4,No,19.1,3.5,19,No
+EMP1531,Operations,Operations Analyst,24,Female,Bachelor's,3.8,43600,3,4,No,20.8,3.8,27,Yes
+EMP1532,Operations,Operations Analyst,40,Female,Bachelor's,11.1,50300,3,3,No,31.3,5.4,30,Yes
+EMP1533,Engineering,Software Engineer,54,Male,Master's,3.9,65800,2,4,No,12.7,1.9,41,Yes
+EMP1534,Operations,Operations Manager,48,Female,Bachelor's,2.0,50600,4,1,Yes,6.6,0.7,14,No
+EMP1535,Sales,Sales Executive,21,Female,Bachelor's,1.0,48100,2,3,No,7.0,1.0,40,Yes
+EMP1536,Sales,Sales Executive,48,Female,Bachelor's,6.2,48800,2,4,No,12.4,6.2,22,No
+EMP1537,Operations,Support Specialist,44,Male,Bachelor's,7.2,45600,2,1,No,5.6,2.6,54,No
+EMP1538,Sales,Account Manager,23,Male,Bachelor's,1.5,58600,2,2,Yes,29.9,1.5,28,Yes
+EMP1539,Sales,Sales Executive,33,Female,Bachelor's,9.6,49200,3,4,No,8.2,4.8,9,No
+EMP1540,Marketing,Content Specialist,45,Male,Bachelor's,6.1,47800,2,3,No,27.1,2.5,22,Yes
+EMP1541,Human Resources,HR Manager,41,Female,Master's,9.2,85800,3,1,No,4.9,6.1,40,No
+EMP1542,Operations,Operations Analyst,25,Female,PhD,1.0,55700,3,2,No,10.4,0.6,25,No
+EMP1543,Marketing,Marketing Manager,41,Male,Master's,7.6,72300,2,2,No,9.2,3.6,23,No
+EMP1544,Human Resources,HR Executive,21,Female,Master's,1.0,34500,2,2,No,3.3,1.0,33,Yes
+EMP1545,Sales,Sales Manager,34,Male,Bachelor's,2.9,65500,3,4,Yes,9.8,2.9,20,No
+EMP1546,Engineering,Software Engineer,46,Female,Master's,6.2,53200,3,3,No,14.5,6.2,21,No
+EMP1547,Engineering,Software Engineer,36,Female,High School,1.3,43300,2,3,No,1.2,0.5,13,No
+EMP1548,Sales,Sales Manager,32,Male,Bachelor's,2.4,58800,2,1,No,17.6,2.4,45,No
+EMP1549,Marketing,Marketing Manager,44,Female,Bachelor's,1.0,70500,2,3,No,15.4,1.0,9,No
+EMP1550,Engineering,Software Engineer,44,Male,High School,6.1,72100,1,2,Yes,11.8,1.1,26,No
+EMP1551,Engineering,Software Engineer,47,Female,PhD,1.9,52700,1,4,No,20.2,1.9,30,No
+EMP1552,Sales,Sales Executive,43,Male,Master's,3.7,66300,4,4,No,21.1,0.7,24,No
+EMP1553,Sales,Sales Executive,45,Female,Bachelor's,4.9,41000,1,3,No,55.0,3.4,9,Yes
+EMP1554,Finance,Finance Manager,42,Female,Bachelor's,4.6,85500,1,4,Yes,3.2,1.0,12,No
+EMP1555,Sales,Sales Executive,38,Male,Bachelor's,4.3,32400,4,1,No,32.9,3.3,30,Yes
+EMP1556,Sales,Sales Executive,37,Female,Bachelor's,4.3,48500,3,2,No,23.9,1.1,15,No
+EMP1557,Engineering,Senior Engineer,34,Female,Master's,1.1,64600,3,3,No,15.4,1.1,0,Yes
+EMP1558,Engineering,Software Engineer,26,Male,PhD,3.1,78000,3,2,No,5.0,1.7,29,No
+EMP1559,Operations,Operations Analyst,28,Male,Bachelor's,4.2,27300,4,4,No,8.7,2.2,14,No
+EMP1560,Engineering,Senior Engineer,34,Male,Bachelor's,3.9,59400,1,2,No,7.7,2.4,32,No
+EMP1561,Sales,Sales Executive,38,Male,Bachelor's,3.3,46000,2,4,Yes,10.9,1.7,22,Yes
+EMP1562,Engineering,Software Engineer,48,Male,High School,2.1,45400,4,2,No,19.6,0.9,21,No
+EMP1563,Finance,Finance Analyst,36,Male,Bachelor's,4.5,60500,4,2,No,28.8,4.5,25,No
+EMP1564,Operations,Operations Analyst,45,Male,High School,5.1,41600,4,3,No,39.2,2.5,10,No
+EMP1565,Operations,Operations Analyst,45,Female,High School,2.6,28800,2,4,No,8.7,2.6,14,No
+EMP1566,Operations,Operations Manager,34,Female,Bachelor's,7.2,83700,4,3,No,13.6,1.7,21,No
+EMP1567,Marketing,Marketing Manager,41,Male,High School,9.7,72100,2,3,Yes,5.9,9.7,10,No
+EMP1568,Sales,Sales Executive,34,Male,Master's,3.8,49100,3,1,No,24.6,2.6,33,Yes
+EMP1569,Engineering,Software Engineer,47,Female,High School,1.9,47500,4,1,No,16.1,1.9,20,No
+EMP1570,Operations,Operations Manager,41,Female,Master's,1.3,67200,2,1,No,10.1,1.3,7,No
+EMP1571,Engineering,Software Engineer,26,Female,Bachelor's,2.9,32900,2,4,No,3.0,2.9,17,Yes
+EMP1572,Finance,Finance Manager,37,Male,High School,3.6,70300,3,2,No,13.8,2.1,25,No
+EMP1573,Engineering,Software Engineer,50,Male,High School,1.2,35500,4,2,Yes,14.9,1.2,19,No
+EMP1574,Marketing,Marketing Manager,34,Female,Master's,2.8,95700,1,3,Yes,2.1,1.5,29,No
+EMP1575,Finance,Finance Analyst,40,Male,Bachelor's,7.0,68900,4,3,No,3.9,0.8,31,No
+EMP1576,Engineering,Software Engineer,41,Male,Bachelor's,0.4,59200,2,3,No,13.5,0.4,53,No
+EMP1577,Finance,Finance Manager,27,Male,High School,3.9,70200,3,1,No,37.0,3.9,38,No
+EMP1578,Operations,Operations Manager,40,Female,PhD,2.3,62800,2,3,No,26.4,2.1,4,Yes
+EMP1579,Finance,Finance Manager,24,Male,High School,3.6,64900,4,3,Yes,10.4,1.5,20,No
+EMP1580,Engineering,Senior Engineer,31,Male,Bachelor's,10.1,92300,1,2,No,9.2,0.6,21,No
+EMP1581,Engineering,Software Engineer,45,Male,Master's,3.5,61100,3,3,No,6.7,3.5,31,No
+EMP1582,Operations,Support Specialist,39,Female,Bachelor's,3.1,23700,2,1,No,6.1,1.0,13,No
+EMP1583,Sales,Sales Manager,33,Male,Bachelor's,5.8,79800,4,4,No,9.7,1.7,18,No
+EMP1584,Engineering,Software Engineer,40,Male,Master's,4.6,87800,4,4,Yes,44.4,1.6,9,No
+EMP1585,Finance,Accountant,35,Female,Bachelor's,4.0,63500,2,1,Yes,9.1,2.3,17,Yes
+EMP1586,Operations,Operations Manager,36,Female,High School,4.7,67800,2,3,Yes,12.0,3.7,17,No
+EMP1587,Sales,Account Manager,42,Male,Bachelor's,8.3,85600,2,3,No,4.2,8.3,20,No
+EMP1588,Engineering,Senior Engineer,30,Male,High School,6.7,56300,3,4,Yes,18.1,3.1,10,No
+EMP1589,Sales,Sales Manager,36,Female,Master's,3.0,48300,4,3,No,11.9,0.6,36,No
+EMP1590,Sales,Sales Executive,33,Female,Bachelor's,9.7,49200,3,3,No,8.7,2.2,30,No
+EMP1591,Finance,Finance Analyst,23,Female,Bachelor's,2.5,52500,3,2,No,5.2,2.5,7,No
+EMP1592,Engineering,Software Engineer,28,Male,Bachelor's,3.9,57400,3,1,No,6.4,3.9,24,No
+EMP1593,Engineering,Software Engineer,49,Male,Bachelor's,4.3,57700,3,3,No,8.2,4.3,5,No
+EMP1594,Operations,Operations Analyst,39,Female,Bachelor's,2.9,32000,1,3,No,8.7,2.1,40,No
+EMP1595,Sales,Sales Executive,25,Female,High School,5.0,31100,1,4,Yes,5.1,2.6,43,No
+EMP1596,Engineering,Software Engineer,23,Female,Master's,2.8,87200,2,4,No,11.1,2.8,23,No
+EMP1597,Operations,Operations Analyst,35,Female,Bachelor's,3.3,49900,3,3,No,14.0,2.6,14,No
+EMP1598,Operations,Operations Analyst,49,Male,Master's,7.3,50600,1,3,No,20.4,2.2,16,No
+EMP1599,Human Resources,HR Manager,34,Male,Bachelor's,2.5,67000,3,4,No,35.6,2.5,19,No
+EMP1600,Operations,Operations Analyst,47,Female,High School,1.2,25600,2,4,Yes,2.1,1.2,23,Yes
+EMP1601,Engineering,Software Engineer,39,Female,Master's,4.0,76800,3,4,No,15.6,4.0,40,No
+EMP1602,Marketing,Content Specialist,40,Female,Master's,1.5,61600,1,4,Yes,9.5,1.5,35,No
+EMP1603,Finance,Finance Analyst,25,Male,Bachelor's,1.4,34700,3,3,No,1.4,1.4,36,No
+EMP1604,Marketing,Marketing Executive,44,Male,High School,0.4,35000,1,3,No,7.1,0.4,26,No
+EMP1605,Human Resources,HR Manager,33,Male,Master's,0.5,75000,2,3,Yes,18.9,0.5,10,Yes
+EMP1606,Marketing,Marketing Manager,43,Female,Bachelor's,0.6,70300,1,2,No,17.2,0.6,15,Yes
+EMP1607,Finance,Finance Manager,29,Male,Bachelor's,9.0,111200,3,3,No,13.1,0.0,25,Yes
+EMP1608,Sales,Sales Executive,38,Female,Bachelor's,0.6,48900,4,3,No,6.5,0.6,10,No
+EMP1609,Marketing,Marketing Manager,39,Male,High School,1.5,57900,1,3,Yes,29.5,1.5,28,No
+EMP1610,Engineering,Software Engineer,35,Male,High School,3.4,55000,3,2,No,4.6,3.0,34,No
+EMP1611,Operations,Support Specialist,39,Male,High School,5.6,36300,3,3,No,8.8,0.8,31,No
+EMP1612,Operations,Operations Manager,34,Male,Master's,6.1,65200,3,3,Yes,10.1,1.1,30,No
+EMP1613,Human Resources,HR Manager,30,Female,Bachelor's,1.9,66100,3,3,No,11.2,1.9,2,No
+EMP1614,Human Resources,HR Executive,50,Male,Bachelor's,3.9,45700,2,2,Yes,49.9,0.4,40,No
+EMP1615,Engineering,Senior Engineer,45,Female,PhD,3.3,81900,3,3,No,33.6,3.3,5,No
+EMP1616,Marketing,Marketing Executive,30,Female,Bachelor's,3.7,37100,4,1,No,16.8,1.9,22,No
+EMP1617,Marketing,Content Specialist,41,Female,Bachelor's,4.1,40500,4,2,No,11.9,2.3,31,No
+EMP1618,Engineering,Engineering Manager,30,Female,Bachelor's,4.9,88700,2,2,No,11.8,2.5,28,No
+EMP1619,Sales,Sales Executive,26,Female,Bachelor's,2.3,33900,3,4,No,19.9,0.6,9,No
+EMP1620,Sales,Account Manager,45,Female,Bachelor's,2.8,67800,2,3,No,25.8,2.5,11,No
+EMP1621,Marketing,Marketing Executive,22,Male,Master's,2.0,52100,3,3,No,4.5,2.0,27,No
+EMP1622,Engineering,Software Engineer,44,Female,Master's,2.4,77100,1,4,Yes,35.8,1.2,30,Yes
+EMP1623,Human Resources,HR Manager,34,Female,Bachelor's,3.9,56900,2,3,No,16.2,1.1,11,No
+EMP1624,Engineering,Senior Engineer,34,Male,Bachelor's,3.3,52200,3,4,No,7.7,3.3,29,No
+EMP1625,Human Resources,HR Manager,39,Male,Master's,3.8,91700,4,2,Yes,10.7,0.9,6,No
+EMP1626,Engineering,Senior Engineer,41,Female,High School,7.5,55900,1,2,No,16.9,1.6,31,Yes
+EMP1627,Marketing,Marketing Executive,29,Female,Master's,3.2,50700,3,1,Yes,17.5,3.2,13,No
+EMP1628,Sales,Sales Executive,42,Male,Bachelor's,1.3,36800,3,3,No,5.2,0.4,25,No
+EMP1629,Operations,Support Specialist,37,Male,Master's,2.3,52300,4,4,No,11.5,2.1,23,No
+EMP1630,Marketing,Marketing Executive,25,Female,Master's,3.2,59900,3,3,No,14.0,3.2,38,No
+EMP1631,Finance,Finance Analyst,35,Male,Bachelor's,4.2,59400,1,3,No,26.0,2.2,27,No
+EMP1632,Marketing,Marketing Executive,48,Female,Bachelor's,1.9,40800,2,2,No,27.9,0.3,17,No
+EMP1633,Sales,Sales Executive,50,Female,Master's,2.1,40000,3,4,No,4.0,0.7,28,No
+EMP1634,Engineering,Software Engineer,42,Male,Bachelor's,4.3,77700,2,3,No,12.4,0.2,50,No
+EMP1635,Sales,Sales Manager,26,Male,Bachelor's,4.4,75800,4,2,No,7.4,1.9,33,No
+EMP1636,Sales,Sales Executive,40,Male,Bachelor's,6.8,41800,4,4,Yes,16.6,3.2,23,No
+EMP1637,Operations,Operations Analyst,43,Female,Bachelor's,2.2,45400,4,3,Yes,48.2,1.2,14,No
+EMP1638,Operations,Operations Analyst,42,Female,Bachelor's,5.3,37400,2,2,Yes,24.0,1.7,17,No
+EMP1639,Marketing,Marketing Manager,43,Female,High School,3.3,76800,3,1,No,17.7,1.7,32,No
+EMP1640,Finance,Finance Analyst,39,Female,Bachelor's,2.5,59000,3,2,No,21.2,2.5,13,No
+EMP1641,Marketing,Marketing Executive,35,Female,Master's,3.4,43300,1,4,No,32.1,2.8,24,Yes
+EMP1642,Marketing,Marketing Executive,31,Male,High School,3.8,40800,2,3,No,22.5,2.5,41,No
+EMP1643,Sales,Sales Executive,21,Male,Bachelor's,1.0,42100,2,4,Yes,4.7,1.0,26,Yes
+EMP1644,Sales,Sales Executive,39,Male,Bachelor's,1.3,53700,2,1,No,37.6,0.5,11,No
+EMP1645,Operations,Operations Analyst,38,Female,Master's,5.8,42900,4,3,No,13.3,2.8,50,No
+EMP1646,Finance,Finance Analyst,41,Female,Bachelor's,2.7,59100,4,3,No,16.1,1.4,45,No
+EMP1647,Sales,Sales Manager,25,Male,Master's,4.2,74200,2,3,Yes,27.9,4.2,30,No
+EMP1648,Engineering,Senior Engineer,41,Female,Bachelor's,5.7,49700,3,3,No,46.7,5.2,39,No
+EMP1649,Operations,Operations Analyst,53,Male,Bachelor's,3.4,37700,2,3,No,8.8,1.4,21,No
+EMP1650,Sales,Sales Manager,37,Female,Master's,5.3,75500,2,3,No,26.9,1.8,33,No
+EMP1651,Engineering,Senior Engineer,35,Male,Master's,3.8,57500,1,4,No,8.3,0.9,19,Yes
+EMP1652,Finance,Finance Manager,39,Male,Bachelor's,3.9,83900,3,2,No,15.2,3.9,8,No
+EMP1653,Operations,Operations Analyst,53,Male,Bachelor's,7.9,50900,3,3,No,3.4,3.8,55,No
+EMP1654,Sales,Sales Executive,27,Male,Bachelor's,3.1,41800,4,3,No,8.4,1.9,7,No
+EMP1655,Finance,Finance Analyst,38,Male,High School,5.8,42100,4,2,No,14.6,1.9,28,No
+EMP1656,Engineering,Engineering Manager,29,Female,Master's,1.0,96700,2,2,No,18.3,1.0,27,No
+EMP1657,Finance,Finance Analyst,31,Male,Master's,4.1,59500,3,4,No,17.6,4.1,30,No
+EMP1658,Engineering,Engineering Manager,36,Male,Bachelor's,9.2,107400,1,2,Yes,24.6,2.0,23,Yes
+EMP1659,Operations,Operations Analyst,47,Male,Bachelor's,14.7,62100,2,2,No,9.4,1.5,23,No
+EMP1660,Engineering,Software Engineer,51,Female,Bachelor's,1.1,55700,3,3,No,11.6,1.1,26,No
+EMP1661,Engineering,Software Engineer,40,Female,High School,2.7,37500,1,1,No,12.1,1.8,30,No
+EMP1662,Finance,Finance Analyst,33,Male,Master's,1.6,50500,2,1,No,9.9,1.6,24,No
+EMP1663,Sales,Account Manager,57,Male,Bachelor's,3.2,66800,2,1,Yes,6.0,3.2,23,No
+EMP1664,Sales,Account Manager,32,Female,Bachelor's,6.5,81900,1,2,No,13.4,1.2,8,No
+EMP1665,Engineering,Software Engineer,31,Female,Bachelor's,8.1,80400,4,3,Yes,21.9,3.5,48,Yes
+EMP1666,Operations,Operations Analyst,21,Female,PhD,1.0,64000,2,4,No,15.9,1.0,30,Yes
+EMP1667,Marketing,Marketing Executive,48,Female,High School,1.0,34100,3,2,No,9.0,1.0,27,No
+EMP1668,Human Resources,HR Executive,44,Female,Bachelor's,3.7,46000,4,3,No,13.6,2.6,17,No
+EMP1669,Engineering,Software Engineer,57,Female,Bachelor's,2.2,42600,3,3,No,8.6,2.2,12,No
+EMP1670,Engineering,Software Engineer,24,Female,High School,3.1,52400,3,2,No,18.7,0.1,34,Yes
+EMP1671,Sales,Sales Manager,48,Male,Bachelor's,2.5,53100,4,3,No,22.4,1.5,22,No
+EMP1672,Operations,Support Specialist,37,Female,Bachelor's,1.0,35100,2,2,Yes,22.8,1.0,31,No
+EMP1673,Human Resources,HR Executive,43,Female,High School,8.1,61100,2,2,No,10.7,0.5,8,No
+EMP1674,Operations,Operations Analyst,22,Female,High School,1.9,32700,3,2,No,8.7,1.9,43,Yes
+EMP1675,Operations,Operations Analyst,48,Female,Master's,2.2,38100,3,1,No,24.6,2.2,35,Yes
+EMP1676,Engineering,Engineering Manager,43,Male,Bachelor's,9.3,110800,4,4,Yes,10.1,4.4,23,No
+EMP1677,Finance,Accountant,36,Male,Bachelor's,0.8,41300,1,4,No,13.4,0.8,30,No
+EMP1678,Engineering,Software Engineer,41,Female,Bachelor's,4.9,51300,3,4,No,15.8,1.6,33,No
+EMP1679,Sales,Sales Executive,29,Female,Master's,7.1,71000,3,1,No,12.6,0.7,8,No
+EMP1680,Engineering,Software Engineer,31,Female,Master's,8.8,92200,4,3,Yes,20.5,2.2,44,No
+EMP1681,Sales,Sales Executive,32,Female,Master's,4.6,52600,2,3,No,3.7,3.9,30,No
+EMP1682,Sales,Account Manager,21,Female,Bachelor's,1.0,58200,2,1,No,17.5,0.9,16,Yes
+EMP1683,Sales,Sales Executive,43,Female,Bachelor's,7.1,43300,4,4,No,6.8,4.4,11,No
+EMP1684,Engineering,Senior Engineer,46,Female,Bachelor's,3.3,71700,3,3,No,9.3,2.7,36,No
+EMP1685,Operations,Operations Manager,30,Male,Bachelor's,1.7,62700,1,2,No,14.4,1.1,27,No
+EMP1686,Engineering,Software Engineer,39,Female,Bachelor's,9.7,35300,1,4,Yes,2.9,0.3,30,No
+EMP1687,Engineering,Software Engineer,34,Female,High School,5.5,74400,4,2,No,11.2,0.5,24,No
+EMP1688,Human Resources,Recruiter,39,Male,Bachelor's,3.7,42200,3,3,No,9.8,2.1,12,No
+EMP1689,Marketing,Marketing Executive,31,Female,Bachelor's,1.1,41700,3,2,No,11.6,1.1,30,Yes
+EMP1690,Operations,Operations Analyst,28,Female,High School,0.3,34300,4,2,No,9.4,0.3,22,No
+EMP1691,Engineering,Engineering Manager,45,Female,Bachelor's,4.8,102600,2,4,No,13.5,4.8,24,No
+EMP1692,Finance,Finance Manager,35,Female,Master's,0.3,93200,2,3,No,8.3,0.3,53,No
+EMP1693,Sales,Sales Manager,53,Female,Bachelor's,3.7,61300,3,2,No,12.3,2.4,34,Yes
+EMP1694,Engineering,Software Engineer,36,Male,Master's,2.0,52900,4,3,Yes,14.4,2.0,35,No
+EMP1695,Finance,Finance Analyst,28,Male,Bachelor's,2.5,49900,2,4,No,25.2,2.5,57,No
+EMP1696,Operations,Support Specialist,46,Female,Master's,8.3,63700,3,4,Yes,28.9,2.7,29,No
+EMP1697,Marketing,Marketing Manager,41,Female,Master's,2.0,67000,2,4,No,4.0,1.5,25,No
+EMP1698,Operations,Operations Manager,42,Male,High School,3.8,50300,2,4,No,26.5,1.6,16,No
+EMP1699,Operations,Operations Analyst,46,Male,PhD,2.0,61100,4,3,Yes,6.0,2.0,19,No
+EMP1700,Engineering,Software Engineer,30,Female,High School,4.5,47900,1,2,No,12.4,2.5,0,Yes
+EMP1701,Engineering,Software Engineer,35,Female,Bachelor's,4.1,55200,1,4,Yes,3.1,0.1,33,No
+EMP1702,Engineering,Engineering Manager,35,Female,Master's,3.7,98000,4,2,No,1.8,1.7,9,No
+EMP1703,Sales,Sales Manager,25,Male,Bachelor's,5.0,66700,2,2,No,46.4,1.8,35,Yes
+EMP1704,Finance,Finance Analyst,34,Female,Bachelor's,0.8,33700,2,3,No,12.6,0.8,23,No
+EMP1705,Engineering,Software Engineer,47,Female,Bachelor's,0.6,47900,4,2,No,10.6,0.6,26,No
+EMP1706,Operations,Operations Manager,38,Female,High School,1.3,55800,2,3,No,15.6,1.3,23,No
+EMP1707,Marketing,Content Specialist,25,Female,High School,4.1,39100,3,4,No,10.8,2.9,41,No
+EMP1708,Marketing,Marketing Executive,23,Female,High School,3.0,42900,2,3,No,22.2,3.0,39,No
+EMP1709,Engineering,Software Engineer,50,Male,High School,0.1,56200,1,3,Yes,15.0,0.1,24,Yes
+EMP1710,Engineering,Software Engineer,35,Male,Bachelor's,5.0,75500,3,3,No,19.8,1.2,13,No
+EMP1711,Human Resources,HR Manager,30,Female,Bachelor's,2.8,74000,2,3,No,6.8,2.6,35,No
+EMP1712,Operations,Operations Manager,34,Female,Bachelor's,9.9,68400,4,1,No,3.5,0.0,12,No
+EMP1713,Marketing,Marketing Executive,23,Male,Bachelor's,3.0,38000,4,1,No,23.9,3.0,5,No
+EMP1714,Finance,Finance Analyst,48,Female,High School,9.2,51800,4,3,No,16.1,0.6,30,No
+EMP1715,Marketing,Marketing Executive,33,Female,Bachelor's,8.0,53800,2,3,No,4.7,2.3,39,No
+EMP1716,Sales,Sales Executive,48,Female,Master's,2.8,53700,2,3,Yes,4.8,2.0,19,No
+EMP1717,Operations,Operations Manager,36,Male,Master's,6.5,80300,4,2,No,13.7,5.3,29,No
+EMP1718,Sales,Sales Manager,48,Male,Bachelor's,2.8,63300,3,1,Yes,18.8,2.8,19,No
+EMP1719,Operations,Operations Manager,38,Male,High School,10.7,74000,3,3,No,6.0,2.0,33,No
+EMP1720,Human Resources,HR Executive,43,Male,Master's,3.0,57300,4,3,No,33.1,3.0,37,No
+EMP1721,Engineering,Software Engineer,42,Female,Master's,5.2,82100,2,3,No,20.5,5.2,21,No
+EMP1722,Engineering,Engineering Manager,41,Female,Bachelor's,12.0,108500,1,4,No,25.1,0.1,12,No
+EMP1723,Sales,Account Manager,39,Female,Bachelor's,5.4,58900,3,3,No,13.5,1.3,7,No
+EMP1724,Human Resources,HR Executive,34,Male,High School,2.5,29100,3,2,No,12.7,2.5,35,No
+EMP1725,Sales,Sales Manager,52,Male,Bachelor's,1.1,55500,2,3,Yes,4.3,1.1,10,No
+EMP1726,Sales,Sales Executive,28,Female,Master's,0.9,46700,3,2,Yes,6.9,0.9,28,Yes
+EMP1727,Engineering,Software Engineer,36,Male,Bachelor's,5.0,65800,4,2,Yes,11.5,4.7,33,No
+EMP1728,Sales,Account Manager,36,Female,Bachelor's,3.4,50500,2,3,No,16.4,1.0,18,No
+EMP1729,Engineering,Engineering Manager,39,Female,Bachelor's,1.3,81700,2,2,Yes,14.4,0.8,22,No
+EMP1730,Engineering,Software Engineer,32,Female,Master's,6.0,76300,3,2,No,2.1,2.1,36,No
+EMP1731,Engineering,Software Engineer,39,Male,Bachelor's,6.0,53600,4,4,No,5.7,5.1,14,No
+EMP1732,Sales,Sales Executive,35,Male,Master's,3.3,51400,4,3,No,15.0,1.9,13,No
+EMP1733,Sales,Sales Manager,23,Male,Bachelor's,3.0,61600,2,4,No,16.6,3.0,21,No
+EMP1734,Engineering,Engineering Manager,36,Male,Bachelor's,0.7,77600,4,4,Yes,9.2,0.7,39,No
+EMP1735,Sales,Sales Manager,27,Male,Bachelor's,2.6,64800,4,2,No,19.3,1.5,43,No
+EMP1736,Operations,Operations Manager,21,Male,Bachelor's,1.0,62600,3,3,Yes,19.1,1.0,23,No
+EMP1737,Sales,Sales Manager,37,Male,PhD,1.4,67300,2,2,No,44.4,1.4,15,Yes
+EMP1738,Engineering,Software Engineer,40,Female,Bachelor's,6.4,60900,1,3,No,12.7,2.4,37,Yes
+EMP1739,Engineering,Software Engineer,40,Male,Bachelor's,7.8,71000,3,2,No,9.0,2.1,4,No
+EMP1740,Engineering,Engineering Manager,41,Male,Bachelor's,0.2,76200,2,1,No,6.0,0.2,27,No
+EMP1741,Sales,Sales Executive,21,Male,Bachelor's,1.0,27500,2,1,Yes,3.8,1.0,23,No
+EMP1742,Sales,Sales Executive,24,Female,Bachelor's,4.0,31200,4,3,No,18.6,0.7,40,No
+EMP1743,Finance,Finance Analyst,53,Male,Master's,2.4,53000,2,1,No,17.2,2.4,41,No
+EMP1744,Sales,Sales Executive,27,Male,Bachelor's,0.9,29400,4,3,Yes,4.3,0.9,13,No
+EMP1745,Engineering,Software Engineer,41,Female,Bachelor's,7.0,60900,3,4,No,18.6,0.3,26,No
+EMP1746,Engineering,Software Engineer,30,Male,Bachelor's,1.2,67800,4,3,Yes,14.0,1.2,17,No
+EMP1747,Engineering,Engineering Manager,37,Female,High School,5.1,68500,2,3,Yes,10.0,0.8,20,No
+EMP1748,Engineering,Software Engineer,31,Female,Bachelor's,1.3,51300,3,2,No,1.9,1.3,31,No
+EMP1749,Marketing,Marketing Manager,41,Female,Bachelor's,3.6,92600,3,4,Yes,17.1,1.2,20,No
+EMP1750,Finance,Finance Manager,37,Male,Bachelor's,6.8,90100,4,3,No,36.1,6.8,26,No
+EMP1751,Engineering,Software Engineer,32,Male,Master's,2.4,62700,2,3,Yes,6.7,2.4,35,No
+EMP1752,Engineering,Software Engineer,27,Female,Master's,7.0,73400,2,4,No,14.0,2.0,42,No
+EMP1753,Engineering,Software Engineer,38,Male,Master's,5.5,77500,4,2,No,18.0,3.6,27,No
+EMP1754,Engineering,Software Engineer,26,Female,Bachelor's,1.4,68600,1,3,No,1.1,1.4,25,No
+EMP1755,Operations,Operations Manager,40,Female,Bachelor's,1.0,53900,3,1,No,5.8,1.0,11,No
+EMP1756,Sales,Sales Executive,58,Male,Master's,1.8,40500,1,2,No,3.3,1.8,43,No
+EMP1757,Engineering,Senior Engineer,47,Male,Bachelor's,3.5,45100,1,2,No,35.9,2.6,30,Yes
+EMP1758,Human Resources,HR Executive,42,Male,Bachelor's,10.2,50500,3,3,Yes,1.0,2.9,26,No
+EMP1759,Sales,Sales Executive,35,Male,Bachelor's,11.5,39800,3,2,No,10.0,3.8,25,No
+EMP1760,Engineering,Software Engineer,21,Male,Master's,1.0,59200,3,3,No,15.2,1.0,28,No
+EMP1761,Operations,Operations Analyst,25,Female,Bachelor's,2.3,31700,3,4,Yes,6.6,1.0,33,No
+EMP1762,Sales,Sales Manager,47,Female,Bachelor's,6.1,80800,3,4,No,1.3,3.6,35,No
+EMP1763,Sales,Sales Executive,29,Female,High School,6.1,35400,4,1,No,10.3,4.4,43,Yes
+EMP1764,Sales,Sales Manager,30,Male,Bachelor's,8.6,76800,2,3,Yes,6.5,4.4,27,No
+EMP1765,Finance,Finance Analyst,35,Male,Bachelor's,8.7,42900,2,2,No,16.4,4.4,45,No
+EMP1766,Sales,Account Manager,27,Male,Bachelor's,1.7,64400,2,3,No,20.7,1.7,37,No
+EMP1767,Sales,Sales Executive,26,Female,Bachelor's,0.8,30000,4,2,No,4.3,0.4,23,No
+EMP1768,Sales,Sales Manager,36,Female,Master's,5.5,70600,2,3,Yes,7.1,5.5,4,Yes
+EMP1769,Sales,Sales Manager,28,Male,Master's,4.2,100200,3,2,No,7.4,4.2,25,No
+EMP1770,Operations,Operations Manager,30,Male,Bachelor's,0.4,66800,3,3,No,20.5,0.4,43,Yes
+EMP1771,Engineering,Senior Engineer,29,Female,Master's,0.8,62300,3,2,Yes,12.9,0.8,15,No
+EMP1772,Operations,Support Specialist,40,Female,Bachelor's,5.3,61800,4,2,No,4.5,0.7,25,No
+EMP1773,Operations,Operations Manager,34,Female,Master's,3.2,58800,3,3,Yes,25.1,3.2,26,No
+EMP1774,Finance,Accountant,34,Female,High School,5.4,54000,3,2,Yes,6.6,1.9,35,No
+EMP1775,Sales,Sales Executive,41,Female,Bachelor's,1.4,28700,2,3,Yes,8.1,0.8,19,Yes
+EMP1776,Finance,Finance Analyst,35,Female,Bachelor's,5.7,50800,3,3,No,5.5,0.8,14,No
+EMP1777,Operations,Operations Manager,34,Male,High School,4.6,45500,2,3,Yes,13.6,3.4,31,No
+EMP1778,Sales,Sales Executive,40,Female,Bachelor's,6.0,45900,4,3,No,9.2,3.8,15,No
+EMP1779,Marketing,Marketing Executive,42,Female,Bachelor's,2.5,41900,2,4,No,30.1,1.0,2,No
+EMP1780,Finance,Finance Manager,35,Female,Bachelor's,2.0,73000,1,4,Yes,13.0,1.9,46,No
+EMP1781,Engineering,Software Engineer,37,Male,Bachelor's,0.9,62300,2,1,No,5.8,0.9,35,No
+EMP1782,Finance,Finance Analyst,29,Female,High School,2.8,37600,3,3,Yes,12.0,1.5,47,Yes
+EMP1783,Engineering,Software Engineer,29,Female,PhD,7.6,91800,4,3,No,33.0,7.6,34,No
+EMP1784,Operations,Operations Analyst,43,Female,Bachelor's,9.0,51500,2,2,No,4.0,3.4,32,No
+EMP1785,Human Resources,HR Executive,40,Male,Master's,1.2,34500,2,2,No,17.0,1.2,28,No
+EMP1786,Engineering,Software Engineer,40,Male,Bachelor's,3.5,51000,3,2,No,2.0,3.5,22,Yes
+EMP1787,Marketing,Marketing Executive,38,Female,High School,10.3,46800,4,3,No,28.7,3.7,30,No
+EMP1788,Engineering,Senior Engineer,36,Female,Bachelor's,11.2,79800,4,2,Yes,8.3,3.2,17,No
+EMP1789,Marketing,Marketing Executive,42,Female,Bachelor's,2.7,51300,2,3,No,5.6,2.7,11,Yes
+EMP1790,Operations,Operations Manager,44,Male,High School,8.0,60100,3,3,No,31.6,4.4,20,No
+EMP1791,Sales,Sales Manager,44,Male,Master's,7.1,73900,4,3,No,11.4,1.3,39,No
+EMP1792,Engineering,Software Engineer,35,Female,Bachelor's,6.7,55000,4,2,No,11.7,0.2,9,No
+EMP1793,Engineering,Software Engineer,48,Female,Master's,0.7,66800,3,3,No,8.4,0.7,9,No
+EMP1794,Sales,Account Manager,38,Male,Bachelor's,2.2,60700,3,3,No,8.7,2.2,31,Yes
+EMP1795,Sales,Sales Manager,41,Male,Bachelor's,3.2,62200,3,2,No,1.7,1.6,19,No
+EMP1796,Engineering,Engineering Manager,38,Female,Bachelor's,3.1,90900,2,2,Yes,16.9,1.0,30,No
+EMP1797,Sales,Account Manager,38,Female,PhD,3.4,87600,1,2,Yes,3.3,0.9,36,No
+EMP1798,Sales,Account Manager,30,Female,Bachelor's,10.0,67400,2,4,No,22.8,2.8,30,No
+EMP1799,Marketing,Marketing Manager,42,Male,High School,2.8,54300,1,2,No,4.7,2.4,16,No
+EMP1800,Operations,Support Specialist,60,Male,High School,4.8,37300,2,1,No,12.6,4.8,39,No
+EMP1801,Marketing,Marketing Executive,33,Male,Bachelor's,4.7,23000,4,2,No,7.3,3.8,33,No
+EMP1802,Engineering,Software Engineer,37,Male,PhD,3.5,71800,4,1,No,8.4,3.5,24,No
+EMP1803,Finance,Accountant,32,Female,Master's,1.3,44900,1,3,No,9.8,1.3,24,Yes
+EMP1804,Operations,Operations Analyst,32,Female,Master's,3.8,55100,1,4,No,15.0,2.9,28,Yes
+EMP1805,Sales,Sales Executive,49,Female,PhD,0.4,48200,3,3,No,31.0,0.4,20,No
+EMP1806,Sales,Sales Manager,30,Male,Master's,5.1,68400,3,4,No,8.2,1.3,4,No
+EMP1807,Operations,Operations Analyst,32,Male,Bachelor's,0.3,34300,2,1,Yes,1.4,0.3,33,Yes
+EMP1808,Sales,Sales Executive,23,Female,Bachelor's,3.0,36300,4,3,No,26.7,0.2,32,No
+EMP1809,Engineering,Software Engineer,30,Female,High School,2.1,44100,2,4,Yes,18.7,0.3,0,No
+EMP1810,Human Resources,HR Executive,21,Male,Bachelor's,1.0,38000,1,3,Yes,4.6,0.7,30,Yes
+EMP1811,Sales,Account Manager,41,Male,Bachelor's,6.2,64400,3,4,No,3.8,2.2,45,No
+EMP1812,Sales,Sales Executive,60,Male,Bachelor's,2.5,36700,3,2,Yes,15.5,0.2,10,Yes
+EMP1813,Human Resources,Recruiter,33,Female,Master's,3.7,40800,2,3,Yes,13.6,2.1,23,No
+EMP1814,Operations,Operations Analyst,22,Male,PhD,0.7,40300,3,3,Yes,36.2,0.7,22,No
+EMP1815,Sales,Sales Executive,44,Male,Bachelor's,9.5,49200,4,2,No,17.0,9.5,44,No
+EMP1816,Finance,Accountant,30,Male,Master's,4.0,62300,1,4,No,6.9,0.5,37,No
+EMP1817,Finance,Finance Manager,47,Male,Bachelor's,4.0,61800,3,2,Yes,5.6,2.7,13,Yes
+EMP1818,Operations,Operations Analyst,34,Male,High School,5.2,39700,2,1,No,12.3,3.8,28,No
+EMP1819,Operations,Operations Analyst,31,Male,Bachelor's,0.2,38700,3,3,Yes,1.8,0.2,52,No
+EMP1820,Engineering,Engineering Manager,34,Male,Bachelor's,10.1,121900,3,3,No,2.7,4.3,17,No
+EMP1821,Sales,Account Manager,42,Female,Bachelor's,2.7,67500,2,4,Yes,4.1,2.7,24,No
+EMP1822,Operations,Operations Analyst,34,Female,Bachelor's,9.7,51200,2,4,No,6.8,3.0,30,No
+EMP1823,Engineering,Software Engineer,32,Male,High School,2.6,64900,4,2,No,11.3,1.1,17,No
+EMP1824,Operations,Operations Analyst,34,Male,Bachelor's,2.2,35200,2,3,No,17.8,0.4,45,No
+EMP1825,Marketing,Marketing Executive,25,Female,Master's,5.0,44100,4,4,No,27.7,4.6,18,No
+EMP1826,Sales,Sales Executive,39,Female,High School,13.7,36700,2,2,No,24.2,1.6,7,Yes
+EMP1827,Operations,Operations Manager,21,Male,Bachelor's,1.0,75400,4,3,No,21.7,0.2,18,Yes
+EMP1828,Sales,Sales Manager,32,Male,Bachelor's,5.4,87200,3,4,No,8.1,1.8,32,No
+EMP1829,Finance,Finance Analyst,42,Male,Bachelor's,4.9,44000,2,1,No,5.8,2.3,14,No
+EMP1830,Engineering,Software Engineer,39,Female,Bachelor's,3.8,51700,3,4,No,15.3,3.8,28,No
+EMP1831,Operations,Operations Manager,41,Male,High School,9.4,60700,4,3,Yes,16.0,1.9,31,No
+EMP1832,Operations,Operations Manager,35,Male,Bachelor's,6.3,78400,3,4,Yes,4.5,2.4,9,No
+EMP1833,Engineering,Software Engineer,46,Female,Bachelor's,0.9,42100,3,3,Yes,9.7,0.9,17,No
+EMP1834,Operations,Operations Manager,44,Female,Bachelor's,1.5,40800,3,3,No,5.4,1.5,28,No
+EMP1835,Marketing,Marketing Manager,40,Male,Bachelor's,5.5,96600,3,3,No,2.6,1.2,32,No
+EMP1836,Operations,Operations Manager,44,Female,Bachelor's,1.3,62200,3,1,Yes,14.5,1.3,18,No
+EMP1837,Marketing,Marketing Manager,42,Male,Bachelor's,4.0,74700,3,3,No,21.4,1.5,26,No
+EMP1838,Human Resources,HR Executive,32,Male,Bachelor's,6.7,43500,2,4,No,34.1,6.4,21,No
+EMP1839,Engineering,Software Engineer,25,Male,Bachelor's,5.0,65300,3,4,No,10.3,5.0,33,No
+EMP1840,Engineering,Software Engineer,40,Female,High School,1.1,34300,3,4,No,2.1,1.1,30,No
+EMP1841,Sales,Sales Executive,41,Male,Bachelor's,1.6,33100,4,3,No,38.1,1.6,20,Yes
+EMP1842,Marketing,Marketing Executive,45,Female,Bachelor's,5.1,45900,2,3,Yes,40.3,1.9,30,No
+EMP1843,Operations,Operations Manager,28,Male,High School,8.0,39700,2,3,No,55.0,0.3,19,No
+EMP1844,Engineering,Senior Engineer,28,Female,High School,3.3,47000,2,3,Yes,48.6,2.4,29,No
+EMP1845,Sales,Account Manager,40,Male,Bachelor's,6.8,65800,3,3,Yes,13.9,2.2,30,No
+EMP1846,Finance,Finance Analyst,35,Male,Bachelor's,5.0,49200,3,1,No,11.7,1.7,52,No
+EMP1847,Engineering,Software Engineer,21,Female,Master's,1.0,58300,2,1,No,19.9,1.0,20,No
+EMP1848,Operations,Operations Manager,39,Female,Master's,6.9,61800,2,3,No,3.1,3.4,22,No
+EMP1849,Sales,Account Manager,21,Male,Master's,0.7,49100,4,2,Yes,6.5,0.7,16,Yes
+EMP1850,Human Resources,HR Manager,28,Female,Bachelor's,6.5,71100,3,2,No,10.4,2.0,12,No
+EMP1851,Sales,Sales Executive,47,Female,Bachelor's,5.2,41000,3,2,No,24.8,5.2,19,No
+EMP1852,Sales,Sales Manager,52,Female,Bachelor's,2.3,49800,1,4,No,25.6,0.2,32,No
+EMP1853,Finance,Finance Manager,26,Male,Bachelor's,1.4,76600,1,4,No,10.9,1.2,33,No
+EMP1854,Finance,Finance Manager,33,Male,Bachelor's,2.4,73800,1,3,No,3.5,2.4,28,No
+EMP1855,Sales,Sales Executive,36,Female,Bachelor's,1.9,35800,2,4,No,21.1,0.3,20,No
+EMP1856,Engineering,Senior Engineer,51,Male,High School,2.9,31900,3,4,No,3.2,0.2,18,No
+EMP1857,Marketing,Marketing Manager,32,Female,Bachelor's,2.7,75200,2,2,No,7.5,1.2,13,No
+EMP1858,Finance,Finance Analyst,32,Female,High School,2.3,32500,2,2,No,13.8,2.2,17,No
+EMP1859,Engineering,Engineering Manager,49,Female,High School,0.6,80200,1,2,No,2.8,0.6,8,No
+EMP1860,Engineering,Senior Engineer,33,Female,Master's,1.2,56000,2,1,No,6.1,1.2,40,Yes
+EMP1861,Marketing,Content Specialist,42,Female,High School,7.7,40100,1,3,Yes,23.4,0.2,46,No
+EMP1862,Marketing,Marketing Executive,23,Male,Bachelor's,2.3,48800,1,2,No,19.9,1.1,1,No
+EMP1863,Marketing,Marketing Manager,35,Female,Master's,3.0,82700,1,4,Yes,3.9,3.0,27,No
+EMP1864,Operations,Operations Analyst,22,Male,Bachelor's,2.0,43400,3,3,No,15.0,2.0,27,No
+EMP1865,Sales,Sales Manager,27,Female,Bachelor's,7.0,73800,4,2,Yes,2.0,1.3,27,No
+EMP1866,Finance,Finance Analyst,43,Female,Bachelor's,1.9,49700,3,4,No,18.4,1.9,17,No
+EMP1867,Finance,Finance Analyst,36,Female,Bachelor's,1.8,33300,1,4,No,6.6,1.8,36,Yes
+EMP1868,Marketing,Marketing Executive,33,Male,Bachelor's,5.3,43100,4,3,Yes,9.9,2.3,29,Yes
+EMP1869,Sales,Sales Manager,30,Male,Master's,4.2,71300,4,4,No,12.6,3.0,36,No
+EMP1870,Sales,Sales Manager,34,Female,Master's,5.4,90400,3,4,No,4.2,5.4,15,No
+EMP1871,Marketing,Marketing Manager,39,Female,Master's,5.2,72900,1,3,Yes,6.2,5.2,7,Yes
+EMP1872,Sales,Sales Executive,44,Female,PhD,7.0,63200,3,4,Yes,34.9,0.3,29,Yes
+EMP1873,Human Resources,HR Executive,21,Male,Bachelor's,1.0,38800,4,1,No,9.3,1.0,12,Yes
+EMP1874,Engineering,Senior Engineer,29,Female,Master's,5.0,84800,4,3,No,13.1,0.7,37,No
+EMP1875,Operations,Operations Manager,37,Male,Bachelor's,1.8,58600,3,3,No,13.3,1.8,0,No
+EMP1876,Finance,Finance Manager,35,Female,Bachelor's,0.4,84100,3,1,No,28.3,0.4,18,No
+EMP1877,Engineering,Senior Engineer,39,Female,Master's,5.2,52300,4,1,No,20.8,5.2,17,No
+EMP1878,Engineering,Engineering Manager,38,Male,Master's,5.0,79100,1,1,No,4.4,2.3,20,No
+EMP1879,Operations,Operations Analyst,33,Female,Master's,3.6,29200,2,2,No,30.7,3.6,27,No
+EMP1880,Operations,Operations Analyst,32,Female,Bachelor's,7.1,48600,4,1,No,38.5,7.1,29,No
+EMP1881,Engineering,Software Engineer,34,Male,Bachelor's,1.8,60600,2,3,No,4.4,1.8,32,No
+EMP1882,Operations,Operations Analyst,46,Female,Bachelor's,5.8,47500,2,4,No,8.8,0.1,33,No
+EMP1883,Human Resources,HR Executive,30,Female,Bachelor's,3.2,36000,2,3,No,10.7,3.0,22,No
+EMP1884,Engineering,Software Engineer,35,Female,Master's,3.4,62300,2,3,No,9.1,1.7,49,No
+EMP1885,Sales,Sales Executive,38,Male,Master's,0.5,43500,1,1,No,18.5,0.5,41,Yes
+EMP1886,Engineering,Software Engineer,49,Male,Bachelor's,7.1,79700,3,4,No,9.9,4.6,20,No
+EMP1887,Engineering,Software Engineer,33,Female,Bachelor's,4.8,76700,3,2,No,7.6,1.8,22,No
+EMP1888,Sales,Sales Manager,44,Male,Bachelor's,5.6,76900,3,2,No,19.1,2.5,20,No
+EMP1889,Sales,Sales Executive,46,Male,High School,1.6,34300,2,3,No,1.4,1.6,28,No
+EMP1890,Operations,Support Specialist,35,Male,Bachelor's,4.4,48200,4,4,Yes,13.9,0.2,12,No
+EMP1891,Engineering,Software Engineer,34,Male,Master's,3.2,65400,3,4,No,17.0,1.6,15,No
+EMP1892,Human Resources,HR Executive,33,Male,Bachelor's,5.0,40100,4,4,No,29.4,5.0,0,No
+EMP1893,Engineering,Senior Engineer,34,Male,PhD,4.3,79400,2,3,No,12.4,0.2,19,No
+EMP1894,Sales,Sales Executive,43,Female,Bachelor's,10.8,42600,1,3,No,2.2,3.7,37,Yes
+EMP1895,Marketing,Marketing Executive,38,Female,Master's,8.6,56400,4,3,Yes,13.0,1.0,22,Yes
+EMP1896,Finance,Finance Manager,38,Male,Bachelor's,2.9,64300,4,2,No,2.0,1.7,23,No
+EMP1897,Engineering,Software Engineer,26,Female,Bachelor's,5.2,71200,1,2,No,15.7,4.3,27,No
+EMP1898,Sales,Sales Executive,28,Male,Bachelor's,2.7,43100,3,4,Yes,26.0,0.7,12,No
+EMP1899,Sales,Sales Executive,54,Female,Master's,7.0,65100,3,4,Yes,11.1,1.8,24,No
+EMP1900,Operations,Operations Manager,34,Male,Master's,3.3,51000,2,2,No,9.9,0.3,35,Yes
+EMP1901,Engineering,Engineering Manager,29,Female,Bachelor's,2.4,118600,3,2,No,20.4,2.4,28,No
+EMP1902,Engineering,Software Engineer,48,Male,High School,4.4,38600,2,2,No,15.3,1.1,36,No
+EMP1903,Sales,Account Manager,38,Female,Bachelor's,8.2,58000,1,3,No,19.4,0.5,39,No
+EMP1904,Engineering,Software Engineer,41,Female,Master's,7.3,68400,4,2,No,47.9,2.3,32,No
+EMP1905,Human Resources,HR Executive,35,Male,Bachelor's,2.5,47700,3,3,Yes,8.0,0.3,15,No
+EMP1906,Operations,Operations Analyst,33,Male,Bachelor's,10.2,48800,4,1,No,16.4,1.6,20,No
+EMP1907,Engineering,Software Engineer,35,Male,Bachelor's,1.7,52400,3,1,Yes,31.1,1.0,47,No
+EMP1908,Sales,Sales Executive,24,Male,Bachelor's,2.2,34100,4,2,Yes,31.4,2.2,28,Yes
+EMP1909,Engineering,Software Engineer,35,Female,Master's,6.8,58500,3,3,Yes,17.6,2.9,26,Yes
+EMP1910,Engineering,Software Engineer,39,Male,Master's,0.4,74200,3,2,No,9.6,0.4,14,No
+EMP1911,Marketing,Marketing Manager,52,Female,Master's,3.7,87000,2,3,No,19.2,3.7,23,No
+EMP1912,Finance,Finance Manager,37,Male,Master's,2.9,106400,3,3,No,19.5,2.9,33,No
+EMP1913,Finance,Finance Manager,21,Female,Master's,1.0,89800,3,4,No,21.8,0.8,24,No
+EMP1914,Human Resources,HR Manager,35,Female,Bachelor's,1.4,36200,3,2,No,4.6,1.4,18,No
+EMP1915,Human Resources,Recruiter,59,Male,PhD,1.6,42800,2,3,No,37.8,1.6,21,Yes
+EMP1916,Human Resources,Recruiter,43,Male,High School,11.5,49100,1,2,Yes,31.1,3.1,38,Yes
+EMP1917,Sales,Sales Executive,29,Female,Bachelor's,2.9,37600,4,3,No,11.4,2.9,32,No
+EMP1918,Sales,Account Manager,41,Male,Master's,8.0,72000,4,3,No,29.1,0.6,30,No
+EMP1919,Engineering,Software Engineer,30,Male,Bachelor's,2.5,46100,2,4,Yes,10.8,2.5,29,No
+EMP1920,Operations,Operations Manager,24,Female,Bachelor's,2.1,69400,3,4,No,33.8,0.2,10,No
+EMP1921,Sales,Sales Executive,33,Male,Bachelor's,8.2,50400,3,3,Yes,12.9,3.2,27,No
+EMP1922,Finance,Finance Analyst,37,Female,Bachelor's,13.4,70500,4,4,Yes,5.6,5.4,37,No
+EMP1923,Operations,Operations Analyst,21,Female,Master's,1.0,38300,2,2,No,43.7,0.9,21,No
+EMP1924,Operations,Operations Manager,26,Male,Bachelor's,2.4,62300,3,3,No,21.2,2.4,36,No
+EMP1925,Sales,Sales Manager,36,Female,High School,3.6,47100,1,2,No,10.2,2.5,31,Yes
+EMP1926,Engineering,Software Engineer,33,Female,Bachelor's,1.6,53200,2,2,Yes,35.8,1.6,34,No
+EMP1927,Sales,Sales Executive,39,Male,Bachelor's,1.9,23000,4,3,No,19.3,1.9,25,No
+EMP1928,Finance,Finance Analyst,26,Female,High School,1.8,29700,2,3,No,9.2,1.8,35,Yes
+EMP1929,Operations,Operations Manager,42,Male,Bachelor's,2.6,57700,1,3,No,36.1,2.6,6,Yes
+EMP1930,Marketing,Marketing Executive,26,Male,Bachelor's,4.0,60200,2,4,No,21.7,0.3,24,No
+EMP1931,Engineering,Software Engineer,50,Female,High School,3.7,35700,3,3,No,15.5,0.9,33,Yes
+EMP1932,Engineering,Software Engineer,21,Male,Bachelor's,1.0,42600,3,4,No,12.3,1.0,28,No
+EMP1933,Engineering,Software Engineer,27,Female,Bachelor's,4.2,61300,2,4,No,5.4,4.2,37,No
+EMP1934,Marketing,Marketing Executive,40,Male,Master's,5.7,69300,3,4,Yes,1.0,0.7,22,No
+EMP1935,Marketing,Content Specialist,50,Female,Bachelor's,6.3,48300,4,2,Yes,20.3,4.1,17,Yes
+EMP1936,Sales,Account Manager,39,Male,Bachelor's,2.4,71200,2,3,No,4.4,2.4,4,No
+EMP1937,Human Resources,HR Executive,41,Female,Master's,3.2,45400,4,3,No,5.4,3.2,21,No
+EMP1938,Sales,Sales Manager,36,Male,Bachelor's,16.0,75400,1,4,No,10.7,4.0,30,No
+EMP1939,Finance,Finance Analyst,27,Female,High School,2.3,41000,3,1,No,10.9,2.2,33,No
+EMP1940,Sales,Account Manager,32,Female,Master's,5.9,68200,1,2,No,6.1,2.1,7,Yes
+EMP1941,Engineering,Software Engineer,26,Female,Bachelor's,1.1,59600,1,2,No,20.2,1.1,38,No
+EMP1942,Finance,Finance Manager,25,Male,Master's,5.0,67500,1,2,No,2.4,1.4,12,No
+EMP1943,Sales,Sales Executive,39,Male,Master's,2.0,53000,1,4,Yes,20.0,0.9,23,No
+EMP1944,Engineering,Software Engineer,26,Female,PhD,3.8,80600,4,1,No,9.7,0.5,17,No
+EMP1945,Engineering,Software Engineer,39,Female,PhD,0.9,72000,3,2,Yes,5.8,0.9,29,No
+EMP1946,Engineering,Software Engineer,25,Female,Bachelor's,3.5,42700,4,3,No,2.6,3.4,25,No
+EMP1947,Operations,Operations Manager,39,Female,Master's,3.6,58500,3,3,No,13.9,2.4,32,No
+EMP1948,Finance,Finance Analyst,32,Male,Bachelor's,3.1,58000,3,2,No,4.1,3.1,46,No
+EMP1949,Finance,Finance Analyst,48,Male,Bachelor's,5.0,50000,2,3,No,3.5,4.6,29,No
+EMP1950,Engineering,Software Engineer,39,Male,Bachelor's,7.8,69000,3,3,No,30.8,1.9,17,No
+EMP1951,Operations,Operations Manager,47,Female,High School,1.6,46600,2,4,Yes,3.2,1.6,30,No
+EMP1952,Engineering,Senior Engineer,30,Female,High School,3.2,49000,4,3,Yes,2.3,1.8,47,No
+EMP1953,Engineering,Engineering Manager,36,Male,High School,0.6,62000,4,4,No,18.8,0.6,32,No
+EMP1954,Sales,Sales Executive,28,Female,High School,4.1,36400,2,2,No,14.7,4.1,35,Yes
+EMP1955,Human Resources,HR Manager,32,Male,Bachelor's,1.4,66400,3,3,No,7.5,1.4,5,No
+EMP1956,Finance,Finance Analyst,34,Female,Master's,3.7,61900,3,3,No,5.1,3.7,29,No
+EMP1957,Marketing,Marketing Executive,30,Female,Bachelor's,4.3,37700,3,3,No,6.4,1.4,21,Yes
+EMP1958,Engineering,Engineering Manager,26,Male,Master's,0.7,93100,1,3,No,7.7,0.7,16,No
+EMP1959,Engineering,Software Engineer,24,Female,Master's,4.0,75600,3,2,Yes,17.3,3.4,24,No
+EMP1960,Operations,Operations Analyst,21,Male,Master's,1.0,41200,4,1,No,14.1,1.0,25,No
+EMP1961,Operations,Operations Analyst,27,Female,Bachelor's,5.6,39400,2,4,No,8.8,3.8,17,No
+EMP1962,Engineering,Software Engineer,41,Female,Master's,1.6,85000,3,4,Yes,8.8,1.6,26,No
+EMP1963,Sales,Sales Manager,22,Female,Master's,2.0,60200,1,2,No,19.5,0.9,22,Yes
+EMP1964,Sales,Sales Executive,24,Female,Master's,3.8,57200,4,3,No,5.8,3.5,32,No
+EMP1965,Human Resources,HR Executive,51,Male,Master's,3.2,39100,1,3,No,2.5,1.0,27,No
+EMP1966,Engineering,Software Engineer,31,Female,Bachelor's,1.1,59000,2,3,Yes,28.6,1.1,29,No
+EMP1967,Human Resources,Recruiter,39,Male,Bachelor's,1.8,42900,2,2,Yes,8.9,1.8,36,No
+EMP1968,Sales,Sales Executive,41,Male,Master's,3.0,43800,4,4,No,40.8,1.1,31,No
+EMP1969,Operations,Support Specialist,42,Female,Bachelor's,4.2,31800,3,3,No,7.8,2.9,24,No
+EMP1970,Sales,Sales Executive,23,Female,Master's,2.3,32000,1,3,No,11.8,2.3,0,No
+EMP1971,Engineering,Senior Engineer,34,Female,High School,0.5,39800,2,3,Yes,5.4,0.5,30,Yes
+EMP1972,Sales,Account Manager,22,Male,High School,2.0,62600,3,3,No,14.3,1.3,13,No
+EMP1973,Sales,Sales Manager,57,Male,Bachelor's,10.8,62200,3,2,No,8.9,0.3,23,No
+EMP1974,Finance,Finance Analyst,22,Female,High School,2.0,40600,1,4,Yes,9.8,2.0,28,Yes
+EMP1975,Engineering,Senior Engineer,27,Male,PhD,4.1,61600,4,2,Yes,12.7,4.1,40,No
+EMP1976,Operations,Operations Manager,27,Female,High School,1.8,52400,2,4,Yes,8.0,1.8,46,No
+EMP1977,Engineering,Senior Engineer,23,Female,Master's,2.5,54600,3,4,Yes,13.9,1.1,13,No
+EMP1978,Engineering,Engineering Manager,47,Female,Bachelor's,0.5,86300,2,3,Yes,6.5,0.5,8,No
+EMP1979,Operations,Operations Analyst,57,Male,PhD,1.7,46700,3,3,Yes,13.4,1.7,28,No
+EMP1980,Sales,Sales Manager,32,Female,Bachelor's,4.6,54200,4,1,Yes,2.0,0.4,27,No
+EMP1981,Human Resources,HR Executive,25,Female,High School,4.2,32200,2,3,No,3.2,1.4,10,No
+EMP1982,Marketing,Content Specialist,21,Female,High School,1.0,28400,3,3,No,5.3,1.0,24,No
+EMP1983,Marketing,Content Specialist,34,Male,Bachelor's,3.2,33500,4,1,No,3.9,0.2,31,Yes
+EMP1984,Engineering,Software Engineer,33,Female,PhD,3.7,93700,4,1,No,4.2,0.7,9,No
+EMP1985,Sales,Sales Manager,30,Female,PhD,2.2,74400,3,4,Yes,16.6,2.2,12,No
+EMP1986,Finance,Finance Manager,38,Female,Bachelor's,5.0,52900,3,2,No,9.1,1.0,16,Yes
+EMP1987,Engineering,Senior Engineer,39,Male,Bachelor's,4.1,53200,4,2,No,8.0,0.5,21,No
+EMP1988,Sales,Sales Executive,39,Female,High School,2.6,38800,1,2,No,14.0,2.6,32,Yes
+EMP1989,Engineering,Senior Engineer,33,Male,Bachelor's,1.1,46900,1,3,Yes,14.9,1.0,20,No
+EMP1990,Marketing,Content Specialist,27,Female,Bachelor's,2.4,51300,2,3,Yes,7.2,2.4,25,No
+EMP1991,Operations,Operations Analyst,42,Female,Bachelor's,2.3,32000,4,4,No,23.8,2.3,51,No
+EMP1992,Marketing,Marketing Executive,36,Male,Bachelor's,2.1,44200,2,3,Yes,9.6,0.7,13,No
+EMP1993,Marketing,Marketing Manager,44,Male,Master's,0.7,85100,2,1,Yes,17.7,0.7,16,No
+EMP1994,Sales,Sales Executive,43,Female,High School,8.9,45300,3,3,Yes,6.5,2.9,32,Yes
+EMP1995,Finance,Finance Analyst,24,Male,Bachelor's,4.0,39100,2,1,No,13.6,4.0,36,Yes
+EMP1996,Engineering,Software Engineer,24,Male,Bachelor's,3.2,48700,2,4,No,18.9,1.4,29,No
+EMP1997,Operations,Operations Analyst,30,Female,High School,4.2,40500,3,1,Yes,17.4,0.0,46,No
+EMP1998,Sales,Sales Executive,27,Male,High School,4.9,32200,2,2,No,16.2,0.7,28,No
+EMP1999,Human Resources,HR Executive,42,Male,Bachelor's,3.2,46700,4,3,No,6.2,1.7,0,No
+EMP2000,Engineering,Engineering Manager,39,Female,High School,4.4,80700,2,2,Yes,3.7,4.4,25,No
+EMP2001,Sales,Sales Manager,45,Male,Master's,5.4,77300,4,3,No,3.3,2.1,17,No
+EMP2002,Engineering,Software Engineer,39,Female,Master's,4.0,54200,3,3,Yes,7.7,4.0,41,No
+EMP2003,Sales,Sales Executive,38,Female,Master's,6.1,46800,1,4,No,7.2,1.6,36,No
+EMP2004,Sales,Account Manager,46,Male,Bachelor's,2.0,54600,1,1,No,15.0,2.0,5,Yes
+EMP2005,Operations,Operations Analyst,40,Male,Bachelor's,3.5,40000,3,3,No,11.4,3.5,40,No
+EMP2006,Engineering,Engineering Manager,37,Male,High School,17.0,112100,2,3,No,3.4,5.6,35,No
+EMP2007,Finance,Finance Analyst,49,Male,Bachelor's,7.1,59200,2,2,No,21.3,7.1,20,No
+EMP2008,Engineering,Senior Engineer,37,Male,PhD,4.1,74300,4,3,No,13.1,3.0,23,No
+EMP2009,Marketing,Marketing Executive,33,Female,PhD,1.6,47900,3,4,No,5.9,0.2,41,No
+EMP2010,Engineering,Software Engineer,29,Male,Bachelor's,3.6,59800,4,4,No,6.8,3.5,0,No
+EMP2011,Operations,Operations Analyst,42,Male,Bachelor's,6.8,35700,2,4,No,28.4,0.2,29,No
+EMP2012,Operations,Operations Analyst,47,Male,Bachelor's,5.9,48800,2,3,Yes,3.9,3.9,37,No
+EMP2013,Engineering,Senior Engineer,36,Female,Bachelor's,0.6,51500,3,2,Yes,29.5,0.6,23,No
+EMP2014,Human Resources,HR Executive,47,Female,PhD,0.8,49600,2,4,Yes,9.0,0.8,32,No
+EMP2015,Engineering,Software Engineer,21,Female,Bachelor's,0.8,56700,2,2,No,9.5,0.8,25,No
+EMP2016,Sales,Sales Manager,36,Female,Bachelor's,5.0,66600,1,3,No,14.1,2.7,15,No
+EMP2017,Operations,Support Specialist,36,Female,Bachelor's,0.8,25900,1,3,No,2.5,0.8,14,Yes
+EMP2018,Finance,Finance Manager,30,Male,High School,1.5,57400,3,4,Yes,13.0,0.1,33,No
+EMP2019,Sales,Sales Executive,56,Male,Bachelor's,3.1,47000,2,4,Yes,18.6,3.1,16,No
+EMP2020,Engineering,Senior Engineer,35,Female,Master's,7.6,77500,4,1,Yes,7.5,1.1,6,No
+EMP2021,Finance,Finance Analyst,33,Female,High School,5.1,32900,2,3,No,10.7,3.1,25,No
+EMP2022,Marketing,Marketing Executive,36,Male,Bachelor's,2.8,44300,2,2,No,41.4,2.8,18,No
+EMP2023,Human Resources,HR Executive,21,Female,Bachelor's,1.0,34100,2,3,No,20.1,1.0,10,No
+EMP2024,Operations,Operations Analyst,30,Male,High School,10.0,35600,3,3,No,4.9,5.2,25,No
+EMP2025,Operations,Operations Analyst,44,Female,High School,3.6,27200,4,2,No,7.1,0.3,33,No
+EMP2026,Engineering,Senior Engineer,31,Female,Bachelor's,1.1,61900,4,4,Yes,8.7,1.1,24,No
+EMP2027,Human Resources,HR Executive,29,Female,High School,1.5,22200,1,3,Yes,21.0,0.6,11,No
+EMP2028,Engineering,Senior Engineer,47,Male,Bachelor's,1.5,46900,3,3,No,4.9,1.5,30,No
+EMP2029,Marketing,Content Specialist,47,Female,Master's,1.9,49600,4,4,Yes,17.4,1.7,36,No
+EMP2030,Engineering,Engineering Manager,40,Male,Master's,2.7,128100,1,3,No,17.5,2.1,51,No
+EMP2031,Operations,Operations Analyst,32,Female,Master's,4.3,51000,3,3,No,11.2,4.3,41,No
+EMP2032,Operations,Operations Analyst,34,Female,Bachelor's,0.9,30600,2,1,No,21.5,0.7,12,Yes
+EMP2033,Engineering,Software Engineer,29,Male,Master's,1.1,79900,3,2,No,5.4,1.1,34,No
+EMP2034,Finance,Finance Analyst,28,Female,Bachelor's,5.4,41000,3,1,No,24.6,4.5,27,No
+EMP2035,Engineering,Software Engineer,27,Female,Bachelor's,2.3,58000,2,2,No,1.9,2.3,10,No
+EMP2036,Operations,Operations Manager,31,Male,Bachelor's,1.7,64400,4,2,No,4.9,1.7,27,No
+EMP2037,Engineering,Software Engineer,27,Male,Bachelor's,2.9,48800,3,3,No,2.0,2.9,47,No
+EMP2038,Engineering,Software Engineer,23,Female,Master's,3.0,75300,4,3,Yes,5.6,1.6,38,No
+EMP2039,Engineering,Software Engineer,38,Female,Bachelor's,5.9,57300,3,2,No,17.7,1.9,12,No
+EMP2040,Sales,Sales Executive,38,Male,Bachelor's,5.6,48400,2,3,No,14.6,2.7,24,Yes
+EMP2041,Sales,Sales Executive,50,Male,PhD,10.5,46100,3,4,Yes,13.0,6.8,30,No
+EMP2042,Operations,Operations Analyst,30,Male,High School,4.5,36300,2,2,Yes,5.6,2.1,3,Yes
+EMP2043,Operations,Operations Manager,39,Male,Master's,11.2,73700,4,3,No,10.6,0.3,4,No
+EMP2044,Operations,Operations Manager,39,Male,Master's,11.8,94300,2,1,No,24.7,2.8,26,No
+EMP2045,Sales,Account Manager,34,Female,Master's,0.9,69100,4,3,No,5.8,0.9,26,No
+EMP2046,Engineering,Software Engineer,42,Female,Master's,0.7,76100,3,3,No,6.0,0.7,2,No
+EMP2047,Sales,Account Manager,43,Male,Bachelor's,1.4,67800,3,1,No,6.2,1.4,29,No
+EMP2048,Marketing,Marketing Manager,39,Male,Bachelor's,7.9,73500,3,2,No,12.4,1.3,37,No
+EMP2049,Finance,Finance Analyst,34,Male,Master's,3.0,65000,3,4,Yes,16.6,2.0,21,No
+EMP2050,Engineering,Software Engineer,33,Male,Master's,2.7,75700,3,2,No,19.4,2.7,25,Yes
+EMP2051,Operations,Operations Analyst,24,Female,Bachelor's,4.0,42200,3,3,No,8.7,3.0,31,No
+EMP2052,Sales,Account Manager,29,Male,Bachelor's,2.2,40400,2,3,No,8.1,2.2,29,Yes
+EMP2053,Engineering,Software Engineer,31,Male,Bachelor's,4.0,49600,3,2,No,6.9,3.8,4,No
+EMP2054,Sales,Sales Executive,26,Female,Bachelor's,5.4,52900,2,3,No,15.9,2.7,13,No
+EMP2055,Engineering,Engineering Manager,40,Male,Bachelor's,1.6,71500,3,3,No,2.6,0.4,19,No
+EMP2056,Operations,Operations Manager,46,Male,Master's,1.2,75700,3,1,No,9.7,1.2,14,No
+EMP2057,Finance,Finance Manager,28,Female,Master's,3.6,98600,2,4,Yes,9.7,3.6,42,No
+EMP2058,Sales,Sales Executive,38,Male,Bachelor's,4.0,36600,3,3,No,17.7,0.2,32,No
+EMP2059,Operations,Support Specialist,27,Male,Bachelor's,6.0,28400,3,3,Yes,3.4,0.4,11,No
+EMP2060,Operations,Operations Analyst,33,Male,Bachelor's,1.4,32700,3,2,No,18.7,1.1,21,No
+EMP2061,Human Resources,Recruiter,30,Female,Bachelor's,1.9,51500,3,2,Yes,15.2,1.9,38,No
+EMP2062,Operations,Operations Analyst,41,Male,Bachelor's,11.7,42200,3,3,No,35.3,1.0,16,Yes
+EMP2063,Engineering,Software Engineer,30,Female,High School,7.0,49300,3,3,No,30.9,4.9,34,Yes
+EMP2064,Operations,Support Specialist,45,Male,Bachelor's,3.2,32100,2,2,Yes,23.5,2.9,41,Yes
+EMP2065,Engineering,Engineering Manager,34,Female,Bachelor's,7.8,120800,1,3,No,1.4,1.3,39,No
+EMP2066,Human Resources,HR Manager,30,Male,Bachelor's,1.4,60200,3,3,No,3.7,1.4,26,Yes
+EMP2067,Engineering,Software Engineer,25,Male,High School,2.9,43800,2,2,Yes,21.6,0.6,39,No
+EMP2068,Operations,Support Specialist,38,Male,Bachelor's,4.0,48100,1,4,No,9.5,2.4,18,No
+EMP2069,Sales,Sales Executive,44,Male,High School,2.6,37000,1,3,No,30.9,0.9,54,Yes
+EMP2070,Engineering,Software Engineer,38,Female,Bachelor's,2.7,48100,2,3,No,11.4,2.7,27,No
+EMP2071,Finance,Finance Analyst,55,Male,Bachelor's,5.8,42700,4,3,No,17.2,0.9,38,No
+EMP2072,Operations,Operations Analyst,48,Female,Bachelor's,7.1,51100,2,3,Yes,16.4,1.5,20,Yes
+EMP2073,Engineering,Software Engineer,33,Male,High School,2.4,47900,2,4,Yes,11.2,1.1,30,No
+EMP2074,Human Resources,Recruiter,33,Female,Master's,1.0,33900,4,4,No,21.8,1.0,31,No
+EMP2075,Finance,Finance Manager,40,Male,Bachelor's,0.8,53500,4,2,No,18.2,0.8,13,No
+EMP2076,Engineering,Software Engineer,29,Female,Bachelor's,0.4,42800,2,3,Yes,4.1,0.4,12,Yes
+EMP2077,Operations,Operations Analyst,46,Male,Bachelor's,10.4,37900,4,4,No,43.3,1.0,22,No
+EMP2078,Engineering,Software Engineer,39,Male,Master's,5.8,49100,1,4,No,3.7,1.6,37,No
+EMP2079,Operations,Operations Analyst,38,Female,Master's,4.9,39200,4,2,Yes,6.0,1.9,2,No
+EMP2080,Engineering,Software Engineer,42,Female,Bachelor's,2.2,47300,1,2,No,17.0,2.2,20,Yes
+EMP2081,Engineering,Software Engineer,51,Male,Bachelor's,2.1,51200,3,2,No,14.8,1.1,40,No
+EMP2082,Finance,Accountant,37,Male,Bachelor's,7.2,70300,2,4,Yes,19.3,4.9,9,No
+EMP2083,Finance,Finance Manager,35,Female,Bachelor's,0.7,71500,3,4,Yes,9.2,0.7,39,No
+EMP2084,Finance,Finance Analyst,49,Female,Bachelor's,2.5,46400,1,4,Yes,15.6,2.0,10,Yes
+EMP2085,Human Resources,HR Executive,44,Female,High School,8.0,44400,3,2,No,6.4,0.8,13,No
+EMP2086,Marketing,Marketing Executive,33,Male,Master's,2.5,47600,3,4,Yes,11.4,2.5,22,No
+EMP2087,Marketing,Marketing Executive,36,Male,Master's,5.6,57300,1,1,No,28.4,4.6,46,Yes
+EMP2088,Marketing,Marketing Manager,38,Female,Bachelor's,3.3,71700,4,3,No,3.7,0.7,16,No
+EMP2089,Engineering,Software Engineer,39,Male,PhD,0.1,74500,2,2,Yes,22.7,0.1,3,Yes
+EMP2090,Engineering,Software Engineer,24,Male,Bachelor's,3.2,82700,2,3,No,9.8,1.2,7,No
+EMP2091,Engineering,Software Engineer,23,Male,Bachelor's,3.0,65300,2,3,No,5.2,2.0,35,No
+EMP2092,Operations,Operations Manager,28,Female,Master's,3.0,56700,2,2,Yes,5.5,3.0,8,Yes
+EMP2093,Engineering,Senior Engineer,28,Female,Bachelor's,1.2,56700,2,2,No,9.6,1.2,38,Yes
+EMP2094,Engineering,Software Engineer,31,Female,Bachelor's,3.0,49800,3,4,Yes,23.5,3.0,25,Yes
+EMP2095,Operations,Operations Analyst,41,Female,Bachelor's,0.4,37200,3,1,No,15.5,0.4,24,Yes
+EMP2096,Engineering,Engineering Manager,35,Female,High School,2.5,64800,3,3,Yes,3.4,1.6,28,Yes
+EMP2097,Sales,Sales Executive,38,Female,Bachelor's,5.9,36200,3,2,No,21.9,1.8,14,Yes
+EMP2098,Marketing,Marketing Manager,26,Female,Bachelor's,6.0,76400,4,2,No,19.5,6.0,26,No
+EMP2099,Finance,Finance Manager,32,Male,Bachelor's,8.9,102000,2,2,No,2.0,3.4,10,Yes
+EMP2100,Sales,Sales Executive,41,Female,High School,1.4,34900,3,3,No,5.0,1.4,40,No
+EMP2101,Sales,Sales Executive,41,Male,Bachelor's,0.8,42200,4,3,Yes,25.2,0.8,12,No
+EMP2102,Engineering,Senior Engineer,30,Female,Master's,4.0,73800,2,2,No,11.3,1.9,29,No
+EMP2103,Marketing,Marketing Executive,37,Male,High School,3.5,37900,3,4,Yes,21.8,3.5,12,No
+EMP2104,Marketing,Content Specialist,55,Female,Bachelor's,5.3,41800,4,1,Yes,1.0,3.6,18,No
+EMP2105,Sales,Account Manager,36,Male,Master's,2.0,80300,3,3,Yes,1.0,1.8,20,No
+EMP2106,Marketing,Marketing Executive,30,Male,Master's,3.6,59400,4,2,No,17.9,1.4,60,Yes
+EMP2107,Sales,Sales Executive,35,Female,High School,3.4,34600,2,4,No,6.9,0.3,24,Yes
+EMP2108,Engineering,Engineering Manager,37,Male,Master's,2.5,100000,3,1,Yes,18.6,2.5,14,Yes
+EMP2109,Human Resources,HR Manager,35,Female,Master's,0.6,86800,2,3,No,22.0,0.5,19,No
+EMP2110,Sales,Sales Executive,36,Male,Bachelor's,5.9,43800,1,3,No,7.0,5.9,6,No
+EMP2111,Sales,Sales Manager,24,Female,Master's,4.0,74600,4,3,No,10.5,1.0,22,No
+EMP2112,Engineering,Senior Engineer,28,Female,Master's,6.2,79500,2,4,No,8.7,1.1,46,No
+EMP2113,Operations,Operations Analyst,35,Female,Bachelor's,7.2,42600,4,1,No,6.9,7.2,28,No
+EMP2114,Human Resources,HR Executive,35,Male,Bachelor's,3.2,35100,3,3,No,13.3,3.2,35,No
+EMP2115,Human Resources,HR Executive,31,Female,Master's,5.9,54700,4,4,No,20.5,2.6,13,No
+EMP2116,Sales,Sales Manager,34,Male,PhD,10.2,89000,4,4,No,6.0,8.7,22,No
+EMP2117,Sales,Sales Manager,37,Female,Bachelor's,12.4,100100,3,3,Yes,6.0,2.2,26,No
+EMP2118,Marketing,Marketing Executive,44,Female,Master's,4.4,58700,4,3,No,7.1,1.5,15,No
+EMP2119,Engineering,Software Engineer,35,Female,Master's,4.6,64000,4,3,No,17.0,2.8,29,No
+EMP2120,Finance,Finance Analyst,39,Male,Master's,4.3,66800,3,3,No,21.9,4.3,31,No
+EMP2121,Operations,Operations Manager,31,Male,Master's,5.2,74900,3,4,Yes,8.6,0.6,31,No
+EMP2122,Sales,Sales Manager,41,Female,Bachelor's,7.0,84800,2,4,No,1.5,1.1,22,No
+EMP2123,Marketing,Marketing Manager,39,Male,High School,4.2,58500,1,3,No,4.4,0.8,37,No
+EMP2124,Sales,Account Manager,43,Female,Bachelor's,12.0,79100,2,3,No,8.2,0.7,21,No
+EMP2125,Engineering,Software Engineer,42,Female,Bachelor's,10.8,70600,3,3,Yes,5.3,2.0,20,No
+EMP2126,Operations,Support Specialist,41,Male,Bachelor's,3.7,39200,2,1,No,3.4,0.7,41,Yes
+EMP2127,Engineering,Software Engineer,35,Female,Master's,3.7,59300,3,4,Yes,11.7,0.2,11,No
+EMP2128,Operations,Operations Manager,38,Female,Master's,2.4,74100,3,3,No,50.4,1.1,4,No
+EMP2129,Operations,Operations Analyst,45,Male,Bachelor's,5.4,43700,3,1,Yes,4.7,1.0,14,No
+EMP2130,Human Resources,HR Executive,30,Female,Master's,2.7,57000,4,3,No,13.4,2.7,29,No
+EMP2131,Human Resources,HR Executive,31,Male,Bachelor's,2.3,39100,4,2,No,16.5,2.3,39,No
+EMP2132,Engineering,Senior Engineer,38,Male,Bachelor's,5.3,57300,4,1,No,17.4,1.3,16,Yes
+EMP2133,Sales,Sales Manager,40,Male,High School,1.3,64000,3,3,No,10.7,1.1,46,No
+EMP2134,Marketing,Content Specialist,29,Male,Bachelor's,7.1,41800,2,3,No,3.6,7.1,24,No
+EMP2135,Human Resources,HR Executive,35,Male,Bachelor's,5.5,51000,4,3,No,20.4,4.8,23,No
+EMP2136,Engineering,Senior Engineer,35,Female,Master's,10.5,96100,2,1,No,2.3,3.1,14,Yes
+EMP2137,Engineering,Software Engineer,21,Male,Bachelor's,1.0,63900,2,3,No,9.9,1.0,47,Yes
+EMP2138,Engineering,Engineering Manager,34,Male,Bachelor's,6.1,103800,2,1,No,9.1,4.7,22,No
+EMP2139,Sales,Sales Executive,35,Male,High School,6.6,36100,3,4,No,3.9,0.7,8,No
+EMP2140,Operations,Operations Analyst,35,Female,High School,8.4,40100,3,2,No,7.1,4.9,53,No
+EMP2141,Engineering,Software Engineer,48,Male,PhD,4.1,85600,1,4,No,17.0,3.6,29,No
+EMP2142,Marketing,Marketing Executive,26,Male,Master's,2.4,44900,4,1,No,9.9,2.4,34,No
+EMP2143,Marketing,Marketing Executive,29,Female,Bachelor's,4.5,53700,2,1,Yes,2.8,2.6,44,Yes
+EMP2144,Marketing,Marketing Executive,21,Male,Bachelor's,1.0,43100,2,3,No,18.7,0.5,31,Yes
+EMP2145,Engineering,Software Engineer,32,Female,Bachelor's,7.8,56600,2,3,No,34.6,0.8,36,No
+EMP2146,Engineering,Senior Engineer,33,Female,Bachelor's,0.6,68200,2,4,No,3.2,0.6,25,No
+EMP2147,Marketing,Content Specialist,32,Male,Bachelor's,12.0,55700,4,3,No,10.5,3.4,33,No
+EMP2148,Marketing,Marketing Executive,45,Female,High School,2.3,29100,1,2,No,10.8,1.4,24,No
+EMP2149,Engineering,Software Engineer,43,Female,Bachelor's,6.1,54500,2,1,No,3.1,1.4,24,No
+EMP2150,Finance,Finance Analyst,37,Female,Bachelor's,9.1,72200,1,3,No,25.7,6.0,25,No
+EMP2151,Sales,Sales Manager,33,Female,Bachelor's,3.4,84400,4,2,Yes,11.0,2.4,19,No
+EMP2152,Finance,Finance Analyst,45,Male,High School,8.0,57700,4,4,No,20.9,1.0,30,No
+EMP2153,Sales,Sales Executive,36,Male,Bachelor's,0.6,44700,3,3,Yes,14.0,0.6,30,No
+EMP2154,Sales,Sales Executive,29,Male,Bachelor's,8.2,56200,3,3,No,25.1,6.2,34,No
+EMP2155,Operations,Support Specialist,21,Female,Bachelor's,1.0,38600,4,4,No,13.9,1.0,32,No
+EMP2156,Sales,Sales Executive,32,Male,Bachelor's,4.9,44900,2,1,No,7.7,2.8,48,Yes
+EMP2157,Sales,Sales Executive,42,Male,Bachelor's,7.1,49500,1,3,Yes,16.1,4.8,37,No
+EMP2158,Sales,Sales Manager,55,Male,Master's,11.0,92800,3,4,Yes,5.5,4.0,22,No
+EMP2159,Engineering,Senior Engineer,37,Female,Master's,9.3,70200,2,3,Yes,17.2,0.5,29,No
+EMP2160,Marketing,Marketing Executive,29,Female,High School,3.6,41400,3,3,No,4.7,3.6,41,No
+EMP2161,Sales,Sales Executive,26,Male,Master's,4.5,61300,3,4,No,10.2,0.4,13,No
+EMP2162,Operations,Support Specialist,41,Male,Master's,3.1,43800,2,2,No,8.7,3.1,48,Yes
+EMP2163,Marketing,Content Specialist,21,Female,Bachelor's,1.0,37400,3,4,No,13.1,0.6,15,No
+EMP2164,Sales,Sales Executive,41,Male,Bachelor's,6.6,48300,2,2,No,27.9,4.0,35,No
+EMP2165,Sales,Sales Executive,43,Female,Bachelor's,3.1,36000,1,3,Yes,6.9,1.2,24,Yes
+EMP2166,Finance,Finance Analyst,40,Female,High School,6.6,37400,4,2,No,20.0,1.2,23,No
+EMP2167,Marketing,Marketing Executive,34,Male,PhD,3.4,69600,3,3,No,25.6,3.4,8,No
+EMP2168,Operations,Operations Analyst,41,Male,Bachelor's,3.8,36200,1,1,Yes,19.6,0.6,35,No
+EMP2169,Marketing,Marketing Executive,37,Female,Bachelor's,1.8,40600,1,1,No,13.1,1.4,9,No
+EMP2170,Sales,Sales Manager,29,Male,Bachelor's,6.5,62700,1,3,No,12.6,0.7,7,Yes
+EMP2171,Engineering,Senior Engineer,52,Male,High School,0.6,53400,1,2,No,6.5,0.6,38,Yes
+EMP2172,Marketing,Marketing Executive,33,Female,High School,8.4,49700,1,3,Yes,2.4,0.7,45,No
+EMP2173,Engineering,Software Engineer,43,Male,Bachelor's,15.1,76800,2,1,No,11.3,3.2,16,No
+EMP2174,Marketing,Marketing Manager,21,Male,Bachelor's,1.0,53100,4,2,Yes,27.2,1.0,36,No
+EMP2175,Engineering,Software Engineer,47,Male,Master's,3.8,65400,4,2,No,29.8,0.2,34,No
+EMP2176,Marketing,Marketing Executive,48,Male,Bachelor's,0.9,42800,4,3,No,2.9,0.9,23,No
+EMP2177,Engineering,Software Engineer,36,Male,Bachelor's,2.4,57500,3,2,No,29.1,0.7,40,No
+EMP2178,Engineering,Senior Engineer,41,Female,Master's,7.2,77000,3,2,No,16.6,0.5,22,Yes
+EMP2179,Sales,Sales Executive,41,Female,High School,7.9,42300,3,3,Yes,15.3,3.1,30,No
+EMP2180,Sales,Sales Manager,31,Male,Bachelor's,4.3,74600,4,3,No,27.0,2.8,9,No
+EMP2181,Marketing,Marketing Executive,41,Male,Master's,6.9,55300,3,3,Yes,22.0,6.8,9,Yes
+EMP2182,Sales,Account Manager,29,Female,Bachelor's,1.8,67700,3,2,No,4.6,1.8,38,No
+EMP2183,Sales,Sales Executive,31,Female,Bachelor's,5.1,36100,4,4,No,5.9,2.5,31,No
+EMP2184,Sales,Sales Manager,46,Male,Bachelor's,9.9,104200,3,3,No,2.0,3.0,22,No
+EMP2185,Sales,Sales Executive,44,Female,Bachelor's,5.8,41800,2,3,No,14.8,1.4,47,No
+EMP2186,Marketing,Marketing Executive,30,Female,Bachelor's,10.0,53700,1,2,No,5.1,3.1,47,No
+EMP2187,Engineering,Software Engineer,30,Male,High School,10.0,67700,3,2,No,7.5,0.4,29,No
+EMP2188,Human Resources,HR Executive,31,Male,Bachelor's,5.3,40300,1,3,No,24.9,2.1,7,No
+EMP2189,Sales,Sales Executive,42,Male,High School,0.0,30400,2,2,Yes,16.3,0.0,23,No
+EMP2190,Operations,Operations Manager,28,Male,High School,7.8,62000,1,3,No,16.6,2.0,14,No
+EMP2191,Engineering,Engineering Manager,39,Female,Bachelor's,1.2,75700,2,2,No,42.7,1.2,25,No
+EMP2192,Engineering,Engineering Manager,42,Male,Bachelor's,0.2,92900,4,2,No,1.0,0.2,13,No
+EMP2193,Finance,Finance Analyst,35,Female,PhD,0.5,46300,2,2,No,5.4,0.5,10,Yes
+EMP2194,Human Resources,HR Executive,45,Female,Bachelor's,8.2,60200,2,2,Yes,8.7,1.9,0,No
+EMP2195,Finance,Finance Analyst,33,Male,Bachelor's,5.4,59000,3,3,No,5.7,4.6,26,No
+EMP2196,Sales,Sales Manager,34,Male,Bachelor's,4.4,73500,2,1,No,20.8,4.4,0,No
+EMP2197,Sales,Account Manager,28,Male,Bachelor's,5.7,49400,3,3,No,9.5,2.9,20,No
+EMP2198,Operations,Operations Analyst,45,Female,Bachelor's,0.5,30400,3,2,Yes,4.2,0.5,32,Yes
+EMP2199,Engineering,Software Engineer,29,Male,Master's,3.1,83100,1,3,No,13.9,1.7,15,No
+EMP2200,Marketing,Marketing Manager,39,Male,Bachelor's,2.1,111400,3,4,No,15.6,2.1,11,No
+EMP2201,Operations,Operations Analyst,35,Male,Bachelor's,4.1,46900,1,4,No,4.5,1.2,23,No
+EMP2202,Operations,Operations Analyst,27,Male,Bachelor's,4.3,46200,3,3,No,9.9,4.3,14,No
+EMP2203,Marketing,Marketing Manager,31,Female,Master's,5.6,86500,4,3,No,15.9,1.2,26,No
+EMP2204,Operations,Operations Analyst,48,Male,Bachelor's,6.2,36300,4,3,No,25.8,2.5,12,No
+EMP2205,Sales,Sales Executive,38,Male,Bachelor's,0.6,42800,2,4,Yes,6.3,0.6,23,No
+EMP2206,Sales,Sales Executive,27,Male,Master's,3.1,39400,3,3,No,17.2,3.1,20,Yes
+EMP2207,Operations,Operations Analyst,39,Male,Master's,3.7,37100,4,1,Yes,7.1,0.8,24,Yes
+EMP2208,Engineering,Software Engineer,35,Male,Bachelor's,1.1,42500,4,3,No,12.0,0.4,44,No
+EMP2209,Engineering,Senior Engineer,62,Female,PhD,1.0,86500,2,1,No,4.9,1.0,26,No
+EMP2210,Engineering,Senior Engineer,38,Female,Master's,0.9,63200,3,3,No,16.8,0.9,30,No
+EMP2211,Marketing,Marketing Executive,33,Male,Bachelor's,6.8,48300,2,1,No,22.9,0.5,17,No
+EMP2212,Marketing,Marketing Executive,48,Male,Master's,0.7,46900,1,1,Yes,10.2,0.7,27,No
+EMP2213,Operations,Operations Manager,21,Male,Bachelor's,0.8,48100,3,4,No,9.2,0.8,21,Yes
+EMP2214,Engineering,Software Engineer,37,Female,Bachelor's,4.0,52500,3,3,No,8.5,2.6,24,No
+EMP2215,Engineering,Software Engineer,53,Female,Bachelor's,5.1,54900,2,3,Yes,3.7,3.5,32,No
+EMP2216,Operations,Operations Analyst,35,Male,Master's,3.6,35600,4,4,No,19.2,3.6,18,No
+EMP2217,Engineering,Software Engineer,21,Male,Bachelor's,1.0,48900,3,4,No,25.4,1.0,19,No
+EMP2218,Operations,Operations Analyst,33,Female,Bachelor's,1.0,29300,4,3,No,6.0,1.0,18,No
+EMP2219,Operations,Operations Analyst,48,Male,High School,3.9,36800,4,4,No,13.3,0.5,18,No
+EMP2220,Sales,Sales Executive,39,Female,Bachelor's,3.3,44800,4,2,No,16.5,3.3,26,No
+EMP2221,Sales,Sales Executive,29,Male,Master's,2.7,37500,4,2,No,7.0,1.7,20,No
+EMP2222,Sales,Sales Manager,30,Female,Master's,6.6,73500,1,4,No,29.7,2.5,42,No
+EMP2223,Finance,Finance Analyst,31,Female,High School,3.1,54200,1,3,Yes,13.5,3.1,56,No
+EMP2224,Operations,Operations Analyst,39,Female,Master's,1.0,36000,4,4,Yes,2.9,1.0,17,No
+EMP2225,Sales,Sales Manager,47,Male,Master's,2.7,76900,1,1,No,23.8,2.7,28,No
+EMP2226,Finance,Finance Analyst,45,Male,Bachelor's,5.5,53400,2,1,No,10.6,5.5,36,No
+EMP2227,Engineering,Engineering Manager,40,Male,High School,3.0,98700,3,1,No,8.0,2.3,21,No
+EMP2228,Engineering,Software Engineer,25,Female,Bachelor's,5.0,63600,2,3,No,18.2,1.3,12,No
+EMP2229,Human Resources,HR Manager,25,Female,High School,5.0,57500,2,4,No,7.2,0.9,45,No
+EMP2230,Sales,Sales Manager,41,Female,Bachelor's,3.2,65800,3,3,Yes,28.4,1.3,32,No
+EMP2231,Sales,Sales Executive,25,Male,Bachelor's,3.6,41400,2,1,No,24.3,1.4,28,Yes
+EMP2232,Operations,Operations Analyst,34,Female,Master's,2.8,44300,3,2,No,31.1,2.8,41,Yes
+EMP2233,Sales,Sales Manager,39,Male,Bachelor's,5.5,53700,1,2,No,41.1,3.8,33,No
+EMP2234,Operations,Operations Analyst,26,Male,Master's,2.8,53900,3,3,No,16.3,0.8,23,No
+EMP2235,Sales,Sales Manager,27,Male,Master's,5.1,88000,2,3,No,11.3,4.7,12,No
+EMP2236,Sales,Sales Manager,35,Female,High School,4.3,50700,3,1,No,7.0,4.3,18,No
+EMP2237,Sales,Sales Executive,40,Male,Bachelor's,0.5,35000,1,3,No,17.4,0.5,38,Yes
+EMP2238,Engineering,Engineering Manager,45,Female,Master's,5.3,103400,2,3,No,40.4,1.5,32,No
+EMP2239,Sales,Sales Executive,41,Female,Master's,4.0,39900,4,2,Yes,3.7,4.0,22,No
+EMP2240,Sales,Sales Executive,37,Male,Bachelor's,8.6,33300,2,3,No,14.3,2.3,45,Yes
+EMP2241,Finance,Finance Analyst,30,Male,Bachelor's,1.2,40700,3,3,No,2.9,1.1,22,No
+EMP2242,Engineering,Software Engineer,27,Male,Bachelor's,4.4,56200,2,3,No,2.7,0.8,36,No
+EMP2243,Engineering,Engineering Manager,32,Female,Master's,2.4,78300,2,1,No,26.0,2.4,27,No
+EMP2244,Sales,Sales Executive,39,Male,Master's,0.6,45800,2,2,No,23.2,0.6,47,No
+EMP2245,Engineering,Software Engineer,39,Male,High School,0.4,52100,4,3,No,6.7,0.4,33,No
+EMP2246,Engineering,Software Engineer,21,Female,High School,1.0,51200,2,2,No,4.4,0.4,25,No
+EMP2247,Operations,Operations Analyst,29,Male,High School,4.4,33600,2,4,No,31.9,3.0,22,No
+EMP2248,Sales,Sales Executive,46,Female,Master's,3.1,33700,3,3,Yes,4.7,0.5,24,No
+EMP2249,Finance,Accountant,37,Male,Master's,0.8,60400,2,3,No,3.4,0.8,15,No
+EMP2250,Finance,Finance Analyst,24,Male,Master's,4.0,60700,4,3,No,4.9,0.9,8,No
+EMP2251,Sales,Sales Executive,56,Male,High School,1.9,35200,4,2,No,15.4,1.9,28,No
+EMP2252,Sales,Sales Manager,36,Male,Bachelor's,4.5,87500,3,2,No,44.9,2.6,18,No
+EMP2253,Sales,Sales Executive,39,Female,Bachelor's,3.9,35800,3,1,No,7.1,1.2,18,No
+EMP2254,Operations,Operations Manager,39,Male,Bachelor's,12.5,39600,2,3,Yes,25.7,6.9,23,Yes
+EMP2255,Sales,Sales Manager,33,Male,Bachelor's,3.6,54500,4,3,No,12.5,3.6,25,No
+EMP2256,Finance,Finance Manager,30,Female,Master's,2.3,93200,3,4,Yes,1.5,2.1,24,No
+EMP2257,Marketing,Content Specialist,54,Female,High School,4.4,38300,2,3,Yes,7.3,1.0,45,No
+EMP2258,Marketing,Marketing Executive,45,Male,Bachelor's,4.8,36000,4,3,Yes,23.4,3.7,32,No
+EMP2259,Operations,Support Specialist,43,Male,PhD,18.5,55600,4,2,No,22.5,4.1,49,No
+EMP2260,Human Resources,HR Executive,41,Male,Bachelor's,3.5,38400,3,2,Yes,6.4,2.4,19,No
+EMP2261,Sales,Sales Executive,27,Male,High School,1.2,25600,2,4,No,19.1,1.2,33,No
+EMP2262,Engineering,Engineering Manager,47,Male,Master's,2.7,110800,3,1,No,10.4,2.7,19,No
+EMP2263,Engineering,Engineering Manager,29,Female,Bachelor's,4.4,88500,4,4,Yes,15.0,2.1,17,No
+EMP2264,Human Resources,Recruiter,38,Female,Bachelor's,5.0,38500,3,1,No,26.7,1.1,50,No
+EMP2265,Operations,Operations Analyst,22,Male,Bachelor's,0.7,30800,2,3,No,6.6,0.5,15,No
+EMP2266,Marketing,Marketing Executive,21,Male,Master's,1.0,49400,2,1,No,8.4,1.0,0,No
+EMP2267,Sales,Sales Manager,39,Male,Bachelor's,12.0,77300,2,3,No,27.1,0.5,16,No
+EMP2268,Human Resources,HR Executive,29,Male,Bachelor's,1.6,39500,1,2,No,41.9,1.6,0,Yes
+EMP2269,Engineering,Software Engineer,21,Male,Bachelor's,1.0,54700,4,3,No,21.4,1.0,13,No
+EMP2270,Engineering,Software Engineer,41,Male,High School,2.7,47700,1,4,No,14.3,2.7,14,No
+EMP2271,Human Resources,HR Manager,54,Male,Master's,3.7,61200,2,3,Yes,21.2,2.8,24,No
+EMP2272,Engineering,Software Engineer,48,Female,High School,0.8,39500,4,2,No,7.2,0.8,0,No
+EMP2273,Engineering,Software Engineer,34,Male,Bachelor's,3.0,53400,3,4,Yes,11.9,1.2,38,No
+EMP2274,Operations,Support Specialist,36,Male,Bachelor's,4.4,52900,2,3,No,2.7,2.0,1,No
+EMP2275,Sales,Sales Executive,44,Female,Bachelor's,3.5,32000,4,1,No,7.4,2.8,22,No
+EMP2276,Engineering,Software Engineer,46,Male,Bachelor's,3.1,53300,1,3,Yes,15.7,2.5,20,No
+EMP2277,Sales,Sales Executive,33,Male,Bachelor's,5.5,44100,4,4,Yes,13.3,2.4,34,No
+EMP2278,Sales,Sales Manager,36,Male,Bachelor's,1.0,59100,1,3,No,1.0,0.8,28,No
+EMP2279,Finance,Finance Analyst,39,Male,High School,4.5,51600,3,3,No,9.4,0.3,38,No
+EMP2280,Operations,Support Specialist,41,Female,Master's,0.3,39700,3,3,No,13.1,0.3,20,No
+EMP2281,Engineering,Engineering Manager,35,Female,PhD,8.1,118700,2,3,Yes,13.5,0.0,18,No
+EMP2282,Engineering,Software Engineer,35,Female,Bachelor's,3.2,64800,3,2,No,3.4,0.3,29,No
+EMP2283,Engineering,Senior Engineer,48,Female,Bachelor's,6.4,81800,2,3,Yes,19.4,2.9,36,No
+EMP2284,Operations,Operations Manager,46,Male,High School,0.1,64100,3,2,No,38.0,0.1,34,Yes
+EMP2285,Finance,Finance Analyst,40,Male,High School,5.8,45100,1,2,No,21.1,1.0,28,No
+EMP2286,Human Resources,HR Manager,51,Male,Bachelor's,1.9,62800,4,2,No,11.9,1.7,27,No
+EMP2287,Engineering,Software Engineer,33,Female,Master's,3.7,69600,3,4,No,32.4,0.2,24,No
+EMP2288,Engineering,Software Engineer,50,Female,Master's,5.9,75000,3,2,No,7.2,2.1,29,No
+EMP2289,Engineering,Senior Engineer,41,Female,Bachelor's,3.4,49900,1,2,Yes,17.7,0.5,48,No
+EMP2290,Operations,Operations Manager,62,Male,PhD,5.4,90600,3,2,No,11.0,5.4,21,No
+EMP2291,Engineering,Software Engineer,26,Female,Bachelor's,2.8,58500,3,1,Yes,32.6,2.8,20,Yes
+EMP2292,Operations,Operations Manager,30,Male,Bachelor's,8.5,67800,2,4,Yes,5.1,3.3,19,No
+EMP2293,Operations,Operations Manager,40,Male,Bachelor's,3.2,49100,3,3,No,5.0,2.5,29,Yes
+EMP2294,Engineering,Senior Engineer,39,Male,Bachelor's,3.3,58100,1,3,No,27.5,3.3,0,No
+EMP2295,Engineering,Software Engineer,53,Female,Master's,3.3,47600,2,3,No,16.8,2.1,22,No
+EMP2296,Engineering,Engineering Manager,30,Female,Bachelor's,3.6,84500,3,2,No,29.0,1.0,35,No
+EMP2297,Sales,Account Manager,44,Male,Bachelor's,1.1,56700,2,4,No,5.5,1.1,18,No
+EMP2298,Sales,Sales Executive,46,Male,Bachelor's,1.5,39800,2,4,Yes,6.5,1.5,26,No
+EMP2299,Marketing,Marketing Executive,42,Female,Master's,7.1,72800,3,3,No,14.7,0.8,49,No
+EMP2300,Engineering,Senior Engineer,28,Male,Bachelor's,6.4,69200,3,3,No,2.8,0.4,28,No
+EMP2301,Sales,Sales Executive,48,Male,Bachelor's,6.1,54500,1,3,Yes,13.9,6.1,0,No
+EMP2302,Operations,Operations Manager,46,Female,High School,5.0,64500,1,4,No,8.3,5.0,7,No
+EMP2303,Marketing,Marketing Executive,41,Female,Master's,2.4,58200,3,1,No,10.9,2.3,21,No
+EMP2304,Engineering,Engineering Manager,38,Female,Bachelor's,2.2,117500,3,3,No,19.3,0.1,14,No
+EMP2305,Marketing,Marketing Executive,38,Female,Bachelor's,3.5,37900,3,2,No,20.0,2.8,25,No
+EMP2306,Finance,Finance Analyst,35,Female,Master's,7.9,57300,3,3,No,36.7,7.9,20,No
+EMP2307,Operations,Operations Analyst,41,Male,High School,4.2,37700,3,4,No,24.7,3.8,38,No
+EMP2308,Operations,Support Specialist,36,Female,Bachelor's,1.5,36100,4,3,No,1.5,1.5,11,No
+EMP2309,Sales,Sales Manager,29,Male,Bachelor's,0.9,64200,2,1,No,5.5,0.9,22,No
+EMP2310,Human Resources,HR Manager,27,Male,Bachelor's,6.6,66800,2,3,No,5.9,3.3,27,No
+EMP2311,Engineering,Software Engineer,30,Female,Bachelor's,9.6,62800,2,4,No,23.0,3.8,28,No
+EMP2312,Finance,Finance Analyst,38,Female,Bachelor's,0.7,56500,2,3,Yes,33.3,0.7,26,No
+EMP2313,Operations,Operations Manager,36,Male,High School,6.7,50000,2,4,No,3.8,1.9,0,Yes
+EMP2314,Sales,Sales Manager,38,Male,High School,4.9,68400,4,4,No,23.4,2.6,25,No
+EMP2315,Sales,Sales Executive,40,Male,High School,1.8,35500,2,4,No,12.0,1.8,22,No
+EMP2316,Operations,Operations Manager,31,Female,Master's,4.2,52400,2,2,No,10.7,0.2,34,No
+EMP2317,Operations,Operations Analyst,48,Female,Bachelor's,1.3,31100,3,3,No,7.1,1.3,33,No
+EMP2318,Sales,Sales Executive,34,Female,Bachelor's,3.0,35800,4,4,No,9.5,3.0,27,Yes
+EMP2319,Marketing,Marketing Executive,32,Male,Bachelor's,3.6,46900,2,4,No,14.0,3.6,28,Yes
+EMP2320,Finance,Finance Analyst,40,Male,Master's,8.5,62700,4,2,Yes,7.9,2.9,40,No
+EMP2321,Engineering,Software Engineer,21,Male,High School,1.0,44500,4,2,No,16.2,1.0,38,No
+EMP2322,Engineering,Software Engineer,29,Male,Bachelor's,2.0,42200,3,2,No,10.7,2.0,27,No
+EMP2323,Sales,Sales Executive,44,Female,Bachelor's,4.7,58100,3,3,Yes,9.8,0.3,50,No
+EMP2324,Marketing,Marketing Executive,21,Male,Bachelor's,1.0,39800,3,4,Yes,18.4,1.0,16,No
+EMP2325,Engineering,Software Engineer,45,Female,Master's,1.9,70900,2,3,No,15.0,1.9,10,No
+EMP2326,Finance,Finance Analyst,49,Male,Master's,1.4,50400,3,1,No,1.0,1.4,24,No
+EMP2327,Engineering,Software Engineer,33,Male,Master's,1.5,58200,1,2,No,16.7,1.5,20,Yes
+EMP2328,Operations,Operations Analyst,38,Male,Bachelor's,8.5,58700,3,4,Yes,14.4,0.2,0,No
+EMP2329,Engineering,Software Engineer,46,Female,High School,5.3,36900,4,2,No,25.8,3.5,16,No
+EMP2330,Sales,Account Manager,32,Male,High School,2.7,61300,2,1,Yes,14.8,1.6,28,Yes
+EMP2331,Marketing,Marketing Executive,43,Male,Master's,7.5,45500,3,2,Yes,9.1,3.4,23,No
+EMP2332,Engineering,Software Engineer,30,Female,Master's,1.9,61400,2,4,No,6.9,1.9,15,No
+EMP2333,Operations,Operations Analyst,32,Female,Master's,3.4,41000,1,3,No,2.3,2.1,25,No
+EMP2334,Human Resources,HR Manager,29,Male,Bachelor's,1.2,52600,3,2,No,11.8,1.2,25,No
+EMP2335,Human Resources,Recruiter,39,Female,Master's,7.3,53700,1,2,No,5.9,1.7,33,No
+EMP2336,Finance,Finance Analyst,46,Female,Bachelor's,1.8,27500,4,4,Yes,28.5,1.8,16,No
+EMP2337,Sales,Sales Executive,34,Female,Master's,1.8,43800,2,3,No,12.2,1.8,34,Yes
+EMP2338,Operations,Operations Analyst,25,Female,Bachelor's,4.7,39500,4,3,Yes,4.5,4.7,11,No
+EMP2339,Finance,Finance Analyst,27,Female,High School,0.3,29200,2,2,Yes,1.7,0.3,18,Yes
+EMP2340,Engineering,Software Engineer,39,Male,High School,1.0,56000,2,2,Yes,2.5,1.0,44,No
+EMP2341,Sales,Sales Executive,52,Female,Master's,6.0,46800,3,4,No,15.7,1.3,12,No
+EMP2342,Marketing,Marketing Manager,39,Male,Bachelor's,1.5,63600,3,4,No,30.7,1.5,16,No
+EMP2343,Engineering,Software Engineer,33,Female,Bachelor's,13.0,68700,2,3,Yes,18.1,1.7,9,No
+EMP2344,Operations,Operations Analyst,43,Female,Bachelor's,4.1,38900,4,4,No,10.9,2.5,14,No
+EMP2345,Human Resources,HR Manager,34,Female,Bachelor's,0.6,74500,2,2,No,42.4,0.2,26,Yes
+EMP2346,Operations,Operations Analyst,33,Male,Master's,9.9,75200,1,4,No,20.9,1.6,32,No
+EMP2347,Engineering,Software Engineer,28,Male,High School,4.1,57000,3,1,No,14.9,1.4,24,No
+EMP2348,Engineering,Software Engineer,48,Male,High School,3.1,57600,3,2,No,8.9,3.1,20,No
+EMP2349,Engineering,Senior Engineer,21,Female,Master's,1.0,81600,3,4,No,31.8,1.0,9,No
+EMP2350,Sales,Account Manager,43,Female,Bachelor's,0.6,64100,4,4,Yes,9.6,0.6,15,No
+EMP2351,Marketing,Marketing Executive,32,Female,High School,3.5,46200,3,3,No,5.9,1.6,5,Yes
+EMP2352,Marketing,Marketing Executive,33,Male,High School,1.6,38600,2,3,Yes,11.3,1.6,33,Yes
+EMP2353,Engineering,Software Engineer,50,Female,Bachelor's,3.3,58900,2,4,No,13.1,1.6,34,No
+EMP2354,Engineering,Software Engineer,30,Male,Bachelor's,2.4,59000,1,3,No,22.2,2.4,24,Yes
+EMP2355,Finance,Finance Analyst,30,Male,High School,3.9,30500,3,2,Yes,5.8,3.4,29,No
+EMP2356,Sales,Sales Executive,35,Male,Bachelor's,2.7,41500,1,3,Yes,6.8,0.6,35,Yes
+EMP2357,Operations,Operations Analyst,40,Male,Master's,2.3,33400,3,3,Yes,7.1,2.3,25,No
+EMP2358,Engineering,Software Engineer,32,Female,Master's,1.5,48000,3,3,Yes,10.8,0.9,41,No
+EMP2359,Operations,Operations Analyst,23,Male,Master's,0.6,43500,4,4,No,4.6,0.6,12,No
+EMP2360,Sales,Sales Executive,29,Female,Bachelor's,0.5,30200,1,3,Yes,28.2,0.5,20,Yes
+EMP2361,Operations,Operations Analyst,47,Male,Bachelor's,1.0,35400,2,2,No,2.5,1.0,18,No
+EMP2362,Engineering,Senior Engineer,37,Male,PhD,5.7,85500,4,2,No,32.4,2.8,32,No
+EMP2363,Operations,Support Specialist,40,Female,Master's,1.4,44400,3,4,No,20.7,1.4,7,No
+EMP2364,Sales,Sales Executive,34,Male,Bachelor's,2.0,33200,3,1,Yes,5.5,1.2,41,No
+EMP2365,Engineering,Software Engineer,30,Female,Bachelor's,2.0,63000,3,4,No,10.1,2.0,31,No
+EMP2366,Operations,Operations Analyst,50,Female,Bachelor's,2.4,36700,4,1,No,6.3,2.4,45,No
+EMP2367,Sales,Sales Executive,34,Male,Bachelor's,5.0,45800,2,2,No,20.9,1.0,24,No
+EMP2368,Sales,Sales Executive,32,Female,Bachelor's,2.7,32100,4,4,Yes,30.1,0.6,17,Yes
+EMP2369,Sales,Sales Executive,45,Male,High School,6.4,37800,1,3,No,55.0,4.6,32,No
+EMP2370,Engineering,Senior Engineer,30,Male,Master's,1.0,75200,4,4,No,17.3,1.0,36,No
+EMP2371,Sales,Sales Manager,31,Male,Bachelor's,6.0,79500,2,1,No,2.6,2.0,15,No
+EMP2372,Human Resources,HR Executive,36,Female,Bachelor's,9.2,42200,2,3,No,5.1,2.6,0,No
+EMP2373,Engineering,Engineering Manager,36,Female,Bachelor's,3.4,84700,1,3,No,16.6,1.1,2,Yes
+EMP2374,Marketing,Marketing Manager,38,Male,Master's,1.3,62100,4,4,No,10.5,1.3,27,No
+EMP2375,Human Resources,HR Executive,54,Female,Master's,5.1,45200,4,1,No,20.5,2.0,42,No
+EMP2376,Sales,Sales Manager,39,Male,High School,3.5,46400,2,2,No,15.1,2.2,8,No
+EMP2377,Operations,Operations Analyst,21,Female,Bachelor's,1.0,34700,2,3,Yes,5.6,1.0,21,Yes
+EMP2378,Finance,Finance Analyst,39,Female,Bachelor's,6.6,59800,2,4,No,9.2,2.6,20,No
+EMP2379,Operations,Operations Analyst,36,Male,Master's,2.5,39000,2,4,Yes,21.2,1.9,47,No
+EMP2380,Engineering,Software Engineer,36,Male,Bachelor's,2.2,54700,4,4,No,15.8,0.8,51,No
+EMP2381,Engineering,Engineering Manager,38,Male,Master's,17.3,125300,1,3,No,20.7,2.8,29,No
+EMP2382,Sales,Sales Executive,36,Male,Bachelor's,5.1,50100,4,3,No,3.6,4.5,35,No
+EMP2383,Operations,Operations Analyst,36,Female,High School,7.4,34400,4,4,No,5.9,1.9,34,No
+EMP2384,Human Resources,HR Manager,41,Female,High School,6.3,57600,1,4,Yes,26.8,4.5,9,Yes
+EMP2385,Human Resources,HR Executive,31,Female,Bachelor's,7.5,39800,3,4,Yes,3.7,2.9,32,Yes
+EMP2386,Sales,Sales Executive,28,Male,Bachelor's,4.5,34400,4,4,No,19.8,2.4,12,No
+EMP2387,Operations,Operations Analyst,62,Female,Bachelor's,6.8,46400,4,4,Yes,3.3,3.1,22,No
+EMP2388,Engineering,Senior Engineer,30,Male,Master's,2.0,64500,3,1,Yes,12.9,0.6,38,No
+EMP2389,Finance,Finance Analyst,37,Female,Bachelor's,0.6,45100,1,2,No,8.1,0.6,25,Yes
+EMP2390,Sales,Sales Executive,23,Male,PhD,1.6,64300,1,4,No,5.5,1.6,37,No
+EMP2391,Human Resources,HR Executive,37,Male,High School,3.1,41900,4,3,Yes,13.7,2.0,40,No
+EMP2392,Marketing,Marketing Executive,28,Male,Bachelor's,2.8,30900,2,2,No,25.9,2.8,3,No
+EMP2393,Sales,Account Manager,32,Female,Master's,3.5,80600,3,3,No,6.7,2.5,0,Yes
+EMP2394,Sales,Sales Executive,45,Male,Master's,1.9,47900,3,3,No,1.3,0.5,38,No
+EMP2395,Marketing,Marketing Manager,40,Female,Bachelor's,0.3,59700,3,4,Yes,10.7,0.3,38,No
+EMP2396,Sales,Sales Manager,41,Female,Master's,2.5,75500,2,4,No,5.4,2.2,27,No
+EMP2397,Operations,Operations Manager,21,Female,High School,0.9,38600,2,1,No,21.5,0.9,29,No
+EMP2398,Finance,Finance Analyst,52,Female,High School,3.4,52200,4,3,Yes,8.1,0.0,35,No
+EMP2399,Operations,Support Specialist,26,Male,Bachelor's,4.7,43400,2,1,No,6.9,3.4,34,Yes
+EMP2400,Engineering,Software Engineer,49,Female,High School,2.4,41100,1,4,No,8.9,2.4,20,No
+EMP2401,Engineering,Software Engineer,45,Female,Bachelor's,1.2,48600,4,2,No,25.9,0.8,35,No
+EMP2402,Sales,Sales Executive,41,Male,Bachelor's,3.6,29700,3,3,Yes,16.3,3.6,20,No
+EMP2403,Human Resources,HR Executive,29,Male,Master's,9.0,52900,3,3,No,4.7,1.9,27,No
+EMP2404,Engineering,Senior Engineer,37,Male,Master's,5.1,66200,4,3,No,3.6,0.9,26,No
+EMP2405,Sales,Sales Manager,32,Male,Master's,5.4,59600,3,3,Yes,32.1,0.7,14,Yes
+EMP2406,Engineering,Engineering Manager,36,Female,Master's,2.2,114000,4,3,Yes,6.7,2.2,15,No
+EMP2407,Human Resources,HR Executive,34,Male,High School,1.7,39300,4,3,No,26.5,1.4,51,No
+EMP2408,Sales,Sales Executive,21,Female,High School,1.0,31600,2,1,Yes,10.4,1.0,13,Yes
+EMP2409,Finance,Finance Analyst,46,Female,Bachelor's,0.2,41900,2,2,No,6.0,0.2,28,No
+EMP2410,Operations,Operations Analyst,35,Female,Bachelor's,1.8,39000,2,3,No,6.4,1.7,31,No
+EMP2411,Marketing,Marketing Executive,32,Male,Bachelor's,10.6,52700,3,2,Yes,10.8,3.1,23,No
+EMP2412,Human Resources,HR Executive,31,Female,Bachelor's,3.2,33400,3,3,No,1.2,3.2,32,No
+EMP2413,Finance,Finance Analyst,39,Male,Bachelor's,0.7,40100,3,2,No,6.2,0.7,28,No
+EMP2414,Human Resources,HR Manager,28,Female,Bachelor's,4.8,64000,4,4,Yes,40.1,4.8,14,No
+EMP2415,Sales,Sales Manager,21,Female,Bachelor's,1.0,64600,3,2,No,48.1,1.0,30,No
+EMP2416,Marketing,Marketing Manager,39,Female,Bachelor's,0.5,64800,4,3,No,6.8,0.5,17,No
+EMP2417,Operations,Operations Manager,40,Female,Bachelor's,4.1,64900,3,2,No,19.1,0.7,45,No
+EMP2418,Operations,Operations Analyst,34,Female,Master's,3.7,34800,3,3,No,16.0,1.3,29,No
+EMP2419,Finance,Finance Analyst,26,Male,Bachelor's,3.5,54600,1,2,No,4.1,3.5,16,No
+EMP2420,Human Resources,HR Manager,37,Male,Master's,5.0,75100,3,3,No,19.3,1.1,28,No
+EMP2421,Operations,Operations Analyst,24,Female,Master's,1.1,60300,3,2,No,8.7,1.1,13,No
+EMP2422,Engineering,Software Engineer,27,Male,High School,4.5,48500,1,4,Yes,12.5,4.3,27,Yes
+EMP2423,Engineering,Software Engineer,30,Female,Bachelor's,3.9,61700,4,3,No,22.1,1.3,21,No
+EMP2424,Engineering,Software Engineer,43,Female,Bachelor's,7.4,94800,3,4,No,9.2,5.7,14,No
+EMP2425,Engineering,Software Engineer,33,Female,Bachelor's,1.8,56400,2,3,No,9.1,1.8,14,No
+EMP2426,Engineering,Senior Engineer,32,Male,High School,8.3,58200,4,3,Yes,17.8,2.7,53,No
+EMP2427,Sales,Sales Executive,53,Female,Master's,6.2,43700,2,4,No,27.0,6.2,25,Yes
+EMP2428,Sales,Account Manager,39,Male,Master's,3.1,90300,3,2,No,17.1,3.1,19,No
+EMP2429,Marketing,Marketing Executive,39,Female,High School,3.5,30100,3,3,No,9.5,3.5,17,No
+EMP2430,Engineering,Software Engineer,33,Male,Bachelor's,0.2,55200,1,2,Yes,25.1,0.2,30,Yes
+EMP2431,Human Resources,HR Manager,31,Female,Bachelor's,3.4,60400,3,3,Yes,15.5,2.8,16,No
+EMP2432,Operations,Operations Analyst,21,Male,Master's,1.0,41400,2,1,Yes,31.1,1.0,11,No
+EMP2433,Sales,Sales Executive,44,Male,Bachelor's,2.7,30600,2,3,No,36.8,2.7,24,No
+EMP2434,Sales,Sales Manager,40,Female,High School,7.3,78700,3,3,Yes,16.9,0.2,24,No
+EMP2435,Sales,Sales Manager,34,Female,Master's,4.9,71600,1,3,No,29.6,4.9,19,No
+EMP2436,Human Resources,HR Executive,35,Male,Bachelor's,12.8,42800,4,2,Yes,30.2,9.7,13,Yes
+EMP2437,Sales,Account Manager,42,Male,Bachelor's,1.9,76000,2,3,Yes,11.2,1.9,19,Yes
+EMP2438,Engineering,Senior Engineer,23,Male,Bachelor's,3.0,52400,2,4,No,30.2,3.0,18,Yes
+EMP2439,Human Resources,HR Executive,31,Female,Bachelor's,0.9,39300,4,2,No,13.0,0.9,17,No
+EMP2440,Human Resources,HR Executive,26,Male,Bachelor's,3.0,45500,3,2,No,20.6,2.0,27,No
+EMP2441,Sales,Sales Executive,51,Female,Bachelor's,5.1,46100,3,4,Yes,12.0,1.6,51,No
+EMP2442,Sales,Sales Executive,43,Female,Bachelor's,5.8,28400,3,4,No,3.0,1.3,40,No
+EMP2443,Sales,Sales Executive,21,Male,Master's,1.0,50000,4,1,No,44.0,1.0,47,No
+EMP2444,Sales,Sales Executive,23,Male,Bachelor's,3.0,39400,1,3,No,20.0,3.0,17,Yes
+EMP2445,Sales,Sales Manager,35,Male,Master's,9.1,76300,1,1,No,21.3,0.2,44,No
+EMP2446,Operations,Operations Analyst,32,Male,Bachelor's,1.9,36000,4,4,No,13.9,0.9,27,No
+EMP2447,Finance,Finance Analyst,25,Female,Master's,3.0,42900,1,3,No,30.0,1.3,36,No
+EMP2448,Operations,Operations Manager,53,Male,Bachelor's,2.8,63000,3,3,No,11.0,0.4,29,No
+EMP2449,Operations,Operations Manager,39,Female,Master's,2.2,52800,3,2,No,11.6,2.2,20,No
+EMP2450,Sales,Account Manager,40,Female,Bachelor's,8.7,69100,3,3,No,4.8,3.5,33,No
+EMP2451,Marketing,Marketing Executive,30,Female,High School,8.7,45300,4,2,No,15.0,4.6,30,No
+EMP2452,Operations,Operations Manager,42,Male,High School,2.9,65500,4,4,No,29.0,0.1,3,No
+EMP2453,Finance,Accountant,33,Male,High School,5.5,39700,1,3,Yes,11.2,4.2,23,No
+EMP2454,Human Resources,HR Executive,34,Female,Master's,7.3,65800,3,3,No,4.2,5.7,34,No
+EMP2455,Engineering,Engineering Manager,41,Male,PhD,4.2,133500,3,4,Yes,24.9,3.9,27,No
+EMP2456,Sales,Account Manager,22,Male,Master's,2.0,66200,2,2,No,17.9,2.0,30,No
+EMP2457,Sales,Sales Executive,50,Male,High School,1.8,27000,4,2,Yes,40.5,1.8,15,Yes
+EMP2458,Engineering,Senior Engineer,38,Male,Master's,5.9,56300,3,3,Yes,6.4,3.2,27,No
+EMP2459,Human Resources,HR Manager,47,Female,Master's,1.0,72800,2,4,Yes,20.1,1.0,23,No
+EMP2460,Engineering,Senior Engineer,27,Male,Bachelor's,2.7,49700,4,1,Yes,4.0,1.3,22,No
+EMP2461,Marketing,Marketing Executive,28,Male,Bachelor's,2.4,49300,4,4,Yes,12.3,0.1,16,No
+EMP2462,Operations,Operations Analyst,26,Male,Bachelor's,0.9,31500,1,3,Yes,14.1,0.9,35,Yes
+EMP2463,Sales,Sales Manager,38,Male,High School,3.2,50800,3,3,No,2.6,3.2,28,No
+EMP2464,Engineering,Senior Engineer,37,Female,Bachelor's,3.0,59100,2,3,No,27.5,0.2,27,No
+EMP2465,Operations,Operations Manager,32,Female,Master's,1.5,59400,1,1,No,22.5,1.5,49,No
+EMP2466,Operations,Operations Analyst,27,Male,Bachelor's,7.0,43100,2,2,No,17.9,7.0,30,No
+EMP2467,Engineering,Senior Engineer,25,Female,Bachelor's,5.0,70300,4,3,Yes,4.3,4.7,38,Yes
+EMP2468,Sales,Account Manager,36,Female,Bachelor's,3.6,66800,2,3,No,7.0,3.6,27,No
+EMP2469,Marketing,Marketing Executive,32,Male,Master's,6.6,56300,1,3,No,24.4,4.9,20,Yes
+EMP2470,Sales,Account Manager,30,Male,PhD,7.7,89100,3,4,No,12.2,0.4,11,No
+EMP2471,Human Resources,HR Executive,49,Male,Master's,8.8,40400,3,1,No,10.3,6.4,27,No
+EMP2472,Sales,Sales Executive,35,Male,Bachelor's,1.9,41000,2,3,No,29.5,1.9,0,Yes
+EMP2473,Sales,Sales Executive,47,Male,Bachelor's,6.6,46000,2,2,No,13.7,0.6,27,No
+EMP2474,Engineering,Engineering Manager,31,Male,Bachelor's,3.0,105200,4,1,No,4.6,1.6,28,No
+EMP2475,Engineering,Software Engineer,38,Male,Bachelor's,4.1,64800,3,4,No,24.1,2.6,21,No
+EMP2476,Engineering,Software Engineer,36,Female,High School,2.0,45500,4,4,No,4.1,1.6,23,No
+EMP2477,Engineering,Software Engineer,22,Male,Bachelor's,2.0,64200,1,2,No,12.2,1.2,9,No
+EMP2478,Human Resources,Recruiter,48,Female,Master's,6.6,50000,3,4,No,15.2,1.2,41,No
+EMP2479,Engineering,Engineering Manager,35,Female,Bachelor's,10.3,110100,4,1,No,20.7,4.2,20,No
+EMP2480,Engineering,Senior Engineer,42,Female,Master's,3.2,64800,2,4,No,3.2,3.2,12,No
+EMP2481,Engineering,Software Engineer,30,Male,Bachelor's,1.5,58100,2,4,No,1.0,1.2,31,No
+EMP2482,Sales,Sales Manager,35,Male,Bachelor's,11.3,71300,2,2,No,1.0,5.2,25,No
+EMP2483,Operations,Operations Analyst,29,Male,High School,1.8,39300,2,3,Yes,32.1,1.6,20,Yes
+EMP2484,Sales,Sales Executive,47,Male,High School,0.6,41300,2,4,No,2.6,0.6,18,No
+EMP2485,Operations,Operations Analyst,39,Male,Bachelor's,2.1,42000,4,2,No,37.8,2.1,24,No
+EMP2486,Sales,Sales Executive,39,Female,Bachelor's,7.4,57300,3,2,Yes,26.0,2.5,40,No
+EMP2487,Human Resources,HR Executive,48,Male,High School,1.7,24600,3,3,No,5.4,1.7,30,No
+EMP2488,Engineering,Software Engineer,46,Male,Bachelor's,1.2,41400,1,2,No,1.5,1.2,24,No
+EMP2489,Finance,Finance Analyst,43,Male,Bachelor's,3.8,47300,3,1,Yes,13.0,2.9,34,Yes
+EMP2490,Engineering,Software Engineer,24,Female,Master's,4.0,70100,3,2,No,8.0,2.2,24,No
+EMP2491,Sales,Account Manager,30,Female,Master's,4.9,72500,4,3,Yes,29.9,4.9,29,No
+EMP2492,Marketing,Marketing Executive,27,Male,Bachelor's,1.0,29000,3,2,No,15.1,1.0,26,No
+EMP2493,Operations,Operations Manager,42,Female,High School,14.0,82700,4,3,No,12.3,1.7,31,No
+EMP2494,Marketing,Marketing Manager,37,Female,High School,4.5,86500,2,2,Yes,10.4,1.6,19,Yes
+EMP2495,Engineering,Senior Engineer,24,Female,High School,4.0,61200,3,2,No,20.6,0.4,10,No
+EMP2496,Operations,Support Specialist,34,Female,Bachelor's,0.8,41300,4,3,No,11.5,0.5,35,No
+EMP2497,Finance,Finance Analyst,23,Female,High School,3.0,43100,3,1,No,43.0,2.1,42,Yes
+EMP2498,Operations,Operations Analyst,36,Male,Bachelor's,2.5,32300,3,3,No,2.5,2.5,11,No
+EMP2499,Engineering,Software Engineer,22,Male,PhD,0.7,75100,4,3,No,9.5,0.7,26,No
+EMP2500,Operations,Operations Analyst,40,Male,Bachelor's,4.1,52600,4,3,No,18.5,4.1,19,No
